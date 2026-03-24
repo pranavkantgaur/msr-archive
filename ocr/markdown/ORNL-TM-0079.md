@@ -1,0 +1,26682 @@
+# ORNL-TM-0079
+
+
+
+---
+
+## Page 1
+
+OAK RIDGE NATIONAL LABORATORY
+operated by
+UNION CARBIDE CORPORATION
+for the
+U.S. ATOMIC ENERGY COMMISSION
+
+ORNL - TM - 79
+
+WATER TEST DEVELOPMENT OF THE FUEL PUMP FOR THE MSRE
+
+P. G. Smith
+
+NOTICE
+
+This document contains information of a preliminary nature and was prepared primarily for internal use at the Oak Ridge National Laboratory. It is subject to revision or correction and therefore does not represent a final report. The information is not to be abstracted, reprinted or otherwise given public dissemination without the approval of the ORNL patent branch, Legal and Information Control Department.
+
+---
+
+## Page 2
+
+LEGAL NOTICE
+
+This report was prepared as an account of Government sponsored work. Neither the United States, nor the Commission, nor any person acting on behalf of the Commission:
+
+A. Makes any warranty or representation, expressed or implied, with respect to the accuracy, completeness, or usefulness of the information contained in this report, or that the use of any information, apparatus, method, or process disclosed in this report may not infringe privately owned rights; or
+
+B. Assumes any liabilities with respect to the use of, or for damages resulting from the use of any information, apparatus, method, or process disclosed in this report.
+
+As used in the above, "person acting on behalf of the Commission" includes any employee or contractor of the Commission, or employee of such contractor, to the extent that such employee or contractor of the Commission, or employee of such contractor prepares, disseminates, or provides access to, any information pursuant to his employment or contract with the Commission, or his employment with such contractor.
+
+---
+
+## Page 3
+
+ORNL-TM-79
+Copy No. __
+
+Contract No. W-7405-eng-26
+
+Reactor Division
+
+WATER TEST DEVELOPMENT OF THE FUEL PUMP FOR THE MSRE
+
+P. G. Smith
+
+DATE ISSUED
+MAR 27 1962
+
+OAK RIDGE NATIONAL LABORATORY
+Oak Ridge, Tennessee
+operated by
+UNION CARBIDE CORPORATION
+for the
+U. S. ATOMIC ENERGY COMMISSION
+
+---
+
+## Page 4
+
+<table>
+  <tr>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+    <th>11</th>
+    <th>12</th>
+    <th>13</th>
+    <th>14</th>
+    <th>15</th>
+    <th>16</th>
+    <th>17</th>
+    <th>18</th>
+    <th>19</th>
+    <th>20</th>
+    <th>21</th>
+    <th>22</th>
+    <th>23</th>
+    <th>24</th>
+    <th>25</th>
+    <th>26</th>
+    <th>27</th>
+    <th>28</th>
+    <th>29</th>
+    <th>30</th>
+    <th>31</th>
+    <th>32</th>
+    <th>33</th>
+    <th>34</th>
+    <th>35</th>
+    <th>36</th>
+    <th>37</th>
+    <th>38</th>
+    <th>39</th>
+    <th>40</th>
+    <th>41</th>
+    <th>42</th>
+    <th>43</th>
+    <th>44</th>
+    <th>45</th>
+    <th>46</th>
+    <th>47</th>
+    <th>48</th>
+    <th>49</th>
+    <th>50</th>
+    <th>51</th>
+    <th>52</th>
+    <th>53</th>
+    <th>54</th>
+    <th>55</th>
+    <th>56</th>
+    <th>57</th>
+    <th>58</th>
+    <th>59</th>
+    <th>60</th>
+    <th>61</th>
+    <th>62</th>
+    <th>63</th>
+    <th>64</th>
+    <th>65</th>
+    <th>66</th>
+    <th>67</th>
+    <th>68</th>
+    <th>69</th>
+    <th>70</th>
+    <th>71</th>
+    <th>72</th>
+    <th>73</th>
+    <th>74</th>
+    <th>75</th>
+    <th>76</th>
+    <th>77</th>
+    <th>78</th>
+    <th>79</th>
+    <th>80</th>
+    <th>81</th>
+    <th>82</th>
+    <th>83</th>
+    <th>84</th>
+    <th>85</th>
+    <th>86</th>
+    <th>87</th>
+    <th>88</th>
+    <th>89</th>
+    <th>90</th>
+    <th>91</th>
+    <th>92</th>
+    <th>93</th>
+    <th>94</th>
+    <th>95</th>
+    <th>96</th>
+    <th>97</th>
+    <th>98</th>
+    <th>99</th>
+    <th>100</th>
+    <th>101</th>
+    <th>102</th>
+    <th>103</th>
+    <th>104</th>
+    <th>105</th>
+    <th>106</th>
+    <th>107</th>
+    <th>108</th>
+    <th>109</th>
+    <th>110</th>
+    <th>111</th>
+    <th>112</th>
+    <th>113</th>
+    <th>114</th>
+    <th>115</th>
+    <th>116</th>
+    <th>117</th>
+    <th>118</th>
+    <th>119</th>
+    <th>120</th>
+    <th>121</th>
+    <th>122</th>
+    <th>123</th>
+    <th>124</th>
+    <th>125</th>
+    <th>126</th>
+    <th>127</th>
+    <th>128</th>
+    <th>129</th>
+    <th>130</th>
+    <th>131</th>
+    <th>132</th>
+    <th>133</th>
+    <th>134</th>
+    <th>135</th>
+    <th>136</th>
+    <th>137</th>
+    <th>138</th>
+    <th>139</th>
+    <th>140</th>
+    <th>141</th>
+    <th>142</th>
+    <th>143</th>
+    <th>144</th>
+    <th>145</th>
+    <th>146</th>
+    <th>147</th>
+    <th>148</th>
+    <th>149</th>
+    <th>150</th>
+    <th>151</th>
+    <th>152</th>
+    <th>153</th>
+    <th>154</th>
+    <th>155</th>
+    <th>156</th>
+    <th>157</th>
+    <th>158</th>
+    <th>159</th>
+    <th>160</th>
+    <th>161</th>
+    <th>162</th>
+    <th>163</th>
+    <th>164</th>
+    <th>165</th>
+    <th>166</th>
+    <th>167</th>
+    <th>168</th>
+    <th>169</th>
+    <th>170</th>
+    <th>171</th>
+    <th>172</th>
+    <th>173</th>
+    <th>174</th>
+    <th>175</th>
+    <th>176</th>
+    <th>177</th>
+    <th>178</th>
+    <th>179</th>
+    <th>180</th>
+    <th>181</th>
+    <th>182</th>
+    <th>183</th>
+    <th>184</th>
+    <th>185</th>
+    <th>186</th>
+    <th>187</th>
+    <th>188</th>
+    <th>189</th>
+    <th>190</th>
+    <th>191</th>
+    <th>192</th>
+    <th>193</th>
+    <th>194</th>
+    <th>195</th>
+    <th>196</th>
+    <th>197</th>
+    <th>198</th>
+    <th>199</th>
+    <th>200</th>
+    <th>201</th>
+    <th>202</th>
+    <th>203</th>
+    <th>204</th>
+    <th>205</th>
+    <th>206</th>
+    <th>207</th>
+    <th>208</th>
+    <th>209</th>
+    <th>210</th>
+    <th>211</th>
+    <th>212</th>
+    <th>213</th>
+    <th>214</th>
+    <th>215</th>
+    <th>216</th>
+    <th>217</th>
+    <th>218</th>
+    <th>219</th>
+    <th>220</th>
+    <th>221</th>
+    <th>222</th>
+    <th>223</th>
+    <th>224</th>
+    <th>225</th>
+    <th>226</th>
+    <th>227</th>
+    <th>228</th>
+    <th>229</th>
+    <th>230</th>
+    <th>231</th>
+    <th>232</th>
+    <th>233</th>
+    <th>234</th>
+    <th>235</th>
+    <th>236</th>
+    <th>237</th>
+    <th>238</th>
+    <th>239</th>
+    <th>240</th>
+    <th>241</th>
+    <th>242</th>
+    <th>243</th>
+    <th>244</th>
+    <th>245</th>
+    <th>246</th>
+    <th>247</th>
+    <th>248</th>
+    <th>249</th>
+    <th>250</th>
+    <th>251</th>
+    <th>252</th>
+    <th>253</th>
+    <th>254</th>
+    <th>255</th>
+    <th>256</th>
+    <th>257</th>
+    <th>258</th>
+    <th>259</th>
+    <th>260</th>
+    <th>261</th>
+    <th>262</th>
+    <th>263</th>
+    <th>264</th>
+    <th>265</th>
+    <th>266</th>
+    <th>267</th>
+    <th>268</th>
+    <th>269</th>
+    <th>270</th>
+    <th>271</th>
+    <th>272</th>
+    <th>273</th>
+    <th>274</th>
+    <th>275</th>
+    <th>276</th>
+    <th>277</th>
+    <th>278</th>
+    <th>279</th>
+    <th>280</th>
+    <th>281</th>
+    <th>282</th>
+    <th>283</th>
+    <th>284</th>
+    <th>285</th>
+    <th>286</th>
+    <th>287</th>
+    <th>288</th>
+    <th>289</th>
+    <th>290</th>
+    <th>291</th>
+    <th>292</th>
+    <th>293</th>
+    <th>294</th>
+    <th>295</th>
+    <th>296</th>
+    <th>297</th>
+    <th>298</th>
+    <th>299</th>
+    <th>300</th>
+    <th>301</th>
+    <th>302</th>
+    <th>303</th>
+    <th>304</th>
+    <th>305</th>
+    <th>306</th>
+    <th>307</th>
+    <th>308</th>
+    <th>309</th>
+    <th>310</th>
+    <th>311</th>
+    <th>312</th>
+    <th>313</th>
+    <th>314</th>
+    <th>315</th>
+    <th>316</th>
+    <th>317</th>
+    <th>318</th>
+    <th>319</th>
+    <th>320</th>
+    <th>321</th>
+    <th>322</th>
+    <th>323</th>
+    <th>324</th>
+    <th>325</th>
+    <th>326</th>
+    <th>327</th>
+    <th>328</th>
+    <th>329</th>
+    <th>330</th>
+    <th>331</th>
+    <th>332</th>
+    <th>333</th>
+    <th>334</th>
+    <th>335</th>
+    <th>336</th>
+    <th>337</th>
+    <th>338</th>
+    <th>339</th>
+    <th>340</th>
+    <th>341</th>
+    <th>342</th>
+    <th>343</th>
+    <th>344</th>
+    <th>345</th>
+    <th>346</th>
+    <th>347</th>
+    <th>348</th>
+    <th>349</th>
+    <th>350</th>
+    <th>351</th>
+    <th>352</th>
+    <th>353</th>
+    <th>354</th>
+    <th>355</th>
+    <th>356</th>
+    <th>357</th>
+    <th>358</th>
+    <th>359</th>
+    <th>360</th>
+    <th>361</th>
+    <th>362</th>
+    <th>363</th>
+    <th>364</th>
+    <th>365</th>
+    <th>366</th>
+    <th>367</th>
+    <th>368</th>
+    <th>369</th>
+    <th>370</th>
+    <th>371</th>
+    <th>372</th>
+    <th>373</th>
+    <th>374</th>
+    <th>375</th>
+    <th>376</th>
+    <th>377</th>
+    <th>378</th>
+    <th>379</th>
+    <th>380</th>
+    <th>381</th>
+    <th>382</th>
+    <th>383</th>
+    <th>384</th>
+    <th>385</th>
+    <th>386</th>
+    <th>387</th>
+    <th>388</th>
+    <th>389</th>
+    <th>390</th>
+    <th>391</th>
+    <th>392</th>
+    <th>393</th>
+    <th>394</th>
+    <th>395</th>
+    <th>396</th>
+    <th>397</th>
+    <th>398</th>
+    <th>399</th>
+    <th>400</th>
+    <th>401</th>
+    <th>402</th>
+    <th>403</th>
+    <th>404</th>
+    <th>405</th>
+    <th>406</th>
+    <th>407</th>
+    <th>408</th>
+    <th>409</th>
+    <th>410</th>
+    <th>411</th>
+    <th>412</th>
+    <th>413</th>
+    <th>414</th>
+    <th>415</th>
+    <th>416</th>
+    <th>417</th>
+    <th>418</th>
+    <th>419</th>
+    <th>420</th>
+    <th>421</th>
+    <th>422</th>
+    <th>423</th>
+    <th>424</th>
+    <th>425</th>
+    <th>426</th>
+    <th>427</th>
+    <th>428</th>
+    <th>429</th>
+    <th>430</th>
+    <th>431</th>
+    <th>432</th>
+    <th>433</th>
+    <th>434</th>
+    <th>435</th>
+    <th>436</th>
+    <th>437</th>
+    <th>438</th>
+    <th>439</th>
+    <th>440</th>
+    <th>441</th>
+    <th>442</th>
+    <th>443</th>
+    <th>444</th>
+    <th>445</th>
+    <th>446</th>
+    <th>447</th>
+    <th>448</th>
+    <th>449</th>
+    <th>450</th>
+    <th>451</th>
+    <th>452</th>
+    <th>453</th>
+    <th>454</th>
+    <th>455</th>
+    <th>456</th>
+    <th>457</th>
+    <th>458</th>
+    <th>459</th>
+    <th>460</th>
+    <th>461</th>
+    <th>462</th>
+    <th>463</th>
+    <th>464</th>
+    <th>465</th>
+    <th>466</th>
+    <th>467</th>
+    <th>468</th>
+    <th>469</th>
+    <th>470</th>
+    <th>471</th>
+    <th>472</th>
+    <th>473</th>
+    <th>474</th>
+    <th>475</th>
+    <th>476</th>
+    <th>477</th>
+    <th>478</th>
+    <th>479</th>
+    <th>480</th>
+    <th>481</th>
+    <th>482</th>
+    <th>483</th>
+    <th>484</th>
+    <th>485</th>
+    <th>486</th>
+    <th>487</th>
+    <th>488</th>
+    <th>489</th>
+    <th>490</th>
+    <th>491</th>
+    <th>492</th>
+    <th>493</th>
+    <th>494</th>
+    <th>495</th>
+    <th>496</th>
+    <th>497</th>
+    <th>498</th>
+    <th>499</th>
+    <th>500</th>
+    <th>501</th>
+    <th>502</th>
+    <th>503</th>
+    <th>504</th>
+    <th>505</th>
+    <th>506</th>
+    <th>507</th>
+    <th>508</th>
+    <th>509</th>
+    <th>510</th>
+    <th>511</th>
+    <th>512</th>
+    <th>513</th>
+    <th>514</th>
+    <th>515</th>
+    <th>516</th>
+    <th>517</th>
+    <th>518</th>
+    <th>519</th>
+    <th>520</th>
+    <th>521</th>
+    <th>522</th>
+    <th>523</th>
+    <th>524</th>
+    <th>525</th>
+    <th>526</th>
+    <th>527</th>
+    <th>528</th>
+    <th>529</th>
+    <th>530</th>
+    <th>531</th>
+    <th>532</th>
+    <th>533</th>
+    <th>534</th>
+    <th>535</th>
+    <th>536</th>
+    <th>537</th>
+    <th>538</th>
+    <th>539</th>
+    <th>540</th>
+    <th>541</th>
+    <th>542</th>
+    <th>543</th>
+    <th>544</th>
+    <th>545</th>
+    <th>546</th>
+    <th>547</th>
+    <th>548</th>
+    <th>549</th>
+    <th>550</th>
+    <th>551</th>
+    <th>552</th>
+    <th>553</th>
+    <th>554</th>
+    <th>555</th>
+    <th>556</th>
+    <th>557</th>
+    <th>558</th>
+    <th>559</th>
+    <th>560</th>
+    <th>561</th>
+    <th>562</th>
+    <th>563</th>
+    <th>564</th>
+    <th>565</th>
+    <th>566</th>
+    <th>567</th>
+    <th>568</th>
+    <th>569</th>
+    <th>570</th>
+    <th>571</th>
+    <th>572</th>
+    <th>573</th>
+    <th>574</th>
+    <th>575</th>
+    <th>576</th>
+    <th>577</th>
+    <th>578</th>
+    <th>579</th>
+    <th>580</th>
+    <th>581</th>
+    <th>582</th>
+    <th>583</th>
+    <th>584</th>
+    <th>585</th>
+    <th>586</th>
+    <th>587</th>
+    <th>588</th>
+    <th>589</th>
+    <th>590</th>
+    <th>591</th>
+    <th>592</th>
+    <th>593</th>
+    <th>594</th>
+    <th>595</th>
+    <th>596</th>
+    <th>597</th>
+    <th>598</th>
+    <th>599</th>
+    <th>600</th>
+    <th>601</th>
+    <th>602</th>
+    <th>603</th>
+    <th>604</th>
+    <th>605</th>
+    <th>606</th>
+    <th>607</th>
+    <th>608</th>
+    <th>609</th>
+    <th>610</th>
+    <th>611</th>
+    <th>612</th>
+    <th>613</th>
+    <th>614</th>
+    <th>615</th>
+    <th>616</th>
+    <th>617</th>
+    <th>618</th>
+    <th>619</th>
+    <th>620</th>
+    <th>621</th>
+    <th>622</th>
+    <th>623</th>
+    <th>624</th>
+    <th>625</th>
+    <th>626</th>
+    <th>627</th>
+    <th>628</th>
+    <th>629</th>
+    <th>630</th>
+    <th>631</th>
+    <th>632</th>
+    <th>633</th>
+    <th>634</th>
+    <th>635</th>
+    <th>636</th>
+    <th>637</th>
+    <th>638</th>
+    <th>639</th>
+    <th>640</th>
+    <th>641</th>
+    <th>642</th>
+    <th>643</th>
+    <th>644</th>
+    <th>645</th>
+    <th>646</th>
+    <th>647</th>
+    <th>648</th>
+    <th>649</th>
+    <th>650</th>
+    <th>651</th>
+    <th>652</th>
+    <th>653</th>
+    <th>654</th>
+    <th>655</th>
+    <th>656</th>
+    <th>657</th>
+    <th>658</th>
+    <th>659</th>
+    <th>660</th>
+    <th>661</th>
+    <th>662</th>
+    <th>663</th>
+    <th>664</th>
+    <th>665</th>
+    <th>666</th>
+    <th>667</th>
+    <th>668</th>
+    <th>669</th>
+    <th>670</th>
+    <th>671</th>
+    <th>672</th>
+    <th>673</th>
+    <th>674</th>
+    <th>675</th>
+    <th>676</th>
+    <th>677</th>
+    <th>678</th>
+    <th>679</th>
+    <th>680</th>
+    <th>681</th>
+    <th>682</th>
+    <th>683</th>
+    <th>684</th>
+    <th>685</th>
+    <th>686</th>
+    <th>687</th>
+    <th>688</th>
+    <th>689</th>
+    <th>690</th>
+    <th>691</th>
+    <th>692</th>
+    <th>693</th>
+    <th>694</th>
+    <th>695</th>
+    <th>696</th>
+    <th>697</th>
+    <th>698</th>
+    <th>699</th>
+    <th>700</th>
+    <th>701</th>
+    <th>702</th>
+    <th>703</th>
+    <th>704</th>
+    <th>705</th>
+    <th>706</th>
+    <th>707</th>
+    <th>708</th>
+    <th>709</th>
+    <th>710</th>
+    <th>711</th>
+    <th>712</th>
+    <th>713</th>
+    <th>714</th>
+    <th>715</th>
+    <th>716</th>
+    <th>717</th>
+    <th>718</th>
+    <th>719</th>
+    <th>720</th>
+    <th>721</th>
+    <th>722</th>
+    <th>723</th>
+    <th>724</th>
+    <th>725</th>
+    <th>726</th>
+    <th>727</th>
+    <th>728</th>
+    <th>729</th>
+    <th>730</th>
+    <th>731</th>
+    <th>732</th>
+    <th>733</th>
+    <th>734</th>
+    <th>735</th>
+    <th>736</th>
+    <th>737</th>
+    <th>738</th>
+    <th>739</th>
+    <th>740</th>
+    <th>741</th>
+    <th>742</th>
+    <th>743</th>
+    <th>744</th>
+    <th>745</th>
+    <th>746</th>
+    <th>747</th>
+    <th>748</th>
+    <th>749</th>
+    <th>750</th>
+    <th>751</th>
+    <th>752</th>
+    <th>753</th>
+    <th>754</th>
+    <th>755</th>
+    <th>756</th>
+    <th>757</th>
+    <th>758</th>
+    <th>759</th>
+    <th>760</th>
+    <th>761</th>
+    <th>762</th>
+    <th>763</th>
+    <th>764</th>
+    <th>765</th>
+    <th>766</th>
+    <th>767</th>
+    <th>768</th>
+    <th>769</th>
+    <th>770</th>
+    <th>771</th>
+    <th>772</th>
+    <th>773</th>
+    <th>774</th>
+    <th>775</th>
+    <th>776</th>
+    <th>777</th>
+    <th>778</th>
+    <th>779</th>
+    <th>780</th>
+    <th>781</th>
+    <th>782</th>
+    <th>783</th>
+    <th>784</th>
+    <th>785</th>
+    <th>786</th>
+    <th>787</th>
+    <th>788</th>
+    <th>789</th>
+    <th>790</th>
+    <th>791</th>
+    <th>792</th>
+    <th>793</th>
+    <th>794</th>
+    <th>795</th>
+    <th>796</th>
+    <th>797</th>
+    <th>798</th>
+    <th>799</th>
+    <th>800</th>
+    <th>801</th>
+    <th>802</th>
+    <th>803</th>
+    <th>804</th>
+    <th>805</th>
+    <th>806</th>
+    <th>807</th>
+    <th>808</th>
+    <th>809</th>
+    <th>810</th>
+    <th>811</th>
+    <th>812</th>
+    <th>813</th>
+    <th>814</th>
+    <th>815</th>
+    <th>816</th>
+    <th>817</th>
+    <th>818</th>
+    <th>819</th>
+    <th>820</th>
+    <th>821</th>
+    <th>822</th>
+    <th>823</th>
+    <th>824</th>
+    <th>825</th>
+    <th>826</th>
+    <th>827</th>
+    <th>828</th>
+    <th>829</th>
+
+---
+
+## Page 5
+
+CONTENTS
+
+Page No.
+
+List of Figures ............................................. v
+Abstract .................................................. vii
+Introduction ............................................... 1
+Experimental Apparatus ................................. 2
+    Pump .................................................. 2
+    Test Loop ............................................. 2
+    Carbon Dioxide Stripping Devices .................. 6
+Instrumentation ........................................... 9
+Description of Tests ..................................... 12
+    Head-Flow-Power-Speed Performance ................ 12
+    Carbon Dioxide Stripping Tests .................... 12
+    Pump Tank Liquid and Gas Behavior ............... 14
+        Fountain Flow .................................. 14
+        Stripper Flow .................................. 14
+        Gas Bubble Behavior in the Pump Tank Volume 14
+    Priming .............................................. 14
+    Coastdown Characteristics .......................... 15
+Test Results .............................................. 15
+    Head-Flow-Power-Speed Performance ................ 15
+    Carbon Dioxide Stripping Effectiveness ........... 19
+    Pump Tank Liquid and Gas Behavior ............... 22
+        Fountain Flow .................................. 22
+        Stripper Flow .................................. 27
+        Gas Bubble Behavior in the Pump Tank Volume 27
+    Priming .............................................. 29
+    Coastdown Characteristics .......................... 31
+Conclusions ................................................ 31
+Acknowledgments ........................................... 32
+References ................................................ 32
+
+---
+
+## Page 6
+
+Appendix ............................................. 34
+    Nomenclature ........................................ 35
+    Table I ............................................. 36
+    Table II ............................................ 37
+    Table III ........................................... 38
+        Computations for:
+            Table I ....................................... 40
+            Table II ...................................... 41
+            Table III ..................................... 42
+
+---
+
+## Page 7
+
+LIST OF FIGURES
+
+<table>
+  <tr>
+    <th>Fig. No.</th>
+    <th>Captions</th>
+    <th>Page No.</th>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td>Cross Section of Pump</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td>Discharge Connection to Loop</td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td>Photo of Test Loop</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td>Stripper Configuration 1</td>
+    <td>7</td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td>Stripper Configuration 2</td>
+    <td>8</td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td>Stripper Configuration 5</td>
+    <td>10</td>
+  </tr>
+  <tr>
+    <td>7.</td>
+    <td>Venturi Calibration</td>
+    <td>11</td>
+  </tr>
+  <tr>
+    <td>8.</td>
+    <td>Motor Calibration</td>
+    <td>13</td>
+  </tr>
+  <tr>
+    <td>9.</td>
+    <td>Hydraulic Performance, 13-in. Impeller</td>
+    <td>16</td>
+  </tr>
+  <tr>
+    <td>10.</td>
+    <td>Hydraulic Performance, 11-in. Impeller</td>
+    <td>17</td>
+  </tr>
+  <tr>
+    <td>11.</td>
+    <td>Prerotation Baffle</td>
+    <td>18</td>
+  </tr>
+  <tr>
+    <td>12.</td>
+    <td>Head, Input Power, and Speed Versus Flow, 11-in. Impeller</td>
+    <td>20</td>
+  </tr>
+  <tr>
+    <td>13.</td>
+    <td>Hydraulic Performance, 11-in. Impeller, Efficiency Contours Superimposed</td>
+    <td>21</td>
+  </tr>
+  <tr>
+    <td>14.</td>
+    <td>Relative Effectiveness Versus Sweep Gas Flow</td>
+    <td>23</td>
+  </tr>
+  <tr>
+    <td>15.</td>
+    <td>Half-Life Versus Stripping Flow</td>
+    <td>24</td>
+  </tr>
+  <tr>
+    <td>16.</td>
+    <td>Relative Effectiveness Versus Jet Velocity</td>
+    <td>25</td>
+  </tr>
+  <tr>
+    <td>17.</td>
+    <td>Cross Section of Upper Labyrinth</td>
+    <td>26</td>
+  </tr>
+  <tr>
+    <td>18.</td>
+    <td>Fountain Flow Versus Speed, 11-in. Impeller</td>
+    <td>28</td>
+  </tr>
+  <tr>
+    <td>19.</td>
+    <td>Pump Inlet X-Section</td>
+    <td>30</td>
+  </tr>
+</table>
+
+---
+
+## Page 8
+
+<table>
+  <tr>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+    <th>11</th>
+    <th>12</th>
+    <th>13</th>
+    <th>14</th>
+    <th>15</th>
+    <th>16</th>
+    <th>17</th>
+    <th>18</th>
+    <th>19</th>
+    <th>20</th>
+    <th>21</th>
+    <th>22</th>
+    <th>23</th>
+    <th>24</th>
+    <th>25</th>
+    <th>26</th>
+    <th>27</th>
+    <th>28</th>
+    <th>29</th>
+    <th>30</th>
+    <th>31</th>
+    <th>32</th>
+    <th>33</th>
+    <th>34</th>
+    <th>35</th>
+    <th>36</th>
+    <th>37</th>
+    <th>38</th>
+    <th>39</th>
+    <th>40</th>
+    <th>41</th>
+    <th>42</th>
+    <th>43</th>
+    <th>44</th>
+    <th>45</th>
+    <th>46</th>
+    <th>47</th>
+    <th>48</th>
+    <th>49</th>
+    <th>50</th>
+    <th>51</th>
+    <th>52</th>
+    <th>53</th>
+    <th>54</th>
+    <th>55</th>
+    <th>56</th>
+    <th>57</th>
+    <th>58</th>
+    <th>59</th>
+    <th>60</th>
+    <th>61</th>
+    <th>62</th>
+    <th>63</th>
+    <th>64</th>
+    <th>65</th>
+    <th>66</th>
+    <th>67</th>
+    <th>68</th>
+    <th>69</th>
+    <th>70</th>
+    <th>71</th>
+    <th>72</th>
+    <th>73</th>
+    <th>74</th>
+    <th>75</th>
+    <th>76</th>
+    <th>77</th>
+    <th>78</th>
+    <th>79</th>
+    <th>80</th>
+    <th>81</th>
+    <th>82</th>
+    <th>83</th>
+    <th>84</th>
+    <th>85</th>
+    <th>86</th>
+    <th>87</th>
+    <th>88</th>
+    <th>89</th>
+    <th>90</th>
+    <th>91</th>
+    <th>92</th>
+    <th>93</th>
+    <th>94</th>
+    <th>95</th>
+    <th>96</th>
+    <th>97</th>
+    <th>98</th>
+    <th>99</th>
+    <th>100</th>
+    <th>101</th>
+    <th>102</th>
+    <th>103</th>
+    <th>104</th>
+    <th>105</th>
+    <th>106</th>
+    <th>107</th>
+    <th>108</th>
+    <th>109</th>
+    <th>110</th>
+    <th>111</th>
+    <th>112</th>
+    <th>113</th>
+    <th>114</th>
+    <th>115</th>
+    <th>116</th>
+    <th>117</th>
+    <th>118</th>
+    <th>119</th>
+    <th>120</th>
+    <th>121</th>
+    <th>122</th>
+    <th>123</th>
+    <th>124</th>
+    <th>125</th>
+    <th>126</th>
+    <th>127</th>
+    <th>128</th>
+    <th>129</th>
+    <th>130</th>
+    <th>131</th>
+    <th>132</th>
+    <th>133</th>
+    <th>134</th>
+    <th>135</th>
+    <th>136</th>
+    <th>137</th>
+    <th>138</th>
+    <th>139</th>
+    <th>140</th>
+    <th>141</th>
+    <th>142</th>
+    <th>143</th>
+    <th>144</th>
+    <th>145</th>
+    <th>146</th>
+    <th>147</th>
+    <th>148</th>
+    <th>149</th>
+    <th>150</th>
+    <th>151</th>
+    <th>152</th>
+    <th>153</th>
+    <th>154</th>
+    <th>155</th>
+    <th>156</th>
+    <th>157</th>
+    <th>158</th>
+    <th>159</th>
+    <th>160</th>
+    <th>161</th>
+    <th>162</th>
+    <th>163</th>
+    <th>164</th>
+    <th>165</th>
+    <th>166</th>
+    <th>167</th>
+    <th>168</th>
+    <th>169</th>
+    <th>170</th>
+    <th>171</th>
+    <th>172</th>
+    <th>173</th>
+    <th>174</th>
+    <th>175</th>
+    <th>176</th>
+    <th>177</th>
+    <th>178</th>
+    <th>179</th>
+    <th>180</th>
+    <th>181</th>
+    <th>182</th>
+    <th>183</th>
+    <th>184</th>
+    <th>185</th>
+    <th>186</th>
+    <th>187</th>
+    <th>188</th>
+    <th>189</th>
+    <th>190</th>
+    <th>191</th>
+    <th>192</th>
+    <th>193</th>
+    <th>194</th>
+    <th>195</th>
+    <th>196</th>
+    <th>197</th>
+    <th>198</th>
+    <th>199</th>
+    <th>200</th>
+    <th>201</th>
+    <th>202</th>
+    <th>203</th>
+    <th>204</th>
+    <th>205</th>
+    <th>206</th>
+    <th>207</th>
+    <th>208</th>
+    <th>209</th>
+    <th>210</th>
+    <th>211</th>
+    <th>212</th>
+    <th>213</th>
+    <th>214</th>
+    <th>215</th>
+    <th>216</th>
+    <th>217</th>
+    <th>218</th>
+    <th>219</th>
+    <th>220</th>
+    <th>221</th>
+    <th>222</th>
+    <th>223</th>
+    <th>224</th>
+    <th>225</th>
+    <th>226</th>
+    <th>227</th>
+    <th>228</th>
+    <th>229</th>
+    <th>230</th>
+    <th>231</th>
+    <th>232</th>
+    <th>233</th>
+    <th>234</th>
+    <th>235</th>
+    <th>236</th>
+    <th>237</th>
+    <th>238</th>
+    <th>239</th>
+    <th>240</th>
+    <th>241</th>
+    <th>242</th>
+    <th>243</th>
+    <th>244</th>
+    <th>245</th>
+    <th>246</th>
+    <th>247</th>
+    <th>248</th>
+    <th>249</th>
+    <th>250</th>
+    <th>251</th>
+    <th>252</th>
+    <th>253</th>
+    <th>254</th>
+    <th>255</th>
+    <th>256</th>
+    <th>257</th>
+    <th>258</th>
+    <th>259</th>
+    <th>260</th>
+    <th>261</th>
+    <th>262</th>
+    <th>263</th>
+    <th>264</th>
+    <th>265</th>
+    <th>266</th>
+    <th>267</th>
+    <th>268</th>
+    <th>269</th>
+    <th>270</th>
+    <th>271</th>
+    <th>272</th>
+    <th>273</th>
+    <th>274</th>
+    <th>275</th>
+    <th>276</th>
+    <th>277</th>
+    <th>278</th>
+    <th>279</th>
+    <th>280</th>
+    <th>281</th>
+    <th>282</th>
+    <th>283</th>
+    <th>284</th>
+    <th>285</th>
+    <th>286</th>
+    <th>287</th>
+    <th>288</th>
+    <th>289</th>
+    <th>290</th>
+    <th>291</th>
+    <th>292</th>
+    <th>293</th>
+    <th>294</th>
+    <th>295</th>
+    <th>296</th>
+    <th>297</th>
+    <th>298</th>
+    <th>299</th>
+    <th>300</th>
+    <th>301</th>
+    <th>302</th>
+    <th>303</th>
+    <th>304</th>
+    <th>305</th>
+    <th>306</th>
+    <th>307</th>
+    <th>308</th>
+    <th>309</th>
+    <th>310</th>
+    <th>311</th>
+    <th>312</th>
+    <th>313</th>
+    <th>314</th>
+    <th>315</th>
+    <th>316</th>
+    <th>317</th>
+    <th>318</th>
+    <th>319</th>
+    <th>320</th>
+    <th>321</th>
+    <th>322</th>
+    <th>323</th>
+    <th>324</th>
+    <th>325</th>
+    <th>326</th>
+    <th>327</th>
+    <th>328</th>
+    <th>329</th>
+    <th>330</th>
+    <th>331</th>
+    <th>332</th>
+    <th>333</th>
+    <th>334</th>
+    <th>335</th>
+    <th>336</th>
+    <th>337</th>
+    <th>338</th>
+    <th>339</th>
+    <th>340</th>
+    <th>341</th>
+    <th>342</th>
+    <th>343</th>
+    <th>344</th>
+    <th>345</th>
+    <th>346</th>
+    <th>347</th>
+    <th>348</th>
+    <th>349</th>
+    <th>350</th>
+    <th>351</th>
+    <th>352</th>
+    <th>353</th>
+    <th>354</th>
+    <th>355</th>
+    <th>356</th>
+    <th>357</th>
+    <th>358</th>
+    <th>359</th>
+    <th>360</th>
+    <th>361</th>
+    <th>362</th>
+    <th>363</th>
+    <th>364</th>
+    <th>365</th>
+    <th>366</th>
+    <th>367</th>
+    <th>368</th>
+    <th>369</th>
+    <th>370</th>
+    <th>371</th>
+    <th>372</th>
+    <th>373</th>
+    <th>374</th>
+    <th>375</th>
+    <th>376</th>
+    <th>377</th>
+    <th>378</th>
+    <th>379</th>
+    <th>380</th>
+    <th>381</th>
+    <th>382</th>
+    <th>383</th>
+    <th>384</th>
+    <th>385</th>
+    <th>386</th>
+    <th>387</th>
+    <th>388</th>
+    <th>389</th>
+    <th>390</th>
+    <th>391</th>
+    <th>392</th>
+    <th>393</th>
+    <th>394</th>
+    <th>395</th>
+    <th>396</th>
+    <th>397</th>
+    <th>398</th>
+    <th>399</th>
+    <th>400</th>
+    <th>401</th>
+    <th>402</th>
+    <th>403</th>
+    <th>404</th>
+    <th>405</th>
+    <th>406</th>
+    <th>407</th>
+    <th>408</th>
+    <th>409</th>
+    <th>410</th>
+    <th>411</th>
+    <th>412</th>
+    <th>413</th>
+    <th>414</th>
+    <th>415</th>
+    <th>416</th>
+    <th>417</th>
+    <th>418</th>
+    <th>419</th>
+    <th>420</th>
+    <th>421</th>
+    <th>422</th>
+    <th>423</th>
+    <th>424</th>
+    <th>425</th>
+    <th>426</th>
+    <th>427</th>
+    <th>428</th>
+    <th>429</th>
+    <th>430</th>
+    <th>431</th>
+    <th>432</th>
+    <th>433</th>
+    <th>434</th>
+    <th>435</th>
+    <th>436</th>
+    <th>437</th>
+    <th>438</th>
+    <th>439</th>
+    <th>440</th>
+    <th>441</th>
+    <th>442</th>
+    <th>443</th>
+    <th>444</th>
+    <th>445</th>
+    <th>446</th>
+    <th>447</th>
+    <th>448</th>
+    <th>449</th>
+    <th>450</th>
+    <th>451</th>
+    <th>452</th>
+    <th>453</th>
+    <th>454</th>
+    <th>455</th>
+    <th>456</th>
+    <th>457</th>
+    <th>458</th>
+    <th>459</th>
+    <th>460</th>
+    <th>461</th>
+    <th>462</th>
+    <th>463</th>
+    <th>464</th>
+    <th>465</th>
+    <th>466</th>
+    <th>467</th>
+    <th>468</th>
+    <th>469</th>
+    <th>470</th>
+    <th>471</th>
+    <th>472</th>
+    <th>473</th>
+    <th>474</th>
+    <th>475</th>
+    <th>476</th>
+    <th>477</th>
+    <th>478</th>
+    <th>479</th>
+    <th>480</th>
+    <th>481</th>
+    <th>482</th>
+    <th>483</th>
+    <th>484</th>
+    <th>485</th>
+    <th>486</th>
+    <th>487</th>
+    <th>488</th>
+    <th>489</th>
+    <th>490</th>
+    <th>491</th>
+    <th>492</th>
+    <th>493</th>
+    <th>494</th>
+    <th>495</th>
+    <th>496</th>
+    <th>497</th>
+    <th>498</th>
+    <th>499</th>
+    <th>500</th>
+    <th>501</th>
+    <th>502</th>
+    <th>503</th>
+    <th>504</th>
+    <th>505</th>
+    <th>506</th>
+    <th>507</th>
+    <th>508</th>
+    <th>509</th>
+    <th>510</th>
+    <th>511</th>
+    <th>512</th>
+    <th>513</th>
+    <th>514</th>
+    <th>515</th>
+    <th>516</th>
+    <th>517</th>
+    <th>518</th>
+    <th>519</th>
+    <th>520</th>
+    <th>521</th>
+    <th>522</th>
+    <th>523</th>
+    <th>524</th>
+    <th>525</th>
+    <th>526</th>
+    <th>527</th>
+    <th>528</th>
+    <th>529</th>
+    <th>530</th>
+    <th>531</th>
+    <th>532</th>
+    <th>533</th>
+    <th>534</th>
+    <th>535</th>
+    <th>536</th>
+    <th>537</th>
+    <th>538</th>
+    <th>539</th>
+    <th>540</th>
+    <th>541</th>
+    <th>542</th>
+    <th>543</th>
+    <th>544</th>
+    <th>545</th>
+    <th>546</th>
+    <th>547</th>
+    <th>548</th>
+    <th>549</th>
+    <th>550</th>
+    <th>551</th>
+    <th>552</th>
+    <th>553</th>
+    <th>554</th>
+    <th>555</th>
+    <th>556</th>
+    <th>557</th>
+    <th>558</th>
+    <th>559</th>
+    <th>560</th>
+    <th>561</th>
+    <th>562</th>
+    <th>563</th>
+    <th>564</th>
+    <th>565</th>
+    <th>566</th>
+    <th>567</th>
+    <th>568</th>
+    <th>569</th>
+    <th>570</th>
+    <th>571</th>
+    <th>572</th>
+    <th>573</th>
+    <th>574</th>
+    <th>575</th>
+    <th>576</th>
+    <th>577</th>
+    <th>578</th>
+    <th>579</th>
+    <th>580</th>
+    <th>581</th>
+    <th>582</th>
+    <th>583</th>
+    <th>584</th>
+    <th>585</th>
+    <th>586</th>
+    <th>587</th>
+    <th>588</th>
+    <th>589</th>
+    <th>590</th>
+    <th>591</th>
+    <th>592</th>
+    <th>593</th>
+    <th>594</th>
+    <th>595</th>
+    <th>596</th>
+    <th>597</th>
+    <th>598</th>
+    <th>599</th>
+    <th>600</th>
+    <th>601</th>
+    <th>602</th>
+    <th>603</th>
+    <th>604</th>
+    <th>605</th>
+    <th>606</th>
+    <th>607</th>
+    <th>608</th>
+    <th>609</th>
+    <th>610</th>
+    <th>611</th>
+    <th>612</th>
+    <th>613</th>
+    <th>614</th>
+    <th>615</th>
+    <th>616</th>
+    <th>617</th>
+    <th>618</th>
+    <th>619</th>
+    <th>620</th>
+    <th>621</th>
+    <th>622</th>
+    <th>623</th>
+    <th>624</th>
+    <th>625</th>
+    <th>626</th>
+    <th>627</th>
+    <th>628</th>
+    <th>629</th>
+    <th>630</th>
+    <th>631</th>
+    <th>632</th>
+    <th>633</th>
+    <th>634</th>
+    <th>635</th>
+    <th>636</th>
+    <th>637</th>
+    <th>638</th>
+    <th>639</th>
+    <th>640</th>
+    <th>641</th>
+    <th>642</th>
+    <th>643</th>
+    <th>644</th>
+    <th>645</th>
+    <th>646</th>
+    <th>647</th>
+    <th>648</th>
+    <th>649</th>
+    <th>650</th>
+    <th>651</th>
+    <th>652</th>
+    <th>653</th>
+    <th>654</th>
+    <th>655</th>
+    <th>656</th>
+    <th>657</th>
+    <th>658</th>
+    <th>659</th>
+    <th>660</th>
+    <th>661</th>
+    <th>662</th>
+    <th>663</th>
+    <th>664</th>
+    <th>665</th>
+    <th>666</th>
+    <th>667</th>
+    <th>668</th>
+    <th>669</th>
+    <th>670</th>
+    <th>671</th>
+    <th>672</th>
+    <th>673</th>
+    <th>674</th>
+    <th>675</th>
+    <th>676</th>
+    <th>677</th>
+    <th>678</th>
+    <th>679</th>
+    <th>680</th>
+    <th>681</th>
+    <th>682</th>
+    <th>683</th>
+    <th>684</th>
+    <th>685</th>
+    <th>686</th>
+    <th>687</th>
+    <th>688</th>
+    <th>689</th>
+    <th>690</th>
+    <th>691</th>
+    <th>692</th>
+    <th>693</th>
+    <th>694</th>
+    <th>695</th>
+    <th>696</th>
+    <th>697</th>
+    <th>698</th>
+    <th>699</th>
+    <th>700</th>
+    <th>701</th>
+    <th>702</th>
+    <th>703</th>
+    <th>704</th>
+    <th>705</th>
+    <th>706</th>
+    <th>707</th>
+    <th>708</th>
+    <th>709</th>
+    <th>710</th>
+    <th>711</th>
+    <th>712</th>
+    <th>713</th>
+    <th>714</th>
+    <th>715</th>
+    <th>716</th>
+    <th>717</th>
+    <th>718</th>
+    <th>719</th>
+    <th>720</th>
+    <th>721</th>
+    <th>722</th>
+    <th>723</th>
+    <th>724</th>
+    <th>725</th>
+    <th>726</th>
+    <th>727</th>
+    <th>728</th>
+    <th>729</th>
+    <th>730</th>
+    <th>731</th>
+    <th>732</th>
+    <th>733</th>
+    <th>734</th>
+    <th>735</th>
+    <th>736</th>
+    <th>737</th>
+    <th>738</th>
+    <th>739</th>
+    <th>740</th>
+    <th>741</th>
+    <th>742</th>
+    <th>743</th>
+    <th>744</th>
+    <th>745</th>
+    <th>746</th>
+    <th>747</th>
+    <th>748</th>
+    <th>749</th>
+    <th>750</th>
+    <th>751</th>
+    <th>752</th>
+    <th>753</th>
+    <th>754</th>
+    <th>755</th>
+    <th>756</th>
+    <th>757</th>
+    <th>758</th>
+    <th>759</th>
+    <th>760</th>
+    <th>761</th>
+    <th>762</th>
+    <th>763</th>
+    <th>764</th>
+    <th>765</th>
+    <th>766</th>
+    <th>767</th>
+    <th>768</th>
+    <th>769</th>
+    <th>770</th>
+    <th>771</th>
+    <th>772</th>
+    <th>773</th>
+    <th>774</th>
+    <th>775</th>
+    <th>776</th>
+    <th>777</th>
+    <th>778</th>
+    <th>779</th>
+    <th>780</th>
+    <th>781</th>
+    <th>782</th>
+    <th>783</th>
+    <th>784</th>
+    <th>785</th>
+    <th>786</th>
+    <th>787</th>
+    <th>788</th>
+    <th>789</th>
+    <th>790</th>
+    <th>791</th>
+    <th>792</th>
+    <th>793</th>
+    <th>794</th>
+    <th>795</th>
+    <th>796</th>
+    <th>797</th>
+    <th>798</th>
+    <th>799</th>
+    <th>800</th>
+    <th>801</th>
+    <th>802</th>
+    <th>803</th>
+    <th>804</th>
+    <th>805</th>
+    <th>806</th>
+    <th>807</th>
+    <th>808</th>
+    <th>809</th>
+    <th>810</th>
+    <th>811</th>
+    <th>812</th>
+    <th>813</th>
+    <th>814</th>
+    <th>815</th>
+    <th>816</th>
+    <th>817</th>
+    <th>818</th>
+    <th>819</th>
+    <th>820</th>
+    <th>821</th>
+    <th>822</th>
+    <th>823</th>
+    <th>824</th>
+    <th>825</th>
+    <th>826</th>
+    <th>827</th>
+    <th>828</th>
+    <th>829</th>
+
+---
+
+## Page 9
+
+ABSTRACT
+
+A vertical centrifugal sump-type pump utilizing commercially available impeller and volute designs was selected to circulate the fuel salt in the Molten Salt Reactor Experiment (MSRE). Tests were conducted in water to determine the adequacy of the pump design, to assist design of the prototype fuel pump, and to investigate the effectiveness of xenon removal with high velocity liquid jets contacting sweep gas in the pump tank. Hydraulic head characteristics were within +1 to -3 ft of manufacturers data for a given constant speed. Adequate and necessary provisions were devised to control the liquid and gas bubble behavior in the pump tank. The results of priming and coastdown tests are reported. During the gas removal tests, the fuel, xenon, and helium in the MSRE were simulated with distilled water, carbon dioxide, and air, respectively. The best configuration removed carbon dioxide from water at approximately 99% of the ideal removal rate when the stripping flow was 65 gpm and the sweep gas flow rate was 4 scfm.
+
+---
+
+## Page 10
+
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+
+---
+
+## Page 11
+
+WATER TEST DEVELOPMENT OF THE FUEL PUMP FOR THE MSRE
+
+P. G. Smith
+
+INTRODUCTION
+
+The Molten Salt Reactor Experiment (MSRE) is to be a low-pressure, high-temperature, graphite moderated circulating fuel nuclear reactor using fissile and fertile materials dissolved in molten fluoride salts and is designed for a heat generation rate of 10 Mw (1, 2, and 3). Its goals include proving the safe and reliable operation of this nuclear reactor concept and demonstrating the maintainability of molten salt machinery. The investigation reported herein is concerned with the pump required to circulate the fuel salt in the MSRE.
+
+A centrifugal sump-type pump consisting of a rotary element and pump tank was selected for this application. The rotary element includes the vertical shaft and underhung impeller, the shaft bearings, and the means for lubricating and cooling the bearings. The pump tank includes the volute (casing), suction and discharge nozzles, other nozzles for accommodating inert gas purge, fuel sampling and enrichment, liquid level sensing devices, a flange for mounting the rotary element, and various liquid bypass flows for degassing and removing xenon poison from the circulating fuel salt. The device used for removal of xenon will be referred to as a "stripper". Much of the design of the fuel pump was derived from the past experience with similar pumps for elevated temperature service which were developed during the Aircraft Nuclear Propulsion Program at Oak Ridge National Laboratory (4, 5, and 6).
+
+The initial phase of development and testing of the fuel pump was conducted with water to ascertain the capability of the pump to meet the hydraulic requirements of the fuel circuit and to remove from the circulating fuel the xenon which will be generated by the fissioning process. Data were taken on the head-flow-power-speed performance of the pump for two impeller outside diameters, 13 and 11 inches. Various baffles were devised to control splash, spray, and gas bubbles caused by the operation
+
+---
+
+## Page 12
+
+of the bypass flows in the pump tank. The ability of the pump to prime was determined at various liquid levels of interest. The coastdown characteristics of the pump were measured from various speeds and flows. Attempts were made to measure indirectly the effectiveness with which xenon poison might be removed from the circulating fuel using high velocity liquid jets in contact with gas in the pump tank. During this particular test the fuel and xenon were simulated, respectively, with distilled water and carbon dioxide; this gas is much more soluble in water than xenon is in molten salts of interest and in addition provides for convenient measurement of solubility.
+
+Pertinent information from these water tests were incorporated in the design of the prototype fuel pump and will be subjected to elevated temperature testing at MSRE design conditions.
+
+EXPERIMENTAL APPARATUS
+
+The experimental apparatus includes the pump, the test loop, and the stripper configurations. A description of each follows:
+
+Pump
+
+The pump is shown in Fig. 1 and includes a centrifugal impeller and volute with the impeller supported at the lower end of a vertical shaft, grease-lubricated bearings for supporting the shaft, bearing housing, pump tank bowl, and volute support. The pump tank bowl was fabricated of plexiglas to permit visual observation of the behavior of the liquid and the gas bubbles. Labyrinth-type seals were utilized on the impeller inlet shroud and on the impeller support shroud. The impeller support shroud labyrinth seal was supported on the impeller cover plate, which was sealed to the volute by an elastomeric O-ring. The volute discharge was connected to the pump tank discharge nozzle through a flexibly mounted bridge tube. The connection arrangement is shown in Fig. 2.
+
+Test Loop
+
+The test loop is shown in Fig. 3, which consists of the pump, piping, venturi flowmeter, throttle valve (globe type), stripper flow circuits
+
+---
+
+## Page 13
+
+MOTOR
+BEARING HOUSING
+SHAFT
+GREASE LUBRICATED BEARINGS
+VOLUTE SUPPORT
+SLINGER IMPELLER
+6-in.-OD TUBE
+PUMP TANK
+UPPER LABYRINTH
+FOUNTAIN FLOW
+FOUNTAIN FLOW
+LOWER LABYRINTH
+BAFFLE
+BAFFLE
+STRIPPER CONFIGURATION 5
+LIQUID LEVEL
+PREROTATION BAFFLE
+Fig. 1. Cross Section of Pump.
+
+---
+
+## Page 14
+
+PUMP TANK DISCHARGE NOZZLE
+PUMP TANK WALL
+BRIDGETUBE
+VOLUTE DISCHARGE
+
+Fig. 2. Discharge Connection to Loop.
+
+---
+
+## Page 15
+
+Fig. 3. Photo of Test Loop.
+
+---
+
+## Page 16
+
+(not shown), and a cooler. The pump was driven with a 60 hp d.c. variable speed motor. The vertical inlet pipe to the pump was fabricated of plexiglas to permit visual observation of the inlet flow conditions. A bundle of 1-in. diameter thin-wall tubes, 6-in. long, was added to the lower end of this pipe to reduce rotation of the water column. The cooler was installed in parallel with the main loop throttle valve. A part of the main loop flow was bypassed through the cooler to control the system temperature. The bypass flow was controlled by a throttle valve located in the bypass flow circuit. Stripper configuration flow was supplied through a tap located just downstream of the pump tank discharge nozzle. The stripper flow as well as the flow from the impeller upper labyrinth passed through the pump tank and re-entered the system at the impeller inlet. Throttle valves were used to control the stripper flow. Following the initial tests an orifice was added to the nearly vertical section of the loop between the discharge and the venturi flow meter to decrease the pressure drop through the main throttle valve.
+
+Carbon Dioxide Stripping Devices
+
+Tests were conducted wherein a portion of the pump discharge flow was introduced into the gas volume of the pump tank through high velocity jets (strippers). A number of configurations were investigated, starting with a single stream and progressing to configurations which gave increasingly more fresh liquid-gas interface.
+
+The strippers tested and identified in Table I (Appendix) are described as follows (in each test two strippers were used):
+
+1. Configuration 1 is shown in Fig. 4. The flow discharged from one side of the can through 1/4-in. holes. For this test the holes were submerged below the liquid surface in the pump tank.
+
+2. Configuration 2 is shown in Fig. 5. The lower end of the entry tube was closed and the beaker was packed with Inconel wool. The stripping flow entered the pump tank gas space in tangential direction as a spray. One beaker contained 84 spray holes, 1/8-in. in diameter, and the other contained 30 spray holes, 1/4-in. in diameter.
+
+---
+
+## Page 17
+
+UNCLASSIFIED
+ORNL-LR-DWG 60818
+
+PUMP TANK LIQUID LEVEL
+SIXTY 1/4-in. HOLES
+GRAVITY
+45°
+3/4-in. IPS
+5 in.
+6 1/2 in.
+5 in.
+
+Fig. 4. Stripper Configuration 1.
+
+---
+
+## Page 18
+
+UNCLASSIFIED
+ORNL-LR-DWG 60819
+
+GRAVITY
+PACKED WITH INCONEL WOOL
+DRAIN HOLES
+PUMP TANK LIQUID LEVEL
+
+Fig. 5. Stripper Configuration 2.
+
+---
+
+## Page 19
+
+3. Configuration 3 was the same as No. 2, except for the size of spray holes, and the number of holes. Each stripper contained 162 spray holes, 1/16-in. in diameter, with the beaker suspended such that the spray was circumferential.
+
+4. Configuration 4 was the same as No. 3, except the number of holes was reduced by a factor of two and the spray was directed radially inwards toward the pump shaft.
+
+5. Configuration 5 was a toroid constructed of pipe as shown in Fig. 6, and located in the pump tank as shown in Fig. 1. Each stripper contained two rows of 80 holes each, 1/16-in. in diameter.
+
+INSTRUMENTATION
+
+Instrumentation was provided to measure venturi pressure drop, discharge pressure, pump shaft speed, water temperature, motor input power, fountain flow, stripper flow, pH value of the water, and pump tank liquid level.
+
+Three different methods were used in measuring the venturi pressure drop: mercury manometer, difference between individual pressures measured at the inlet and throat, and by differential pressure transmitter. Calibration of the venturi was provided by the vendor, and it is shown in Fig. 7. Individual pressures at the inlet and throat were indicated on Bourdon tube gages, 0-30 psi range, 1/8 psi subdivision, and 1/4% accuracy. The differential pressure transmitter was read out on a differential gage, 0-50 psi range, 1/2 psi subdivision, 1/4% accuracy. The flow is estimated to be accurate within ± 3%.
+
+The discharge pressure was measured on a Bourdon tube gage, 0-100 psi range, 1/2 psi subdivision, and 1/4% accuracy.
+
+The pump shaft speed was measured by use of a 60-tooth gear mounted on the shaft, a magnetic pickup, and a counter which indicated directly in rpm.
+
+The water temperature was measured with a dial-type thermometer, 0 to 240 F range, 2 F subdivision.
+
+Motor input power data was obtained by two methods: power recorder, 0 to 40 kw range, 0.8 kw subdivision and power analyzer which indicated
+
+---
+
+## Page 20
+
+Fig. 6.  Stripper Configuration 5.
+
+---
+
+## Page 21
+
+Fig. 7. Venturi Calibration.
+
+---
+
+## Page 22
+
+current and voltage. The power measurements were in error during most of the testing with the 13-in.-o.d. impeller which preceded tests with the 11-in. impeller. During this period, investigations were conducted to locate and correct the source of error. Satisfactory power measurements were obtained with the 11-in. impeller. The motor calibration curve is shown in Fig. 8.
+
+The fountain flow was measured by directing the flow through 90° V-notch weirs and measuring the height of the flow column.
+
+The stripper flow was measured by use of rotameters.
+
+The pH value of the water was indicated with a Beckman pH meter, Model H-2, range 0 to 14 pH with an accuracy of 0.03 pH.
+
+The pump tank liquid level was indicated with a scale marked off in 0.1-in. divisions. Zero level corresponded with the center line of the volute.
+
+DESCRIPTION OF TESTS
+
+Head-Flow-Power-Speed Performance
+
+Hydraulic performance data were obtained over a wide range of operating conditions with impellers of 11- and 13-in. outside diameter. Two methods of operation were used: speed was varied (700 to 1300 rpm) at constant system resistance for several values of resistance with the 13-in. impeller, and system resistance was varied at constant speed for several values of speed (700 to 1300 rpm) with the 11-in. impeller. Data were obtained for computing head, flow, brake horsepower, and efficiency.
+
+Carbon Dioxide Stripping Tests
+
+A number of tests were performed with both impeller diameters to ascertain the change in effectiveness of CO₂ removal caused by various stripper configurations, flow rates, jet velocities, and sweep gas flow rates. Carbon dioxide in dry-ice form was added to the circulating distilled water in the system until saturation was achieved, after which time the stripper flow was started. Readings of pH of the water were taken versus time to determine the time required to reduce the CO₂ concentration by a factor of two. A total of 37 tests were performed.
+
+---
+
+## Page 23
+
+UNCLASSIFIED
+ORNL-LR-DWG 60821
+
+60-hp dc G.E. MOTOR
+SERIAL NO. 7287063
+
+850 rpm
+1160 rpm
+2400 rpm
+
+INPUT (kw)
+OUTPUT (hp)
+
+Fig. 8. Motor Calibration.
+
+---
+
+## Page 24
+
+An expression was derived to give the theoretical time required to reduce the CO\(_2\) concentration by one half. Comparison of the theoretical and experimental data is reported as relative effectiveness of the stripper.
+
+Pump Tank Liquid and Gas Behavior
+
+Fountain Flow
+
+Considerable testing was performed to observe the flow of water from the impeller upper labyrinth (flow up the shaft and return to the system through the pump tank volume) and to develope adequate control of the return of this flow into the pump tank liquid, keeping the splatter of water and gas bubble formation to a minimum (see Fig. 1).
+
+Clearances were varied between the shaft and the impeller upper labyrinth and the impeller upper shroud and seal plate. The corresponding fountain flows were measured.
+
+Stripper Flow
+
+The flow through the various stripper configurations was measured and baffling was developed to control splatter and gas bubble formation.
+
+Gas Bubble Behavior in the Pump Tank Volume
+
+Throughout all of the testing the formation and behavior of gas bubbles were observed in the pump tank volume. Baffling was devised to prevent entry of gas bubbles into the pump inlet from the pump tank volume.
+
+Priming
+
+The priming characteristics of the pump were checked at various static liquid levels in the pump tank. The ability of the pump to hold prime as the liquid level in the pump tank was being lowered was investigated. Data were obtained of head-flow-speed performance and of
+
+---
+
+## Page 25
+
+change in starting level for various starting levels as the pump was accelerated from zero to design speed.
+
+Coastdown Characteristics
+
+A number of coastdown tests were made from various pump operating conditions. The power supply to the pump drive motor was interrupted while the pump was operating at specific speed and flow conditions, and the time required to reach reduced system flow and pump speed was determined.
+
+TEST RESULTS
+
+Head-Flow-Power-Speed Performance
+
+Hydraulic performance data were obtained over a wide range of head and flow conditions at several speeds for the 8 in. x 6 in. volute, using impellers of 13- and 11-in. outside diameter. These tests with the 13-in. diameter impeller were conducted without a baffle in the pump inlet. The 13-in. impeller performance is presented in Fig. 9, which is a plot of head versus flow at various speeds. The flow is total flow consisting of system flow, fountain flow, and stripper flow. The corresponding data are tabulated in Table II (Appendix). Allis-Chalmers data are also shown for comparison. The heads obtained are increasingly lower than Allis-Chalmers data with decreasing flow at constant speed.
+
+The performance obtained with the 11-in. diameter impeller is presented in Fig. 10, which is a plot of head versus flow at various speeds. The flow is total flow consisting of system flow, fountain flow, and stripper flow. The corresponding data are tabulated in Table III (Appendix). Data for three different inlet configurations are shown: in two configurations a prerotation baffle was located at the inlet to the impeller; and the other configuration had none. The baffle consisted of two plates arranged in a cross as shown in Fig. 11; it had the effect of increasing the head at the lower range of flows on a constant speed line. There was essentially no difference in the results obtained with the two
+
+---
+
+## Page 26
+
+Fig. 9. Hydraulic Performance, 13-in. Impeller.
+
+---
+
+## Page 27
+
+UNCLASSIFIED
+ORNL-LR-DWG 60823
+
+ALLIS CHALMERS MFG. CO. IMPELLER-VOLUTE
+SIZE 8 x 6; TYPE E; IMPELLER P-482, 11-in. OD
+---ALLIS CHALMERS DATA
+---ORNL DATA
+O WITHOUT INLET BAFFLE 4-19-61
+• WITH INLET BAFFLE (4-in. LONG) 4-20-61
+△ WITH INLET BAFFLE (2 1/2-in. LONG) 6-19-61
+
+1300 rpm
+1150
+860
+700
+
+Fig. 10. Hydraulic Performance, 11-in. Impeller.
+
+---
+
+## Page 28
+
+UNCLASSIFIED
+ORNL-LR-DWG 60824
+
+8 in.
+
+LENGTH
+
+FLOW
+
+Fig. 11. Prerotation Baffle.
+
+---
+
+## Page 29
+
+sizes of baffles. Curves of head and pump input power versus flow at various speeds are shown in Fig. 12. The input power change versus flow for constant speed operation is slight.
+
+The prerotation baffle was not fully tested with the 13-in. impeller. Were such a baffle used with the 13-in. impeller, performance would be more nearly coincident with the published Allis-Chalmers data.
+
+From the power data obtained with the 11-in. diameter impeller, efficiency contours were computed which are shown in Fig. 13, superimposed on a plot of head-flow-speed data.
+
+Carbon Dioxide Stripping Effectiveness
+
+In the stripping tests, data were obtained to determine the time required to reduce the CO\(_2\) concentration by one half (half-life). The change in pH value of the distilled water was measured over a range from 4 to 6 versus time. For plotting purposes the pH values were converted to the logarithm of the molarity of CO\(_2\) to determine the half-life.
+
+Theoretical half-life (t = 0.69 V/Q\(_S\)) was computed for each test and compared with the experimental half-life to give relative effectiveness.
+
+The results of the carbon dioxide stripping tests are presented in Table I (Appendix). Related in the table are data pertaining to the stripper configurations, by-pass flows, liquid level in the pump tank, sweep gas flow rate, system volume, jet velocity, experimental half-life, ideal half-life, and relative effectiveness.
+
+The first six tests were preliminary; the flow was simply bypassed through the pump tank without passing through strippers. These tests were performed to provide a base from which to proceed with strippers. Values of relative effectiveness ranged from 10 to 40 percent.
+
+Tests 7 through 16 were concerned mainly with varying the stripper configuration. Other variables may be noted in the data shown in the table. Values of effectiveness ranged from 15 to 68 percent.
+
+From the results of tests through No. 16, configuration 5 (Fig. 6) was derived and used for the remainder of the tests, 17 through 39.
+
+---
+
+## Page 30
+
+Fig. 12. Head, Input Power, and Speed Versus Flow, 11-in. Impeller.
+
+---
+
+## Page 31
+
+Fig. 13. Hydraulic Performance, 11-in. Impeller, Efficiency Contours Superimposed.
+
+---
+
+## Page 32
+
+In tests 17 through 24, the flow and jet velocity were varied simultaneously at a constant sweep gas flow rate. The relative effectiveness varied from 27 to 99 percent.
+
+In tests 10, 13, 14, 17, 18, and 25 through 29, sweep gas flow rate was varied with the other variables held constant, and two stripper configurations were used. The relative effectiveness varied from 47 to 72 percent. These data are plotted in Fig. 14, Relative Effectiveness Versus Sweep Gas Flow, for two configurations.
+
+In tests 30, 32, 33, 35, and 39, the stripping flow was varied with the other variables held constant. The relative effectiveness varied from 70 to 90 percent. The results from these tests are shown in Fig. 15, Half-Life (defined on page 18) Versus Stripping Flow. Experimental and theoretical curves are shown.
+
+In tests 30, 31, 34, and 36, the jet velocity was varied with the other variables held constant. The relative effectiveness varied from 27 to 90 percent. The results are shown in Fig. 16, Relative Effectiveness Versus Jet Velocity.
+
+Configuration 5 was selected for the MSRE fuel pump, and was incorporated in the design of the prototype fuel pump. Tests 37 and 38 yielded effectiveness values of 52 and 55 percent, respectively. These tests were performed at the following conditions, reasonably attainable in the MSRE: stripping flow rate of 65 gpm, and sweep gas flow rates of 0.05 and 0.07 scfm, respectively.
+
+Pump Tank Liquid and Gas Behavior
+
+Fountain Flow
+
+Observations of the fountain flow from the impeller upper labyrinth (Fig. 17) revealed the need to control it; the slinger impeller was causing an undesirable spray. This spray was contained and controlled by use of a cover enclosing the labyrinth and slinger impeller, and having drain ports located at its lower end.
+
+Approximate measurements of the fountain flow were made using weirs located in the windows carrying the flow from the fountain into the pump
+
+---
+
+## Page 33
+
+Fig. 14. Relative Effectiveness Versus Sweep Gas Flow.
+
+---
+
+## Page 34
+
+UNCLASSIFIED
+ORNL-LR-DWG 60828
+
+TEST NUMBER
+30  32
+33  35  39
+
+EXPERIMENTAL
+THEORETICAL
+
+JET VELOCITY CONSTANT
+SWEEP GAS FLOW RATE CONSTANT
+STRIPPING CONFIGURATION CONSTANT
+
+Fig. 15. Half-Life Versus Stripping Flow.
+
+---
+
+## Page 35
+
+Fig. 16. Relative Effectiveness Versus Jet Velocity.
+
+---
+
+## Page 36
+
+UNCLASSIFIED
+ORNL-LR-DWG 60830
+
+SHAFT
+
+SLINGER IMPELLER
+
+CLEARANCE "A"
+
+LABYRINTH
+
+TOP EDGE OF IMPELLER
+
+CLEARANCE "B"
+
+CLEARANCE "C"
+
+Fig. 17. Cross Section of Upper Labyrinth.
+
+---
+
+## Page 37
+
+tank. Values of fountain flow for several labyrinth clearances are as follows:
+
+13-in. Diameter Impeller, 1450 gpm, 1030 rpm, 50 ft Head
+
+<table>
+  <tr>
+    <th>Configuration Number</th>
+    <th>Clearance "A"</th>
+    <th>Clearance "B"</th>
+    <th>Clearance "C"</th>
+    <th>Flow, gpm</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>0.015</td>
+    <td>0.015</td>
+    <td>0.090</td>
+    <td>7.5 - 10</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>0.015</td>
+    <td>0.040</td>
+    <td>0.090</td>
+    <td>10 - 12</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>0.015</td>
+    <td>0.040</td>
+    <td>0.250</td>
+    <td>10 - 12</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>0.015</td>
+    <td>0.060</td>
+    <td>0.250</td>
+    <td>15 - 17.5</td>
+  </tr>
+</table>
+
+Configuration 4 was used with the 11-in. diameter impeller and the fountain flow was measured at various speeds along a constant resistance line defined by 1300 gpm and 45 ft. The fountain flow versus speed is shown in Fig. 18. Configuration 4 was adopted for use on the prototype MSRE fuel pump.
+
+The direction of the fountain flow was observed over the range of conditions from which head-flow-speed data were obtained with both the 11-in. and 13-in. impellers. The flow of liquid was found always to be outward from the shaft annulus into the pump tank, which is the desired direction.
+
+Stripper Flow
+
+Considerable splatter of liquid resulted from impingement of this flow onto the volute and volute support. Control of this splatter was obtained through use of baffles installed on the stripper and on the volute support.
+
+Gas Bubble Behavior in the Pump Tank Volume
+
+Entrance of the fountain and stripper flows into the pump tank liquid caused gas bubble formation in the liquid. Control was obtained through use of a baffle installed on the volute which deflects bubbles radially
+
+*Each configuration was basically the same. Only the clearances were different.
+
+---
+
+## Page 38
+
+UNCLASSIFIED
+ORNL-LR-DWG 60831
+
+41-in.-dia IMPELLER
+1300-gal/min LOOP FLOW
+45-ft HEAD
+
+FOUNTAIN FLOW (gal/min)
+
+SHAFT SHAFT (rpm)
+
+Fig. 18. Fountain Flow Versus Speed, 11-in. Impeller.
+
+---
+
+## Page 39
+
+outwards in the tank and by forcing these two flows to enter the impeller inlet at the lowest elevation in the tank as shown in Fig. 19, which may be compared to Fig. 1.
+
+Primling
+
+Primling tests were conducted with the 13-in. impeller in which the pump was accelerated from zero to 1030 rpm in approximately 30 seconds, noting the change in pump tank liquid level and observing attainment of normal pump head and flow performance. The following operating levels were noted for the listed starting levels:
+
+<table>
+  <tr>
+    <th>Static Liquid Level*</th>
+    <th>Operating Liquid Level*</th>
+  </tr>
+  <tr>
+    <td>(in.)</td>
+    <td>(in.)</td>
+  </tr>
+  <tr>
+    <td colspan="2">13-in. impeller</td>
+  </tr>
+  <tr>
+    <td>+2</td>
+    <td>+1.2</td>
+  </tr>
+  <tr>
+    <td>+1.5</td>
+    <td>+0.6</td>
+  </tr>
+  <tr>
+    <td>+1</td>
+    <td>-0.9</td>
+  </tr>
+  <tr>
+    <td>+0.5</td>
+    <td>-2.1</td>
+  </tr>
+  <tr>
+    <td colspan="2">11-in. impeller</td>
+  </tr>
+  <tr>
+    <td>+2</td>
+    <td>+1</td>
+  </tr>
+  <tr>
+    <td>+1</td>
+    <td>-1.5</td>
+  </tr>
+  <tr>
+    <td>0</td>
+    <td>would not prime</td>
+  </tr>
+</table>
+
+Normal hydraulic performance was achieved at the end of pump acceleration for all runs except the 0.5-in. starting level with the 13-in. impeller and the zero level with the 11-in. impeller. The 13-in. impeller required an additional minute for priming at the 0.5-in. level and the 11-in. impeller would not prime at the zero level. These data should not be used for reactor system computations unless differences in volumes of system trapped gas are accounted for.
+
+*Reference level is center line of the volute. + is above center line.
+
+---
+
+## Page 40
+
+Fig. 19. Pump Inlet X-Section.
+
+---
+
+## Page 41
+
+Other priming tests were performed by lowering of the liquid level in the pump tank slowly with the pump running. A test was performed with the 13-in. diameter impeller operating at 1450 gpm, 50 ft head, and starting liquid level at 1 1/2-in. above center line of the volute. Ingassing began at approximately 4 1/2-in. below the center line of the volute. At 5 1/2 in. below the center line of the volute, the system flow dropped to 700 gpm, and 6 1/2 in. below the center line of the volute, the flow reduced to zero.
+
+A test was performed with the 11-in. impeller operating at 1250 gpm, 45 ft and starting liquid level at 1 1/2 in. above the center line of the volute. Ingassing began at approximately 3 in. below the center line of the volute. Vigorous ingassing and loss of head and flow began at 3 1/2 in. below the volute center line.
+
+Coastdown Characteristics
+
+Coastdown tests were performed on the drive motor and pump with the 13-in. impeller to determine the time required for the unit to stop after opening the drive motor circuit from the electric supply. Tests were performed on the same flow resistance line for operating speeds of 1150, 1030, and 860 rpm at flow rates of 1630, 1450, and 1210 gpm, respectively. Coastdown times to zero speed ranged from 10.1 to 10.4 sec., and for flow reduction to 540 gpm, the times ranged from 1.5 to 2.0 sec.
+
+CONCLUSIONS
+
+From the experimental hydraulic characteristics, the total head was found to deviate from reported data by +1 to -3 ft. It was found necessary to insert a prerotation baffle in the inlet to improve the head at reduced flows.
+
+Based on the water test results, a 11.5-in. diameter impeller will be required to meet the reactor design head and flow (48.5 ft and 1200 gpm). This dimension will be more precisely determined during the prototype fuel pump tests.
+
+---
+
+## Page 42
+
+Fountain flow was observed over the whole range of operation and found to be outward from the upper labyrinth into the pump tank, which is the desired direction. Gas bubbles created by the fountain and stripping flows were removed in the pump tank with assistance from the various baffles.
+
+With regard to priming, the pump would prime (full head and flow) instantaneously with speed at static levels of 1 in. or more above the center line of the volute.
+
+Gas stripping was accomplished in the pump tank with a relative effectiveness of up to 99 percent. Sweep gas flow rate, stripping flow, and jet velocity were found to have quite pronounced effects on the stripping rate of a given stripper configuration. It was concluded that the zenon removal rate will be primarily dependent on the fraction of fuel processed rather than on improved stripper configurations.
+
+The hydraulic characteristics were found to be adequate for the anticipated requirements of the fuel circuit of the MSRE. The required control of liquid and gas behavior in the pump tank was accomplished by the use of baffles.
+
+ACKNOWLEDGMENTS
+
+The following specific contributions are acknowledged which comprise the main talents required to complete the investigations: L. V. Wilson, design; F. F. Blankenship, devised stripping tests; R. F. Apple, chemical aspects of stripping tests; and J. M. Coburn, test operation, data taking, and computations.
+
+REFERENCES
+
+1. R. B. Briggs, MSRP Quar. Prog. Rep. for Period August 1, 1960 to February 28, 1961, ORNL-3122, June 20, 1961.
+2. R. B. Briggs, MSRP Prog. Rep. for Period March 1 to August 31, 1961, ORNL-3215, January 12, 1962.
+3. S. E. Beall, W. L. Breazeale, B. W. Kinyon, Molten-Salt Reactor Experiment Preliminary Hazards Report, ORNL-CF 61-2-46, February 28, 1961.
+
+---
+
+## Page 43
+
+4. A. G. Grindell, W. F. Boudreau, H. W. Savage, "Development of Centrifugal Pumps for Operation with Liquid Metals and Molten Salts at 1100-1500 F", Nuclear Science and Engineering, Vol. 7, No. 1, 1960, pp 83-91.
+
+5. H. W. Savage, Components of the Fused-Salt and Sodium Circuits of the Aircraft Reactor Experiment, ORNL-2348, Feb. 15, 1958.
+
+6. A. G. Grindell, "Correlation of Cavitation Inception Data for a Centrifugal Pump Operating in Water and in Sodium-Potassium Alloy (NaK)", ASME Trans., Series D, Dec. 1960, pp 821-828.
+
+---
+
+## Page 44
+
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+
+---
+
+## Page 45
+
+APPENDIX
+
+Nomenclature
+Table I
+Table II
+Table III
+Computations
+
+---
+
+## Page 46
+
+<table>
+  <tr>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+    <th>11</th>
+    <th>12</th>
+    <th>13</th>
+    <th>14</th>
+    <th>15</th>
+    <th>16</th>
+    <th>17</th>
+    <th>18</th>
+    <th>19</th>
+    <th>20</th>
+    <th>21</th>
+    <th>22</th>
+    <th>23</th>
+    <th>24</th>
+    <th>25</th>
+    <th>26</th>
+    <th>27</th>
+    <th>28</th>
+    <th>29</th>
+    <th>30</th>
+    <th>31</th>
+    <th>32</th>
+    <th>33</th>
+    <th>34</th>
+    <th>35</th>
+    <th>36</th>
+    <th>37</th>
+    <th>38</th>
+    <th>39</th>
+    <th>40</th>
+    <th>41</th>
+    <th>42</th>
+    <th>43</th>
+    <th>44</th>
+    <th>45</th>
+    <th>46</th>
+    <th>47</th>
+    <th>48</th>
+    <th>49</th>
+    <th>50</th>
+    <th>51</th>
+    <th>52</th>
+    <th>53</th>
+    <th>54</th>
+    <th>55</th>
+    <th>56</th>
+    <th>57</th>
+    <th>58</th>
+    <th>59</th>
+    <th>60</th>
+    <th>61</th>
+    <th>62</th>
+    <th>63</th>
+    <th>64</th>
+    <th>65</th>
+    <th>66</th>
+    <th>67</th>
+    <th>68</th>
+    <th>69</th>
+    <th>70</th>
+    <th>71</th>
+    <th>72</th>
+    <th>73</th>
+    <th>74</th>
+    <th>75</th>
+    <th>76</th>
+    <th>77</th>
+    <th>78</th>
+    <th>79</th>
+    <th>80</th>
+    <th>81</th>
+    <th>82</th>
+    <th>83</th>
+    <th>84</th>
+    <th>85</th>
+    <th>86</th>
+    <th>87</th>
+    <th>88</th>
+    <th>89</th>
+    <th>90</th>
+    <th>91</th>
+    <th>92</th>
+    <th>93</th>
+    <th>94</th>
+    <th>95</th>
+    <th>96</th>
+    <th>97</th>
+    <th>98</th>
+    <th>99</th>
+    <th>100</th>
+    <th>101</th>
+    <th>102</th>
+    <th>103</th>
+    <th>104</th>
+    <th>105</th>
+    <th>106</th>
+    <th>107</th>
+    <th>108</th>
+    <th>109</th>
+    <th>110</th>
+    <th>111</th>
+    <th>112</th>
+    <th>113</th>
+    <th>114</th>
+    <th>115</th>
+    <th>116</th>
+    <th>117</th>
+    <th>118</th>
+    <th>119</th>
+    <th>120</th>
+    <th>121</th>
+    <th>122</th>
+    <th>123</th>
+    <th>124</th>
+    <th>125</th>
+    <th>126</th>
+    <th>127</th>
+    <th>128</th>
+    <th>129</th>
+    <th>130</th>
+    <th>131</th>
+    <th>132</th>
+    <th>133</th>
+    <th>134</th>
+    <th>135</th>
+    <th>136</th>
+    <th>137</th>
+    <th>138</th>
+    <th>139</th>
+    <th>140</th>
+    <th>141</th>
+    <th>142</th>
+    <th>143</th>
+    <th>144</th>
+    <th>145</th>
+    <th>146</th>
+    <th>147</th>
+    <th>148</th>
+    <th>149</th>
+    <th>150</th>
+    <th>151</th>
+    <th>152</th>
+    <th>153</th>
+    <th>154</th>
+    <th>155</th>
+    <th>156</th>
+    <th>157</th>
+    <th>158</th>
+    <th>159</th>
+    <th>160</th>
+    <th>161</th>
+    <th>162</th>
+    <th>163</th>
+    <th>164</th>
+    <th>165</th>
+    <th>166</th>
+    <th>167</th>
+    <th>168</th>
+    <th>169</th>
+    <th>170</th>
+    <th>171</th>
+    <th>172</th>
+    <th>173</th>
+    <th>174</th>
+    <th>175</th>
+    <th>176</th>
+    <th>177</th>
+    <th>178</th>
+    <th>179</th>
+    <th>180</th>
+    <th>181</th>
+    <th>182</th>
+    <th>183</th>
+    <th>184</th>
+    <th>185</th>
+    <th>186</th>
+    <th>187</th>
+    <th>188</th>
+    <th>189</th>
+    <th>190</th>
+    <th>191</th>
+    <th>192</th>
+    <th>193</th>
+    <th>194</th>
+    <th>195</th>
+    <th>196</th>
+    <th>197</th>
+    <th>198</th>
+    <th>199</th>
+    <th>200</th>
+    <th>201</th>
+    <th>202</th>
+    <th>203</th>
+    <th>204</th>
+    <th>205</th>
+    <th>206</th>
+    <th>207</th>
+    <th>208</th>
+    <th>209</th>
+    <th>210</th>
+    <th>211</th>
+    <th>212</th>
+    <th>213</th>
+    <th>214</th>
+    <th>215</th>
+    <th>216</th>
+    <th>217</th>
+    <th>218</th>
+    <th>219</th>
+    <th>220</th>
+    <th>221</th>
+    <th>222</th>
+    <th>223</th>
+    <th>224</th>
+    <th>225</th>
+    <th>226</th>
+    <th>227</th>
+    <th>228</th>
+    <th>229</th>
+    <th>230</th>
+    <th>231</th>
+    <th>232</th>
+    <th>233</th>
+    <th>234</th>
+    <th>235</th>
+    <th>236</th>
+    <th>237</th>
+    <th>238</th>
+    <th>239</th>
+    <th>240</th>
+    <th>241</th>
+    <th>242</th>
+    <th>243</th>
+    <th>244</th>
+    <th>245</th>
+    <th>246</th>
+    <th>247</th>
+    <th>248</th>
+    <th>249</th>
+    <th>250</th>
+    <th>251</th>
+    <th>252</th>
+    <th>253</th>
+    <th>254</th>
+    <th>255</th>
+    <th>256</th>
+    <th>257</th>
+    <th>258</th>
+    <th>259</th>
+    <th>260</th>
+    <th>261</th>
+    <th>262</th>
+    <th>263</th>
+    <th>264</th>
+    <th>265</th>
+    <th>266</th>
+    <th>267</th>
+    <th>268</th>
+    <th>269</th>
+    <th>270</th>
+    <th>271</th>
+    <th>272</th>
+    <th>273</th>
+    <th>274</th>
+    <th>275</th>
+    <th>276</th>
+    <th>277</th>
+    <th>278</th>
+    <th>279</th>
+    <th>280</th>
+    <th>281</th>
+    <th>282</th>
+    <th>283</th>
+    <th>284</th>
+    <th>285</th>
+    <th>286</th>
+    <th>287</th>
+    <th>288</th>
+    <th>289</th>
+    <th>290</th>
+    <th>291</th>
+    <th>292</th>
+    <th>293</th>
+    <th>294</th>
+    <th>295</th>
+    <th>296</th>
+    <th>297</th>
+    <th>298</th>
+    <th>299</th>
+    <th>300</th>
+    <th>301</th>
+    <th>302</th>
+    <th>303</th>
+    <th>304</th>
+    <th>305</th>
+    <th>306</th>
+    <th>307</th>
+    <th>308</th>
+    <th>309</th>
+    <th>310</th>
+    <th>311</th>
+    <th>312</th>
+    <th>313</th>
+    <th>314</th>
+    <th>315</th>
+    <th>316</th>
+    <th>317</th>
+    <th>318</th>
+    <th>319</th>
+    <th>320</th>
+    <th>321</th>
+    <th>322</th>
+    <th>323</th>
+    <th>324</th>
+    <th>325</th>
+    <th>326</th>
+    <th>327</th>
+    <th>328</th>
+    <th>329</th>
+    <th>330</th>
+    <th>331</th>
+    <th>332</th>
+    <th>333</th>
+    <th>334</th>
+    <th>335</th>
+    <th>336</th>
+    <th>337</th>
+    <th>338</th>
+    <th>339</th>
+    <th>340</th>
+    <th>341</th>
+    <th>342</th>
+    <th>343</th>
+    <th>344</th>
+    <th>345</th>
+    <th>346</th>
+    <th>347</th>
+    <th>348</th>
+    <th>349</th>
+    <th>350</th>
+    <th>351</th>
+    <th>352</th>
+    <th>353</th>
+    <th>354</th>
+    <th>355</th>
+    <th>356</th>
+    <th>357</th>
+    <th>358</th>
+    <th>359</th>
+    <th>360</th>
+    <th>361</th>
+    <th>362</th>
+    <th>363</th>
+    <th>364</th>
+    <th>365</th>
+    <th>366</th>
+    <th>367</th>
+    <th>368</th>
+    <th>369</th>
+    <th>370</th>
+    <th>371</th>
+    <th>372</th>
+    <th>373</th>
+    <th>374</th>
+    <th>375</th>
+    <th>376</th>
+    <th>377</th>
+    <th>378</th>
+    <th>379</th>
+    <th>380</th>
+    <th>381</th>
+    <th>382</th>
+    <th>383</th>
+    <th>384</th>
+    <th>385</th>
+    <th>386</th>
+    <th>387</th>
+    <th>388</th>
+    <th>389</th>
+    <th>390</th>
+    <th>391</th>
+    <th>392</th>
+    <th>393</th>
+    <th>394</th>
+    <th>395</th>
+    <th>396</th>
+    <th>397</th>
+    <th>398</th>
+    <th>399</th>
+    <th>400</th>
+    <th>401</th>
+    <th>402</th>
+    <th>403</th>
+    <th>404</th>
+    <th>405</th>
+    <th>406</th>
+    <th>407</th>
+    <th>408</th>
+    <th>409</th>
+    <th>410</th>
+    <th>411</th>
+    <th>412</th>
+    <th>413</th>
+    <th>414</th>
+    <th>415</th>
+    <th>416</th>
+    <th>417</th>
+    <th>418</th>
+    <th>419</th>
+    <th>420</th>
+    <th>421</th>
+    <th>422</th>
+    <th>423</th>
+    <th>424</th>
+    <th>425</th>
+    <th>426</th>
+    <th>427</th>
+    <th>428</th>
+    <th>429</th>
+    <th>430</th>
+    <th>431</th>
+    <th>432</th>
+    <th>433</th>
+    <th>434</th>
+    <th>435</th>
+    <th>436</th>
+    <th>437</th>
+    <th>438</th>
+    <th>439</th>
+    <th>440</th>
+    <th>441</th>
+    <th>442</th>
+    <th>443</th>
+    <th>444</th>
+    <th>445</th>
+    <th>446</th>
+    <th>447</th>
+    <th>448</th>
+    <th>449</th>
+    <th>450</th>
+    <th>451</th>
+    <th>452</th>
+    <th>453</th>
+    <th>454</th>
+    <th>455</th>
+    <th>456</th>
+    <th>457</th>
+    <th>458</th>
+    <th>459</th>
+    <th>460</th>
+    <th>461</th>
+    <th>462</th>
+    <th>463</th>
+    <th>464</th>
+    <th>465</th>
+    <th>466</th>
+    <th>467</th>
+    <th>468</th>
+    <th>469</th>
+    <th>470</th>
+    <th>471</th>
+    <th>472</th>
+    <th>473</th>
+    <th>474</th>
+    <th>475</th>
+    <th>476</th>
+    <th>477</th>
+    <th>478</th>
+    <th>479</th>
+    <th>480</th>
+    <th>481</th>
+    <th>482</th>
+    <th>483</th>
+    <th>484</th>
+    <th>485</th>
+    <th>486</th>
+    <th>487</th>
+    <th>488</th>
+    <th>489</th>
+    <th>490</th>
+    <th>491</th>
+    <th>492</th>
+    <th>493</th>
+    <th>494</th>
+    <th>495</th>
+    <th>496</th>
+    <th>497</th>
+    <th>498</th>
+    <th>499</th>
+    <th>500</th>
+    <th>501</th>
+    <th>502</th>
+    <th>503</th>
+    <th>504</th>
+    <th>505</th>
+    <th>506</th>
+    <th>507</th>
+    <th>508</th>
+    <th>509</th>
+    <th>510</th>
+    <th>511</th>
+    <th>512</th>
+    <th>513</th>
+    <th>514</th>
+    <th>515</th>
+    <th>516</th>
+    <th>517</th>
+    <th>518</th>
+    <th>519</th>
+    <th>520</th>
+    <th>521</th>
+    <th>522</th>
+    <th>523</th>
+    <th>524</th>
+    <th>525</th>
+    <th>526</th>
+    <th>527</th>
+    <th>528</th>
+    <th>529</th>
+    <th>530</th>
+    <th>531</th>
+    <th>532</th>
+    <th>533</th>
+    <th>534</th>
+    <th>535</th>
+    <th>536</th>
+    <th>537</th>
+    <th>538</th>
+    <th>539</th>
+    <th>540</th>
+    <th>541</th>
+    <th>542</th>
+    <th>543</th>
+    <th>544</th>
+    <th>545</th>
+    <th>546</th>
+    <th>547</th>
+    <th>548</th>
+    <th>549</th>
+    <th>550</th>
+    <th>551</th>
+    <th>552</th>
+    <th>553</th>
+    <th>554</th>
+    <th>555</th>
+    <th>556</th>
+    <th>557</th>
+    <th>558</th>
+    <th>559</th>
+    <th>560</th>
+    <th>561</th>
+    <th>562</th>
+    <th>563</th>
+    <th>564</th>
+    <th>565</th>
+    <th>566</th>
+    <th>567</th>
+    <th>568</th>
+    <th>569</th>
+    <th>570</th>
+    <th>571</th>
+    <th>572</th>
+    <th>573</th>
+    <th>574</th>
+    <th>575</th>
+    <th>576</th>
+    <th>577</th>
+    <th>578</th>
+    <th>579</th>
+    <th>580</th>
+    <th>581</th>
+    <th>582</th>
+    <th>583</th>
+    <th>584</th>
+    <th>585</th>
+    <th>586</th>
+    <th>587</th>
+    <th>588</th>
+    <th>589</th>
+    <th>590</th>
+    <th>591</th>
+    <th>592</th>
+    <th>593</th>
+    <th>594</th>
+    <th>595</th>
+    <th>596</th>
+    <th>597</th>
+    <th>598</th>
+    <th>599</th>
+    <th>600</th>
+    <th>601</th>
+    <th>602</th>
+    <th>603</th>
+    <th>604</th>
+    <th>605</th>
+    <th>606</th>
+    <th>607</th>
+    <th>608</th>
+    <th>609</th>
+    <th>610</th>
+    <th>611</th>
+    <th>612</th>
+    <th>613</th>
+    <th>614</th>
+    <th>615</th>
+    <th>616</th>
+    <th>617</th>
+    <th>618</th>
+    <th>619</th>
+    <th>620</th>
+    <th>621</th>
+    <th>622</th>
+    <th>623</th>
+    <th>624</th>
+    <th>625</th>
+    <th>626</th>
+    <th>627</th>
+    <th>628</th>
+    <th>629</th>
+    <th>630</th>
+    <th>631</th>
+    <th>632</th>
+    <th>633</th>
+    <th>634</th>
+    <th>635</th>
+    <th>636</th>
+    <th>637</th>
+    <th>638</th>
+    <th>639</th>
+    <th>640</th>
+    <th>641</th>
+    <th>642</th>
+    <th>643</th>
+    <th>644</th>
+    <th>645</th>
+    <th>646</th>
+    <th>647</th>
+    <th>648</th>
+    <th>649</th>
+    <th>650</th>
+    <th>651</th>
+    <th>652</th>
+    <th>653</th>
+    <th>654</th>
+    <th>655</th>
+    <th>656</th>
+    <th>657</th>
+    <th>658</th>
+    <th>659</th>
+    <th>660</th>
+    <th>661</th>
+    <th>662</th>
+    <th>663</th>
+    <th>664</th>
+    <th>665</th>
+    <th>666</th>
+    <th>667</th>
+    <th>668</th>
+    <th>669</th>
+    <th>670</th>
+    <th>671</th>
+    <th>672</th>
+    <th>673</th>
+    <th>674</th>
+    <th>675</th>
+    <th>676</th>
+    <th>677</th>
+    <th>678</th>
+    <th>679</th>
+    <th>680</th>
+    <th>681</th>
+    <th>682</th>
+    <th>683</th>
+    <th>684</th>
+    <th>685</th>
+    <th>686</th>
+    <th>687</th>
+    <th>688</th>
+    <th>689</th>
+    <th>690</th>
+    <th>691</th>
+    <th>692</th>
+    <th>693</th>
+    <th>694</th>
+    <th>695</th>
+    <th>696</th>
+    <th>697</th>
+    <th>698</th>
+    <th>699</th>
+    <th>700</th>
+    <th>701</th>
+    <th>702</th>
+    <th>703</th>
+    <th>704</th>
+    <th>705</th>
+    <th>706</th>
+    <th>707</th>
+    <th>708</th>
+    <th>709</th>
+    <th>710</th>
+    <th>711</th>
+    <th>712</th>
+    <th>713</th>
+    <th>714</th>
+    <th>715</th>
+    <th>716</th>
+    <th>717</th>
+    <th>718</th>
+    <th>719</th>
+    <th>720</th>
+    <th>721</th>
+    <th>722</th>
+    <th>723</th>
+    <th>724</th>
+    <th>725</th>
+    <th>726</th>
+    <th>727</th>
+    <th>728</th>
+    <th>729</th>
+    <th>730</th>
+    <th>731</th>
+    <th>732</th>
+    <th>733</th>
+    <th>734</th>
+    <th>735</th>
+    <th>736</th>
+    <th>737</th>
+    <th>738</th>
+    <th>739</th>
+    <th>740</th>
+    <th>741</th>
+    <th>742</th>
+    <th>743</th>
+    <th>744</th>
+    <th>745</th>
+    <th>746</th>
+    <th>747</th>
+    <th>748</th>
+    <th>749</th>
+    <th>750</th>
+    <th>751</th>
+    <th>752</th>
+    <th>753</th>
+    <th>754</th>
+    <th>755</th>
+    <th>756</th>
+    <th>757</th>
+    <th>758</th>
+    <th>759</th>
+    <th>760</th>
+    <th>761</th>
+    <th>762</th>
+    <th>763</th>
+    <th>764</th>
+    <th>765</th>
+    <th>766</th>
+    <th>767</th>
+    <th>768</th>
+    <th>769</th>
+    <th>770</th>
+    <th>771</th>
+    <th>772</th>
+    <th>773</th>
+    <th>774</th>
+    <th>775</th>
+    <th>776</th>
+    <th>777</th>
+    <th>778</th>
+    <th>779</th>
+    <th>780</th>
+    <th>781</th>
+    <th>782</th>
+    <th>783</th>
+    <th>784</th>
+    <th>785</th>
+    <th>786</th>
+    <th>787</th>
+    <th>788</th>
+    <th>789</th>
+    <th>790</th>
+    <th>791</th>
+    <th>792</th>
+    <th>793</th>
+    <th>794</th>
+    <th>795</th>
+    <th>796</th>
+    <th>797</th>
+    <th>798</th>
+    <th>799</th>
+    <th>800</th>
+    <th>801</th>
+    <th>802</th>
+    <th>803</th>
+    <th>804</th>
+    <th>805</th>
+    <th>806</th>
+    <th>807</th>
+    <th>808</th>
+    <th>809</th>
+    <th>810</th>
+    <th>811</th>
+    <th>812</th>
+    <th>813</th>
+    <th>814</th>
+    <th>815</th>
+    <th>816</th>
+    <th>817</th>
+    <th>818</th>
+    <th>819</th>
+    <th>820</th>
+    <th>821</th>
+    <th>822</th>
+    <th>823</th>
+    <th>824</th>
+    <th>825</th>
+    <th>826</th>
+    <th>827</th>
+    <th>828</th>
+    <th>829</th>
+
+---
+
+## Page 47
+
+NOMENCLATURE
+
+t,    Half-life, min.
+V,    System volume, gal.
+Q_s,  Stripping flow, gal/min.
+C,    CO_2 concentration, pH reading
+q,    Sweep gas flow rate, ft^3/min.
+e,    Relative effectiveness, dimensionless
+Q,    Total flow, gal/min.
+H,    Total head, ft.
+v,    Jet velocity, ft/sec.
+
+---
+
+## Page 48
+
+<table>
+  <tr>
+    <th rowspan="2">Test No.</th>
+    <th rowspan="2">No. of Holes</th>
+    <th rowspan="2">Diameter of Holes (in.)</th>
+    <th colspan="2">By-Pass Flow (gpm)</th>
+    <th rowspan="2">Liquid Level<sup>a</sup> (in.)</th>
+    <th rowspan="2">Swear Gas (Air) Flow (cm)</th>
+    <th rowspan="2">Direction of Stripper Flow</th>
+    <th rowspan="2">Jet Velocity (ft/sec)</th>
+    <th rowspan="2">System Volume (gal)</th>
+    <th rowspan="2">Total By-Pass Flow (gpm)</th>
+    <th colspan="2">Half-Life, t (min)</th>
+    <th rowspan="2">Relative Effectiveness (%)</th>
+  </tr>
+  <tr>
+    <th>Stripper Fountain</th>
+    <th>Experimental<sup>c</sup></th>
+    <th>Theoretical</th>
+  </tr>
+  <tr><td>1</td><td>35</td><td>8</td><td>4.0</td><td>0</td><td>Submerged</td><td>96</td><td>42</td><td>15.0</td><td>1.57</td><td>1.57</td><td>10.5</td></tr>
+  <tr><td>2</td><td>36</td><td>8</td><td>4.0</td><td>0</td><td>"</td><td>96</td><td>42</td><td>16.0</td><td>1.57</td><td>1.57</td><td>9.8</td></tr>
+  <tr><td>3</td><td>18</td><td>15</td><td>4.0</td><td>0.1</td><td>"</td><td>96</td><td>32</td><td>12.0</td><td>2.06</td><td>2.06</td><td>17.2</td></tr>
+  <tr><td>4</td><td>18</td><td>15</td><td>4.0</td><td>0.1</td><td>"</td><td>96</td><td>32</td><td>8.0</td><td>2.06</td><td>2.06</td><td>24.2</td></tr>
+  <tr><td>5</td><td>35</td><td>15</td><td>4.0</td><td>0.1</td><td>"</td><td>96</td><td>50</td><td>10.0</td><td>1.34</td><td>1.34</td><td>13.4</td></tr>
+  <tr><td>6</td><td>15</td><td>4.0</td><td>0.1</td><td>"</td><td>96</td><td>15</td><td>11.0</td><td>4.43</td><td>4.43</td><td>40.5</td></tr>
+  <tr><td>7</td><td>60</td><td>1/16</td><td>26</td><td>1.5</td><td>0.1</td><td>4.6</td><td>91</td><td>41</td><td>10.0</td><td>1.22</td><td>1.22</td><td>15.5</td></tr>
+  <tr><td>9</td><td>2</td><td>84</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>Circumferential</td><td>8.9</td><td>88</td><td>50</td><td>3.0</td><td>1.22</td><td>40.6</td></tr>
+  <tr><td>10</td><td>324</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>2.6</td><td>1.22</td><td>46.9</td></tr>
+  <tr><td>12</td><td>324</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>3.2</td><td>1.32</td><td>41.7</td></tr>
+  <tr><td>13</td><td>324</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>1.8</td><td>1.22</td><td>67.7</td></tr>
+  <tr><td>14</td><td>324</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>2.2</td><td>1.22</td><td>55.4</td></tr>
+  <tr><td>15</td><td>324</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>6.8</td><td>4.06</td><td>59.7</td></tr>
+  <tr><td>16</td><td>4</td><td>162</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.1</td><td>Radially inward</td><td>37.0</td><td>88</td><td>50</td><td>2.0</td><td>1.22</td><td>61.0</td></tr>
+  <tr><td>17</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>1.7</td><td>1.22</td><td>72.8</td></tr>
+  <tr><td>18</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>1.7</td><td>1.22</td><td>71.8</td></tr>
+  <tr><td>19</td><td>200</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>46.2</td><td>88</td><td>65</td><td>1.0</td><td>0.94</td><td>98.9</td></tr>
+  <tr><td>20</td><td>200</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>46.2</td><td>88</td><td>65</td><td>0.9</td><td>0.94</td><td>99.0</td></tr>
+  <tr><td>21</td><td>200</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>46.2</td><td>88</td><td>65</td><td>0.9</td><td>0.72</td><td>80.8</td></tr>
+  <tr><td>22</td><td>200</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>46.2</td><td>88</td><td>65</td><td>0.9</td><td>0.72</td><td>82.7</td></tr>
+  <tr><td>23</td><td>215</td><td>1/16</td><td>44</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>37.8</td><td>88</td><td>59</td><td>1.1</td><td>1.03</td><td>96.8</td></tr>
+  <tr><td>24</td><td>215</td><td>1/16</td><td>44</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>37.8</td><td>88</td><td>59</td><td>1.0</td><td>1.03</td><td>98.0</td></tr>
+  <tr><td>25</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.05</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>2.5</td><td>1.22</td><td>48.8</td></tr>
+  <tr><td>26</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.05</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>2.5</td><td>1.22</td><td>48.8</td></tr>
+  <tr><td>27</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>0.07</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>2.4</td><td>1.22</td><td>50.8</td></tr>
+  <tr><td>28</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>1.0</td><td>"</td><td>18.5</td><td>88</td><td>50</td><td>2.2</td><td>1.22</td><td>53.0</td></tr>
+  <tr><td>29</td><td>320</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>37.0</td><td>88</td><td>50</td><td>1.4</td><td>1.22</td><td>89.6</td></tr>
+  <tr><td>30</td><td>160</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>29.6</td><td>88</td><td>50</td><td>1.5</td><td>1.22</td><td>83.6</td></tr>
+  <tr><td>31</td><td>200</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>37.0</td><td>88</td><td>59</td><td>1.4</td><td>1.04</td><td>73.8</td></tr>
+  <tr><td>32</td><td>200</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>37.0</td><td>88</td><td>65</td><td>1.4</td><td>0.84</td><td>78.3</td></tr>
+  <tr><td>33</td><td>228</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>37.0</td><td>88</td><td>65</td><td>1.6</td><td>1.22</td><td>76.3</td></tr>
+  <tr><td>34</td><td>240</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>27.0</td><td>88</td><td>75</td><td>1.2</td><td>0.81</td><td>70.2</td></tr>
+  <tr><td>35</td><td>274</td><td>1/16</td><td>60</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>22.1</td><td>88</td><td>20</td><td>1.7</td><td>1.22</td><td>71.7</td></tr>
+  <tr><td>36</td><td>280</td><td>1/16</td><td>35</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>28.8</td><td>88</td><td>65</td><td>1.7</td><td>0.94</td><td>55.3</td></tr>
+  <tr><td>37d</td><td>290</td><td>1/16</td><td>20</td><td>15</td><td>1.5</td><td>0.07</td><td>"</td><td>28.8</td><td>88</td><td>65</td><td>1.7</td><td>0.94</td><td>55.3</td></tr>
+  <tr><td>38</td><td>300</td><td>1/16</td><td>62</td><td>15</td><td>1.5</td><td>4.3</td><td>"</td><td>34.8</td><td>88</td><td>77</td><td>1.1</td><td>0.79</td><td>72.2</td></tr>
+</table>
+
+<sup>a</sup> See appendix for computations relative to indicated columns.
+<sup>b</sup> Level referred to centerline of volute.
+<sup>c</sup> Data from R. G. Apple, Reactor Chemistry Division.
+<sup>d</sup> System flow, 1200 gpm head, 48.5 ft.
+
+---
+
+## Page 49
+
+<table>
+  <tr>
+    <th rowspan="2">Speed (rpm)</th>
+    <th colspan="2">Motor Input Power Recorder</th>
+    <th colspan="2">Motor Input Power Analyzer</th>
+    <th colspan="2">Discharge Pressure</th>
+    <th colspan="2">Venturi</th>
+    <th colspan="2">Stripper Flow</th>
+    <th colspan="2">Fountain Flow</th>
+    <th colspan="2">Total Flow</th>
+    <th colspan="2">Change in Velocity Head</th>
+    <th colspan="2">Total Head</th>
+  </tr>
+  <tr>
+    <th>Reading</th>
+    <th>kw</th>
+    <th>v</th>
+    <th>amp</th>
+    <th>kw</th>
+    <th>psig</th>
+    <th>ft</th>
+    <th>Inlet (psig)</th>
+    <th>Throat (psig)</th>
+    <th>Δp (psi)</th>
+    <th>Δp Gage Flow</th>
+    <th>Circuit 1</th>
+    <th>Circuit 2</th>
+    <th>Fountain Flow (gpm)</th>
+    <th>Total Flow (gpm)</th>
+    <th>Change in Velocity Head (ft)</th>
+    <th>Total Head (ft)</th>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>1.30</td>
+    <td>5.2</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>11.0</td>
+    <td>24.4</td>
+    <td>8.0</td>
+    <td>4.2</td>
+    <td>3.8</td>
+    <td>3.2</td>
+    <td>840</td>
+    <td>74</td>
+    <td>13.0</td>
+    <td>74</td>
+    <td>13.0</td>
+    <td>9</td>
+    <td>875</td>
+    <td>0.98</td>
+    <td>25.38</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>2.45</td>
+    <td>9.8</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>16.2</td>
+    <td>37.4</td>
+    <td>11.6</td>
+    <td>6.1</td>
+    <td>5.5</td>
+    <td>5.2</td>
+    <td>1032</td>
+    <td>88</td>
+    <td>14.4</td>
+    <td>88</td>
+    <td>14.4</td>
+    <td>12</td>
+    <td>1073</td>
+    <td>1.47</td>
+    <td>38.87</td>
+  </tr>
+  <tr>
+    <td>1030</td>
+    <td>4.25</td>
+    <td>17.0</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>23.1</td>
+    <td>53.3</td>
+    <td>16.4</td>
+    <td>8.4</td>
+    <td>8.0</td>
+    <td>7.4</td>
+    <td>1248</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>15</td>
+    <td>1298</td>
+    <td>2.15</td>
+    <td>55.45</td>
+  </tr>
+  <tr>
+    <td>1150</td>
+    <td>5.95</td>
+    <td>23.8</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>28.5</td>
+    <td>65.4</td>
+    <td>20.0</td>
+    <td>10.2</td>
+    <td>9.8</td>
+    <td>9.3</td>
+    <td>1375</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>17</td>
+    <td>1427</td>
+    <td>2.61</td>
+    <td>68.01</td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>8.65</td>
+    <td>34.6</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>36.1</td>
+    <td>83.4</td>
+    <td>25.5</td>
+    <td>13.0</td>
+    <td>12.5</td>
+    <td>12.2</td>
+    <td>1550</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>20</td>
+    <td>1605</td>
+    <td>3.35</td>
+    <td>86.75</td>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>1.40</td>
+    <td>5.6</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>9.2</td>
+    <td>21.2</td>
+    <td>8.2</td>
+    <td>2.4</td>
+    <td>5.9</td>
+    <td>5.5</td>
+    <td>1070</td>
+    <td>68</td>
+    <td>11.9</td>
+    <td>68</td>
+    <td>11.9</td>
+    <td>9</td>
+    <td>1103</td>
+    <td>1.58</td>
+    <td>22.78</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>2.65</td>
+    <td>10.6</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>13.6</td>
+    <td>31.4</td>
+    <td>12.0</td>
+    <td>3.1</td>
+    <td>8.9</td>
+    <td>8.5</td>
+    <td>1315</td>
+    <td>84</td>
+    <td>14.7</td>
+    <td>84</td>
+    <td>14.7</td>
+    <td>12</td>
+    <td>1356</td>
+    <td>2.35</td>
+    <td>33.75</td>
+  </tr>
+  <tr>
+    <td>1030</td>
+    <td>4.65</td>
+    <td>18.6</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>19.4</td>
+    <td>44.8</td>
+    <td>16.9</td>
+    <td>4.2</td>
+    <td>12.6</td>
+    <td>12.3</td>
+    <td>1620</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>15</td>
+    <td>1670</td>
+    <td>3.56</td>
+    <td>48.36</td>
+  </tr>
+  <tr>
+    <td>1150</td>
+    <td>6.60</td>
+    <td>26.4</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>23.9</td>
+    <td>55.2</td>
+    <td>20.6</td>
+    <td>5.0</td>
+    <td>15.6</td>
+    <td>15.4</td>
+    <td>1745</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>17</td>
+    <td>1797</td>
+    <td>3.93</td>
+    <td>59.13</td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>9.50</td>
+    <td>38.0</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>30.2</td>
+    <td>69.6</td>
+    <td>22.9</td>
+    <td>9.0</td>
+    <td>18.9</td>
+    <td>15.4</td>
+    <td>1930</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>20</td>
+    <td>1985</td>
+    <td>3.74</td>
+    <td>73.34</td>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>1.50</td>
+    <td>6.0</td>
+    <td>86</td>
+    <td>71</td>
+    <td>6.1</td>
+    <td>7.9</td>
+    <td>18.2</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>7.3</td>
+    <td>1185</td>
+    <td>45</td>
+    <td>15.7</td>
+    <td>45</td>
+    <td>15.7</td>
+    <td>9</td>
+    <td>1225</td>
+    <td>1.92</td>
+    <td>20.17</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>2.70</td>
+    <td>10.8</td>
+    <td>108</td>
+    <td>106</td>
+    <td>11.4</td>
+    <td>11.7</td>
+    <td>27.0</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>11.0</td>
+    <td>1450</td>
+    <td>56</td>
+    <td>19.5</td>
+    <td>56</td>
+    <td>19.5</td>
+    <td>12</td>
+    <td>1501</td>
+    <td>2.88</td>
+    <td>29.88</td>
+  </tr>
+  <tr>
+    <td>1030</td>
+    <td>4.75</td>
+    <td>19.0</td>
+    <td>130</td>
+    <td>150</td>
+    <td>19.5</td>
+    <td>16.7</td>
+    <td>38.6</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>15.5</td>
+    <td>1735</td>
+    <td>70</td>
+    <td>24.5</td>
+    <td>70</td>
+    <td>24.5</td>
+    <td>15</td>
+    <td>1799</td>
+    <td>4.15</td>
+    <td>42.75</td>
+  </tr>
+  <tr>
+    <td>1150</td>
+    <td>6.70</td>
+    <td>26.8</td>
+    <td>145</td>
+    <td>187</td>
+    <td>27.1</td>
+    <td>20.7</td>
+    <td>47.8</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>19.5</td>
+    <td>1990</td>
+    <td>76</td>
+    <td>26.6</td>
+    <td>76</td>
+    <td>26.6</td>
+    <td>17</td>
+    <td>2021</td>
+    <td>5.22</td>
+    <td>53.02</td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>9.90</td>
+    <td>39.6</td>
+    <td>164</td>
+    <td>245</td>
+    <td>40.2</td>
+    <td>26.5</td>
+    <td>62.2</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>25.0</td>
+    <td>2270</td>
+    <td>86</td>
+    <td>30.0</td>
+    <td>86</td>
+    <td>30.0</td>
+    <td>20</td>
+    <td>2340</td>
+    <td>5.81</td>
+    <td>68.01</td>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>1.30</td>
+    <td>5.2</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>10.3</td>
+    <td>23.8</td>
+    <td>6.5</td>
+    <td>2.0</td>
+    <td>4.3</td>
+    <td>4.2</td>
+    <td>955</td>
+    <td>69</td>
+    <td>12.0</td>
+    <td>69</td>
+    <td>12.0</td>
+    <td>9</td>
+    <td>988</td>
+    <td>1.25</td>
+    <td>25.05</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>2.55</td>
+    <td>10.2</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>15.2</td>
+    <td>35.2</td>
+    <td>9.4</td>
+    <td>2.6</td>
+    <td>6.8</td>
+    <td>6.5</td>
+    <td>1145</td>
+    <td>85</td>
+    <td>14.9</td>
+    <td>85</td>
+    <td>14.9</td>
+    <td>12</td>
+    <td>1187</td>
+    <td>1.81</td>
+    <td>37.01</td>
+  </tr>
+  <tr>
+    <td>1030</td>
+    <td>4.40</td>
+    <td>17.6</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>21.6</td>
+    <td>49.9</td>
+    <td>13.1</td>
+    <td>3.4</td>
+    <td>9.8</td>
+    <td>9.5</td>
+    <td>1380</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>15</td>
+    <td>1430</td>
+    <td>2.59</td>
+    <td>52.49</td>
+  </tr>
+  <tr>
+    <td>1150</td>
+    <td>6.10</td>
+    <td>24.4</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>26.6</td>
+    <td>61.4</td>
+    <td>16.1</td>
+    <td>4.0</td>
+    <td>12.1</td>
+    <td>11.8</td>
+    <td>1355</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>17</td>
+    <td>1578</td>
+    <td>3.23</td>
+    <td>64.63</td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>9.00</td>
+    <td>36.0</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>34.0</td>
+    <td>78.5</td>
+    <td>20.4</td>
+    <td>4.8</td>
+    <td>15.6</td>
+    <td>15.6</td>
+    <td>1710</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>20</td>
+    <td>1765</td>
+    <td>4.00</td>
+    <td>82.50</td>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>1.25</td>
+    <td>5.0</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>11.3</td>
+    <td>26.1</td>
+    <td>6.8</td>
+    <td>3.8</td>
+    <td>3.0</td>
+    <td>2.7</td>
+    <td>760</td>
+    <td>72</td>
+    <td>12.6</td>
+    <td>72</td>
+    <td>12.6</td>
+    <td>9</td>
+    <td>794</td>
+    <td>0.81</td>
+    <td>26.91</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>2.35</td>
+    <td>9.4</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>16.8</td>
+    <td>38.8</td>
+    <td>9.9</td>
+    <td>5.1</td>
+    <td>4.8</td>
+    <td>4.2</td>
+    <td>960</td>
+    <td>90</td>
+    <td>15.9</td>
+    <td>90</td>
+    <td>15.9</td>
+    <td>12</td>
+    <td>1004</td>
+    <td>1.29</td>
+    <td>40.09</td>
+  </tr>
+  <tr>
+    <td>1030</td>
+    <td>4.00</td>
+    <td>16.0</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>23.6</td>
+    <td>54.5</td>
+    <td>13.8</td>
+    <td>7.1</td>
+    <td>6.6</td>
+    <td>6.1</td>
+    <td>1135</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>15</td>
+    <td>1185</td>
+    <td>1.79</td>
+    <td>56.29</td>
+  </tr>
+  <tr>
+    <td>1150</td>
+    <td>5.70</td>
+    <td>23.5</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>29.4</td>
+    <td>68.2</td>
+    <td>17.0</td>
+    <td>8.8</td>
+    <td>8.2</td>
+    <td>7.6</td>
+    <td>1265</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>17</td>
+    <td>1317</td>
+    <td>2.22</td>
+    <td>70.42</td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>8.60</td>
+    <td>34.4</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>37.3</td>
+    <td>86.2</td>
+    <td>21.2</td>
+    <td>11.0</td>
+    <td>10.2</td>
+    <td>10.0</td>
+    <td>1412</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>100</td>
+    <td>17.5</td>
+    <td>20</td>
+    <td>1467</td>
+    <td>2.75</td>
+    <td>88.95</td>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>1.40</td>
+    <td>5.6</td>
+    <td>82</td>
+    <td>68</td>
+    <td>5.6</td>
+    <td>9.6</td>
+    <td>22.2</td>
+    <td>5.1</td>
+    <td></td>
+    <td></td>
+    <td>5.3</td>
+    <td>1010</td>
+    <td>48</td>
+    <td>16.8</td>
+    <td>48</td>
+    <td>16.8</td>
+    <td>9</td>
+    <td>1052</td>
+    <td>1.42</td>
+    <td>23.62</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>2.60</td>
+    <td>10.4</td>
+    <td>105</td>
+    <td>101</td>
+    <td>10.6</td>
+    <td>14.4</td>
+    <td>33.3</td>
+    <td>7.4</td>
+    <td></td>
+    <td></td>
+    <td>7.8</td>
+    <td>1225</td>
+    <td>69</td>
+    <td>24.1</td>
+    <td>69</td>
+    <td>24.1</td>
+    <td>12</td>
+    <td>1285</td>
+    <td>2.11</td>
+    <td>35.41</td>
+  </tr>
+  <tr>
+    <td>1037</td>
+    <td>4.61</td>
+    <td>18.4</td>
+    <td>130</td>
+    <td>143</td>
+    <td>18.6</td>
+    <td>20.8</td>
+    <td>48.1</td>
+    <td>10.2</td>
+    <td></td>
+    <td></td>
+    <td>11.1</td>
+    <td>1460</td>
+    <td>70</td>
+    <td>24.5</td>
+    <td>70</td>
+    <td>24.5</td>
+    <td>15</td>
+    <td>1524</td>
+    <td>2.97</td>
+    <td>51.07</td>
+  </tr>
+  <tr>
+    <td>1154</td>
+    <td>6.40</td>
+    <td>26.4</td>
+    <td>146</td>
+    <td>176</td>
+    <td>25.7</td>
+    <td>25.5</td>
+    <td>58.9</td>
+    <td>12.5</td>
+    <td></td>
+    <td></td>
+    <td>13.7</td>
+    <td>1625</td>
+    <td>80</td>
+    <td>28.0</td>
+    <td>80</td>
+    <td>28.0</td>
+    <td>17</td>
+    <td>1698</td>
+    <td>3.68</td>
+    <td>62.58</td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>9.40</td>
+    <td>37.6</td>
+    <td>164</td>
+    <td>228</td>
+    <td>37.4</td>
+    <td>32.4</td>
+    <td>74.9</td>
+    <td>15.6</td>
+    <td></td>
+    <td></td>
+    <td>17.5</td>
+    <td>1875</td>
+    <td>92</td>
+    <td>32.2</td>
+    <td>92</td>
+    <td>32.2</td>
+    <td>20</td>
+    <td>1999</td>
+    <td>4.92</td>
+    <td>79.82</td>
+  </tr>
+</table>
+
+*See appendix for computations relative to indicated columns.
+
+---
+
+## Page 50
+
+Table III. Head-Flow-Speed-Power Data for 11-in. Impeller on MERE Primary Pump Circulating H2O
+
+<table>
+  <tr>
+    <th rowspan="2">Speed (rpm)</th>
+    <th colspan="2">Motor Input Power Recorder</th>
+    <th colspan="2">Motor Input Power Analyzer</th>
+    <th colspan="2">Discharge Pressure</th>
+    <th colspan="2">Venturi</th>
+    <th colspan="2">Stripping Flow</th>
+    <th colspan="2">Fountain Flow</th>
+    <th colspan="2">Total Flow</th>
+    <th colspan="2">Change in Velocity Head</th>
+    <th colspan="2">Total Head</th>
+    <th colspan="2">Pump Power Input</th>
+    <th colspan="2">Water Horsepower</th>
+    <th colspan="2">Efficiency (%)</th>
+  </tr>
+  <tr>
+    <th>Reading</th>
+    <th>kw</th>
+    <th>v</th>
+    <th>amp</th>
+    <th>kw</th>
+    <th>psig</th>
+    <th>ft</th>
+    <th>AP (cm Hg)</th>
+    <th>Flow (gpm)</th>
+    <th>Circuits</th>
+    <th>%</th>
+    <th>Flow (gpm)</th>
+    <th>Flow (gpm)</th>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>ft</th>
+    <th>ft</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</th>
+    <th>hp</
+
+---
+
+## Page 51
+
+<table>
+  <tr>
+    <th rowspan="2">Speed (rpm)</th>
+    <th colspan="2">Motor Input Power Recorder</th>
+    <th colspan="2">Motor Input Power Analyzer</th>
+    <th colspan="2">Discharge Pressure</th>
+    <th colspan="2">Venturi</th>
+    <th colspan="4">Stripping Flow</th>
+    <th colspan="2">Fountain Flow</th>
+    <th colspan="2">Total Flow</th>
+    <th colspan="2">Change in Velocity Head</th>
+    <th colspan="2">Total Head</th>
+    <th colspan="2">Pump Power Input</th>
+    <th colspan="2">Water Horsepower</th>
+    <th colspan="2">Efficiency (%)</th>
+  </tr>
+  <tr>
+    <th>Reading</th>
+    <th>kW</th>
+    <th>v</th>
+    <th>amp</th>
+    <th>kW</th>
+    <th>psig</th>
+    <th>ft</th>
+    <th>ΔP</th>
+    <th>Flow</th>
+    <th>(cm Hg)</th>
+    <th>(gpm)</th>
+    <th>Circuits</th>
+    <th>(%)</th>
+    <th>Flow</th>
+    <th>(gpm)</th>
+    <th>Flow</th>
+    <th>(gpm)</th>
+    <th>Head</th>
+    <th>(ft)</th>
+    <th>Head</th>
+    <th>(ft)</th>
+    <th>Input</th>
+    <th>(hp)</th>
+    <th>Input</th>
+    <th>(hp)</th>
+    <th>Efficiency</th>
+    <th>(%)</th>
+  </tr>
+  <tr>
+    <td colspan="24"><b>Prerotation Baffle: 2 1/2 in. Long</b></td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>4.80</td>
+    <td>19.2</td>
+    <td>159</td>
+    <td>122</td>
+    <td>19.4</td>
+    <td>30.6</td>
+    <td>70.4</td>
+    <td>6.2</td>
+    <td>480</td>
+    <td>83</td>
+    <td>88</td>
+    <td>85</td>
+    <td>85</td>
+    <td>59.5</td>
+    <td>20.0</td>
+    <td>599</td>
+    <td>0.40</td>
+    <td>70.75</td>
+    <td>23.4</td>
+    <td>9.98</td>
+    <td>42.6</td>
+  </tr>
+  <tr>
+    <td>4.65</td>
+    <td>18.6</td>
+    <td>159</td>
+    <td>116</td>
+    <td>18.4</td>
+    <td>29.3</td>
+    <td>67.4</td>
+    <td>14.3</td>
+    <td>740</td>
+    <td>80</td>
+    <td>77</td>
+    <td>83</td>
+    <td>82</td>
+    <td>57.0</td>
+    <td>20.0</td>
+    <td>817</td>
+    <td>0.85</td>
+    <td>68.20</td>
+    <td>22.7</td>
+    <td>14.10</td>
+    <td>62.2</td>
+  </tr>
+  <tr>
+    <td>4.60</td>
+    <td>18.4</td>
+    <td>159</td>
+    <td>112</td>
+    <td>18.3</td>
+    <td>27.8</td>
+    <td>64.7</td>
+    <td>22.8</td>
+    <td>915</td>
+    <td>82</td>
+    <td>79</td>
+    <td>80</td>
+    <td>56.0</td>
+    <td>20.0</td>
+    <td>991</td>
+    <td>1.26</td>
+    <td>65.46</td>
+    <td>22.5</td>
+    <td>16.38</td>
+    <td>72.8</td>
+  </tr>
+  <tr>
+    <td>4.70</td>
+    <td>18.5</td>
+    <td>159</td>
+    <td>121</td>
+    <td>18.1</td>
+    <td>26.9</td>
+    <td>61.9</td>
+    <td>17.0</td>
+    <td>1200</td>
+    <td>77</td>
+    <td>75</td>
+    <td>76</td>
+    <td>53.0</td>
+    <td>20.0</td>
+    <td>1273</td>
+    <td>2.07</td>
+    <td>59.91</td>
+    <td>23.3</td>
+    <td>19.00</td>
+    <td>81.9</td>
+  </tr>
+  <tr>
+    <td>4.80</td>
+    <td>19.2</td>
+    <td>159</td>
+    <td>124</td>
+    <td>19.7</td>
+    <td>22.5</td>
+    <td>52.0</td>
+    <td>50.8</td>
+    <td>1370</td>
+    <td>70</td>
+    <td>70</td>
+    <td>70</td>
+    <td>49.0</td>
+    <td>20.0</td>
+    <td>1444</td>
+    <td>2.61</td>
+    <td>59.41</td>
+    <td>23.0</td>
+    <td>18.88</td>
+    <td>82.8</td>
+  </tr>
+  <tr>
+    <td>4.90</td>
+    <td>19.6</td>
+    <td>158</td>
+    <td>126</td>
+    <td>20.7</td>
+    <td>20.7</td>
+    <td>47.8</td>
+    <td>63.0</td>
+    <td>1530</td>
+    <td>65</td>
+    <td>72</td>
+    <td>65</td>
+    <td>48.7</td>
+    <td>20.0</td>
+    <td>1597</td>
+    <td>3.26</td>
+    <td>51.11</td>
+    <td>24.5</td>
+    <td>20.62</td>
+    <td>84.2</td>
+  </tr>
+  <tr>
+    <td>5.00</td>
+    <td>20.0</td>
+    <td>158</td>
+    <td>129</td>
+    <td>20.5</td>
+    <td>18.3</td>
+    <td>42.3</td>
+    <td>80.0</td>
+    <td>1730</td>
+    <td>62</td>
+    <td>70</td>
+    <td>63</td>
+    <td>45.5</td>
+    <td>20.0</td>
+    <td>1792</td>
+    <td>4.12</td>
+    <td>46.42</td>
+    <td>25.1</td>
+    <td>21.10</td>
+    <td>84.0</td>
+  </tr>
+  <tr>
+    <td>5.10</td>
+    <td>20.4</td>
+    <td>158</td>
+    <td>132</td>
+    <td>21.0</td>
+    <td>16.3</td>
+    <td>37.6</td>
+    <td>93.0</td>
+    <td>1880</td>
+    <td>58</td>
+    <td>60</td>
+    <td>60</td>
+    <td>43.0</td>
+    <td>20.0</td>
+    <td>1943</td>
+    <td>4.82</td>
+    <td>43.47</td>
+    <td>25.5</td>
+    <td>21.32</td>
+    <td>82.0</td>
+  </tr>
+  <tr>
+    <td colspan="24"><b>Prerotation Baffle: 4 in. Long</b></td>
+  </tr>
+  <tr>
+    <td>1300</td>
+    <td>4.25</td>
+    <td>17.0</td>
+    <td>162</td>
+    <td>104</td>
+    <td>16.8</td>
+    <td>30.2</td>
+    <td>69.8</td>
+    <td>11.0</td>
+    <td>655</td>
+    <td>67</td>
+    <td>65</td>
+    <td>64</td>
+    <td>46.0</td>
+    <td>20.0</td>
+    <td>721</td>
+    <td>0.67</td>
+    <td>70.47</td>
+    <td>20.0</td>
+    <td>12.83</td>
+    <td>64.1</td>
+  </tr>
+  <tr>
+    <td>4.40</td>
+    <td>17.6</td>
+    <td>162</td>
+    <td>107</td>
+    <td>17.4</td>
+    <td>28.2</td>
+    <td>65.2</td>
+    <td>20.2</td>
+    <td>870</td>
+    <td>63</td>
+    <td>63</td>
+    <td>61</td>
+    <td>44.1</td>
+    <td>20.0</td>
+    <td>934</td>
+    <td>1.12</td>
+    <td>66.12</td>
+    <td>21.5</td>
+    <td>15.64</td>
+    <td>72.2</td>
+  </tr>
+  <tr>
+    <td>4.65</td>
+    <td>18.6</td>
+    <td>162</td>
+    <td>115</td>
+    <td>18.6</td>
+    <td>25.0</td>
+    <td>57.4</td>
+    <td>18.0</td>
+    <td>1185</td>
+    <td>58</td>
+    <td>59</td>
+    <td>59</td>
+    <td>41.0</td>
+    <td>20.0</td>
+    <td>1246</td>
+    <td>1.98</td>
+    <td>59.78</td>
+    <td>22.5</td>
+    <td>18.83</td>
+    <td>83.7</td>
+  </tr>
+  <tr>
+    <td>4.80</td>
+    <td>19.4</td>
+    <td>162</td>
+    <td>120</td>
+    <td>19.8</td>
+    <td>22.8</td>
+    <td>50.4</td>
+    <td>57.6</td>
+    <td>1460</td>
+    <td>55</td>
+    <td>55</td>
+    <td>54</td>
+    <td>48.1</td>
+    <td>20.0</td>
+    <td>1562</td>
+    <td>3.12</td>
+    <td>52.92</td>
+    <td>23.6</td>
+    <td>21.12</td>
+    <td>89.9</td>
+  </tr>
+  <tr>
+    <td>5.00</td>
+    <td>20.1</td>
+    <td>162</td>
+    <td>125</td>
+    <td>20.1</td>
+    <td>18.9</td>
+    <td>46.6</td>
+    <td>67.6</td>
+    <td>1725</td>
+    <td>51</td>
+    <td>52</td>
+    <td>53</td>
+    <td>40.0</td>
+    <td>20.0</td>
+    <td>1781</td>
+    <td>4.06</td>
+    <td>47.71</td>
+    <td>24.7</td>
+    <td>21.45</td>
+    <td>87.9</td>
+  </tr>
+  <tr>
+    <td>5.15</td>
+    <td>20.6</td>
+    <td>160</td>
+    <td>128</td>
+    <td>20.8</td>
+    <td>16.7</td>
+    <td>38.6</td>
+    <td>94.5</td>
+    <td>1895</td>
+    <td>47</td>
+    <td>48</td>
+    <td>47</td>
+    <td>36.2</td>
+    <td>20.0</td>
+    <td>1974</td>
+    <td>4.98</td>
+    <td>43.48</td>
+    <td>25.3</td>
+    <td>21.70</td>
+    <td>85.8</td>
+  </tr>
+  <tr>
+    <td>1150</td>
+    <td>2.95</td>
+    <td>11.8</td>
+    <td>138</td>
+    <td>86</td>
+    <td>11.9</td>
+    <td>23.2</td>
+    <td>53.6</td>
+    <td>11.1</td>
+    <td>655</td>
+    <td>56</td>
+    <td>57</td>
+    <td>56</td>
+    <td>39.2</td>
+    <td>17.4</td>
+    <td>711</td>
+    <td>0.65</td>
+    <td>54.35</td>
+    <td>13.0</td>
+    <td>9.75</td>
+    <td>75.0</td>
+  </tr>
+  <tr>
+    <td>3.10</td>
+    <td>12.4</td>
+    <td>138</td>
+    <td>91</td>
+    <td>12.6</td>
+    <td>20.7</td>
+    <td>47.8</td>
+    <td>23.9</td>
+    <td>940</td>
+    <td>53</td>
+    <td>53</td>
+    <td>52</td>
+    <td>36.8</td>
+    <td>17.4</td>
+    <td>994</td>
+    <td>1.27</td>
+    <td>49.97</td>
+    <td>15.0</td>
+    <td>12.32</td>
+    <td>82.1</td>
+  </tr>
+  <tr>
+    <td>3.30</td>
+    <td>13.2</td>
+    <td>138</td>
+    <td>98</td>
+    <td>13.6</td>
+    <td>17.8</td>
+    <td>41.1</td>
+    <td>41.3</td>
+    <td>1235</td>
+    <td>48</td>
+    <td>50</td>
+    <td>49</td>
+    <td>34.2</td>
+    <td>17.4</td>
+    <td>1287</td>
+    <td>2.12</td>
+    <td>43.32</td>
+    <td>16.5</td>
+    <td>14.5</td>
+    <td>85.2</td>
+  </tr>
+  <tr>
+    <td>3.40</td>
+    <td>13.6</td>
+    <td>138</td>
+    <td>101</td>
+    <td>14.0</td>
+    <td>15.9</td>
+    <td>36.7</td>
+    <td>56.2</td>
+    <td>1445</td>
+    <td>44</td>
+    <td>45</td>
+    <td>44</td>
+    <td>31.4</td>
+    <td>17.4</td>
+    <td>1494</td>
+    <td>2.85</td>
+    <td>39.45</td>
+    <td>16.7</td>
+    <td>14.93</td>
+    <td>89.4</td>
+  </tr>
+  <tr>
+    <td>3.50</td>
+    <td>14.0</td>
+    <td>138</td>
+    <td>103</td>
+    <td>14.2</td>
+    <td>14.2</td>
+    <td>32.8</td>
+    <td>67.0</td>
+    <td>1580</td>
+    <td>43</td>
+    <td>44</td>
+    <td>43</td>
+    <td>30.0</td>
+    <td>17.4</td>
+    <td>1627</td>
+    <td>3.35</td>
+    <td>36.15</td>
+    <td>17.0</td>
+    <td>14.86</td>
+    <td>87.5</td>
+  </tr>
+  <tr>
+    <td>3.55</td>
+    <td>14.2</td>
+    <td>138</td>
+    <td>104</td>
+    <td>14.4</td>
+    <td>13.1</td>
+    <td>30.3</td>
+    <td>73.6</td>
+    <td>1660</td>
+    <td>40</td>
+    <td>42</td>
+    <td>41</td>
+    <td>28.7</td>
+    <td>17.4</td>
+    <td>1706</td>
+    <td>3.72</td>
+    <td>34.21</td>
+    <td>17.3</td>
+    <td>14.67</td>
+    <td>84.9</td>
+  </tr>
+  <tr>
+    <td>860</td>
+    <td>1.20</td>
+    <td>4.8</td>
+    <td>107</td>
+    <td>48</td>
+    <td>5.1</td>
+    <td>13.5</td>
+    <td>31.2</td>
+    <td>6.0</td>
+    <td>470</td>
+    <td>43</td>
+    <td>42</td>
+    <td>41</td>
+    <td>29.7</td>
+    <td>12.0</td>
+    <td>512</td>
+    <td>0.33</td>
+    <td>31.43</td>
+    <td>6.0</td>
+    <td>4.08</td>
+    <td>68.0</td>
+  </tr>
+  <tr>
+    <td>1.30</td>
+    <td>5.2</td>
+    <td>107</td>
+    <td>52</td>
+    <td>5.6</td>
+    <td>11.8</td>
+    <td>27.2</td>
+    <td>13.4</td>
+    <td>710</td>
+    <td>40</td>
+    <td>40</td>
+    <td>38</td>
+    <td>27.7</td>
+    <td>12.0</td>
+    <td>750</td>
+    <td>0.72</td>
+    <td>27.97</td>
+    <td>6.5</td>
+    <td>5.30</td>
+    <td>81.5</td>
+  </tr>
+  <tr>
+    <td>1.40</td>
+    <td>5.6</td>
+    <td>107</td>
+    <td>55</td>
+    <td>6.0</td>
+    <td>23.2</td>
+    <td>23.6</td>
+    <td>8.6</td>
+    <td>895</td>
+    <td>36</td>
+    <td>36</td>
+    <td>35</td>
+    <td>22.0</td>
+    <td>12.0</td>
+    <td>932</td>
+    <td>1.05</td>
+    <td>24.85</td>
+    <td>6.9</td>
+    <td>5.21</td>
+    <td>84.2</td>
+  </tr>
+  <tr>
+    <td>1.40</td>
+    <td>5.6</td>
+    <td>107</td>
+    <td>57</td>
+    <td>6.1</td>
+    <td>9.0</td>
+    <td>29.8</td>
+    <td>1090</td>
+    <td>34</td>
+    <td>35</td>
+    <td>33</td>
+    <td>23.8</td>
+    <td>12.0</td>
+    <td>1096</td>
+    <td>1.21</td>
+    <td>27.12</td>
+    <td>7.2</td>
+    <td>5.19</td>
+    <td>85.0</td>
+  </tr>
+  <tr>
+    <td>1.50</td>
+    <td>6.0</td>
+    <td>107</td>
+    <td>59</td>
+    <td>6.3</td>
+    <td>7.7</td>
+    <td>17.8</td>
+    <td>40.7</td>
+    <td>1225</td>
+    <td>31</td>
+    <td>32</td>
+    <td>31</td>
+    <td>21.7</td>
+    <td>12.0</td>
+    <td>1259</td>
+    <td>2.02</td>
+    <td>19.92</td>
+    <td>7.4</td>
+    <td>6.31</td>
+    <td>85.3</td>
+  </tr>
+  <tr>
+    <td>700</td>
+    <td>.65</td>
+    <td>2.60</td>
+    <td>78</td>
+    <td>36</td>
+    <td>2.8</td>
+    <td>9.2</td>
+    <td>21.2</td>
+    <td>3.1</td>
+    <td>260</td>
+    <td>34</td>
+    <td>34</td>
+    <td>33</td>
+    <td>23.7</td>
+    <td>8.9</td>
+    <td>293</td>
+    <td>0.12</td>
+    <td>21.17</td>
+    <td>3.0</td>
+    <td>2.22</td>
+    <td>74.0</td>
+  </tr>
+  <tr>
+    <td>.70</td>
+    <td>2.80</td>
+    <td>78</td>
+    <td>39</td>
+    <td>3.0</td>
+    <td>8.0</td>
+    <td>18.5</td>
+    <td>8.6</td>
+    <td>580</td>
+    <td>32</td>
+    <td>32</td>
+    <td>31</td>
+    <td>22.2</td>
+    <td>8.9</td>
+    <td>611</td>
+    <td>0.48</td>
+    <td>18.94</td>
+    <td>3.5</td>
+    <td>2.92</td>
+    <td>83.5</td>
+  </tr>
+  <tr>
+    <td>.75</td>
+    <td>3.00</td>
+    <td>78</td>
+    <td>43</td>
+    <td>3.4</td>
+    <td>6.9</td>
+    <td>15.9</td>
+    <td>14.9</td>
+    <td>750</td>
+    <td>29</td>
+    <td>29</td>
+    <td>28</td>
+    <td>20.8</td>
+    <td>8.9</td>
+    <td>780</td>
+    <td>0.87</td>
+    <td>16.12</td>
+    <td>3.7</td>
+    <td>3.29</td>
+    <td>88.9</td>
+  </tr>
+  <tr>
+    <td>.80</td>
+    <td>3.20</td>
+    <td>78</td>
+    <td>44</td>
+    <td>3.4</td>
+    <td>6.2</td>
+    <td>14.3</td>
+    <td>19.5</td>
+    <td>855</td>
+    <td>27</td>
+    <td>28</td>
+    <td>27</td>
+    <td>18.9</td>
+    <td>8.9</td>
+    <td>883</td>
+    <td>1.00</td>
+    <td>15.33</td>
+    <td>3.8</td>
+    <td>3.42</td>
+    <td>90.0</td>
+  </tr>
+  <tr>
+    <td>.80</td>
+    <td>3.20</td>
+    <td>78</td>
+    <td>45</td>
+    <td>3.5</td>
+    <td>5.2</td>
+    <td>12.0</td>
+    <td>26.3</td>
+    <td>990</td>
+    <td>24</td>
+    <td>25</td>
+    <td>24</td>
+    <td>17.3</td>
+    <td>8.9</td>
+    <td>1016</td>
+    <td>1.32</td>
+    <td>13.32</td>
+    <td>4.0</td>
+    <td>3.42</td>
+    <td>85.5</td>
+  </tr>
+</table>
+
+*See appendix for computations relative to indicated columns.
+
+---
+
+## Page 52
+
+COMPUTATIONS
+
+Table I.
+
+Col. (10), Jet Velocity, ft/sec.
+
+\[
+Q = v_j A_j \quad v_j = .98\ v \quad \text{Where } v \text{ is Velocity through hole.}
+\]
+\[
+A_j = .62\ A \quad \text{A is area of hole}
+\]
+\[
+v_j \text{ is Velocity of jet}
+\]
+\[
+Q = .98\ v (.62A) = .61\ vA \quad A_j \text{ is area of jet}
+\]
+\[
+v = \frac{Q}{.61\ A}
+\]
+
+Test 17, \( v = \frac{35\ \text{gal}}{\text{min}} \times \frac{144\ \text{in}^2}{\text{ft}^2} \)
+\[
+\frac{.61\ (321\ \text{holes}) \frac{\pi}{4} \left( \frac{1}{16} \right)^2 \text{in}^2 \times 7.5\ \frac{\text{gal}}{\text{ft}^3} \times 60\ \frac{\text{sec}}{\text{min}}}{}
+\]
+\[
+v = 18.5\ \text{ft/sec.}
+\]
+
+Col. (12), Total By-Pass Flow, gpm
+Col. (10) = Col. (5) + Col. (6)
+
+Col. (13), Experimental Half-Life, min.
+
+Col. (13), Data obtained from Reactor Chemistry Division
+
+Col. (14), Ideal Half-Life, min.
+
+\[
+C = C_1 e^{-Q_s t/V} \quad C = \text{CO}_2 \text{ Concentration, pH reading}
+\]
+\[
+Q_s = \text{Stripping Flow, gpm.}
+\]
+\[
+t = \text{Half-Life Time, min.}
+\]
+\[
+V = \text{System Volume, gal.}
+\]
+\[
+0.5 = e^{-Q_s t/V}
+\]
+\[
+\ln 0.5 = -Q_s t/V
+\]
+\[
+0.694 = Q_s t/V
+\]
+\[
+t = 0.694\ V/Q_s
+\]
+
+---
+
+## Page 53
+
+Test 17, \( t = \frac{0.694(88)}{50} = 1.22 \) min.
+
+Col. (15), Relative Effectiveness, \( \% \)
+
+\[
+\text{Col. (15)} = \frac{\text{Col. (14)}}{\text{Col. (13)}}
+\]
+
+Table II.
+
+Col. (3), Motor Input Power, Kw
+
+\[
+\text{Col. (3)} = 4 \left[ \text{Col. (2)} \right]
+\]
+
+Col. (6), Motor Input Power, Kw
+
+\[
+\text{Col. (6)} = \frac{[\text{Col. (4)}][\text{Col. (5)}]}{1000}
+\]
+
+Col. (8), Discharge Head, ft.
+
+\[
+\text{Col. (8)} = \text{Col. (7)} \frac{\text{lbs}}{\text{in}^2} \times \frac{144 \text{ in}^2/\text{ft}^2}{62.4 \frac{\text{lbs}}{\text{ft}^3}} = \text{Col. (7)} (2.31)
+\]
+
+Col. (11), Venturi Pressure Drop, psi
+
+\[
+\text{Col. (11)} = \text{Col. (9)} - \text{Col. (10)}
+\]
+
+Col. (13), Venturi Flow, gpm
+
+Col. (13) obtained from Fig. 7, using Col. (11) or (12)
+
+Col. (15) and (17), Stripper Flow, gpm
+
+\[
+\text{Cols. (15) and (17)} = \frac{[\text{Cols. (14) and (16)}]}{100} 17.5
+\]
+
+Col. (18), Fountain Flow, gpm
+
+Col. (18) obtained from Fig. 18
+
+Col. (19), Total Flow, gpm
+
+\[
+\text{Col. (19)} = \text{Col. (13)} + \text{Col. (15)} + \text{Col. (17)} + \text{Col. (18)}
+\]
+
+---
+
+## Page 54
+
+Col. (20), Change in Velocity Head, ft.
+
+Col. (20) = 1.28 \times 10^{-6} Q^2 \quad \text{Where } Q = \text{Total Flow, gpm.}
+
+\[
+1.28 \times 10^{-6} Q^2 = \frac{v_d^2}{2g} - \frac{v_s^2}{2g} = \frac{(Q/A_d)^2}{2g} - \frac{(Q/A_s)^2}{2g}
+\]
+
+\[
+= \frac{Q^2}{2g} \left[ \frac{1}{\pi d_d^2} - \frac{1}{\pi d_s^2} \right]
+\]
+
+\[
+= \frac{16 Q^2}{2(32.2)\pi^2} \left[ \frac{1}{d_d^4} - \frac{1}{d_s^4} \right]
+\]
+
+Where \( d_d \) = discharge diameter
+
+\( d_s \) = suction diameter
+
+\( d_d = 0.505 \) ft.
+
+\( d_s = 0.666 \) ft.
+
+\( Q = \text{ft}^3/\text{sec.} \)
+
+\[
+= \frac{16 Q^2}{(7.5 \times 60)^2} \left[ \frac{1}{(.505)^4} - \frac{1}{(.666)^4} \right]
+\]
+
+Col. (20) = 1.28 \times 10^{-6} Q^2 \quad \text{Where } Q = \text{gpm.}
+
+Col. (21), Total Head, ft.
+
+Col. (21) = Col. (8) + Col. (20)
+
+Table III.
+
+Col. (3), Motor Input Power, Kw.
+
+Col. (3) = 4 [Col. (2)]
+
+---
+
+## Page 55
+
+Col. (6), Motor Input Power, Kw.
+
+\[
+\text{Col. (6)} = \frac{[\text{Col. (4)}][\text{Col. (5)}]}{1000}
+\]
+
+Col. (8), Discharge Head, ft.
+
+\[
+\text{Col. (8)} = \text{Col. (7)} (2.31)
+\]
+
+Col. (10), Venturi Flow, gpm.
+
+Col. (10) is obtained from Fig. 7 using Col. (9)
+
+Col. (15), Stripping Flow, gpm.
+
+\[
+\text{Col. (15)} = \left[ \frac{\text{Col. (11)} + \text{Col. (12)} + \text{Col. (13)} + \text{Col. (14)}}{100} \right] 17.5
+\]
+
+Col. (16), Fountain Flow, gpm.
+
+Col. (16) is obtained from Fig. 18.
+
+Col. (17), Total Flow, gpm.
+
+\[
+\text{Col. (17)} = \text{Col. (10)} + \text{Col. (15)} + \text{Col. (16)}.
+\]
+
+Col. (18), Change in Velocity Head, ft.
+
+Col. (18), Same as Col. (20), Table II.
+
+Col. (19), Total Head, ft.
+
+\[
+\text{Col. (19)} = \text{Col. (8)} + \text{Col. (18)}.
+\]
+
+Col. (20), Pump Power Input, hp.
+
+Col. (20) obtained from Fig. 8, using Col. (6).
+
+Col. (21), Water Horsepower, hp.
+
+\[
+\text{Col. (21)} = \frac{Q H}{3960} \qquad \text{Q is in gpm.} \qquad \text{H is in ft.}
+\]
+
+Col. (22), Efficiency, %
+
+\[
+\text{Col. (22)} = \left[ \frac{\text{Col. (21)}}{\text{Col. (20)}} \right] 100
+\]
+
+---
+
+## Page 56
+
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+
+---
+
+## Page 57
+
+INTERNAL DISTRIBUTION
+
+1. MSRP Director's Office
+2. R. F. Apple
+3. S. E. Beall
+4. M. Bender
+5. E. S. Bettis
+6. F. F. Blankenship
+7. A. L. Boch
+8. W. F. Boudreau
+9. R. B. Briggs
+10. J. M. Coburn
+11. G. T. Colwell
+12. A. P. Fraas
+13. C. H. Gabbard
+14. W. R. Grimes
+15. A. G. Grindell
+16. M. I. Lundin
+17. R. N. Lyon
+18. H. G. MacPherson
+19. W. D. Manly
+20. W. B. McDonald
+21. A. J. Miller
+22. R. L. Moore
+23. J. C. Moyers
+24. A. M. Perry
+25. M. W. Rosenthal
+26. H. W. Savage
+27. A. W. Savolainen
+28. D. Scott
+29. M. J. Skinner
+30-35. P. G. Smith
+36. I. Spiewak
+37. J. A. Swartout
+38. A. Taboada
+39. J. R. Tallackson
+40. D. B. Trauger
+41. R. S. Valachovic
+42. J. H. Westsik
+43. L. V. Wilson
+44. C. E. Winters
+45-46. Central Research Library
+47-49. ORNL - Y-12 Technical Library, Document Reference Section
+50-52. Laboratory Records Department
+53. Laboratory Records, ORNL R.C.
+
+EXTERNAL DISTRIBUTION
+
+54-68. Division of Technical Information Extension
+69. Research and Development Division, ORO
+70-71. Reactor Division, ORO

@@ -1,0 +1,6686 @@
+# ORNL-TM-2571
+
+
+
+---
+
+## Page 1
+
+ORNL-TM-2571
+
+Contract No. W-7405-eng-26
+
+Reactor Division
+
+THEORETICAL DYNAMIC ANALYSIS OF THE MSRE WITH \(^{233}\)U FUEL
+
+R. C. Steffy, Jr.    P. J. Wood
+
+LEGAL NOTICE
+This report was prepared as an account of Government sponsored work. Neither the United States, nor the Commission, nor any person acting on behalf of the Commission:
+A. Makes any warranty or representation, expressed or implied, with respect to the accuracy, completeness, or usefulness of the information contained in this report, or that the use of any information contained herein, method, or process described in this report will not infringe privately owned rights; or
+B. Assumes any liabilities with respect to the use of, or for damages resulting from the use of any information, apparatus, method, or process disclosed in this report.
+As used in the above "person acting on behalf of the Commission" includes any employee or contractor of the Commission, or employee of such contractor, to the extent that such employee or contractor of the Commission, or employee of such contractor prepares, disseminates, or provides access to, any information pursuant to his employment or contract with the Commission, or his employment with such contractor.
+
+JULY 1969
+
+OAK RIDGE NATIONAL LABORATORY
+Oak Ridge, Tennessee
+operated by
+UNION CARBIDE CORPORATION
+for the
+U.S. ATOMIC ENERGY COMMISSION
+
+---
+
+## Page 2
+
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+C
+
+---
+
+## Page 3
+
+iii
+CONTENTS
+
+Page
+Abstract ......................................................... 1
+1. Introduction .................................................. 1
+2. Model Description and Verification ............................. 4
+3. Transient-Response Analysis ................................. 6
+4. Frequency-Response Analysis ................................. 10
+    4.1 Calculated Frequency Response of Power to Reactivity ... 11
+        4.1.1 For Noncirculating Fuel ............................ 11
+        4.1.2 For Circulating Fuel .............................. 11
+    4.2 Effect of Mixing in the Fuel Loop ....................... 14
+    4.3 Sensitivity of \( \delta n / n_0 \cdot \delta k \) to Parameter Changes ............. 16
+    4.4 Frequency Response of Outlet Temperature to Power ...... 18
+5. Stability Analysis ........................................... 19
+    5.1 Pole Configuration - Eigenvalues ....................... 19
+        5.1.1 Theoretical Discussions ........................... 19
+        5.1.2 Eigenvalue Calculation Results .................... 24
+    5.2 Modified Mikhailov Method ............................. 26
+        5.2.1 Theoretical Discussion ........................... 26
+        5.2.2 Results of Applying the Mikhailov Stability Criterion ............................................. 28
+6. Concluding Discussion ....................................... 34
+Acknowledgments ................................................ 34
+References ..................................................... 35
+Appendix. Padé Approximations ................................. 37
+
+---
+
+## Page 4
+
+<table>
+  <tr>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+    <th>11</th>
+    <th>12</th>
+    <th>13</th>
+    <th>14</th>
+    <th>15</th>
+    <th>16</th>
+    <th>17</th>
+    <th>18</th>
+    <th>19</th>
+    <th>20</th>
+    <th>21</th>
+    <th>22</th>
+    <th>23</th>
+    <th>24</th>
+    <th>25</th>
+    <th>26</th>
+    <th>27</th>
+    <th>28</th>
+    <th>29</th>
+    <th>30</th>
+    <th>31</th>
+    <th>32</th>
+    <th>33</th>
+    <th>34</th>
+    <th>35</th>
+    <th>36</th>
+    <th>37</th>
+    <th>38</th>
+    <th>39</th>
+    <th>40</th>
+    <th>41</th>
+    <th>42</th>
+    <th>43</th>
+    <th>44</th>
+    <th>45</th>
+    <th>46</th>
+    <th>47</th>
+    <th>48</th>
+    <th>49</th>
+    <th>50</th>
+    <th>51</th>
+    <th>52</th>
+    <th>53</th>
+    <th>54</th>
+    <th>55</th>
+    <th>56</th>
+    <th>57</th>
+    <th>58</th>
+    <th>59</th>
+    <th>60</th>
+    <th>61</th>
+    <th>62</th>
+    <th>63</th>
+    <th>64</th>
+    <th>65</th>
+    <th>66</th>
+    <th>67</th>
+    <th>68</th>
+    <th>69</th>
+    <th>70</th>
+    <th>71</th>
+    <th>72</th>
+    <th>73</th>
+    <th>74</th>
+    <th>75</th>
+    <th>76</th>
+    <th>77</th>
+    <th>78</th>
+    <th>79</th>
+    <th>80</th>
+    <th>81</th>
+    <th>82</th>
+    <th>83</th>
+    <th>84</th>
+    <th>85</th>
+    <th>86</th>
+    <th>87</th>
+    <th>88</th>
+    <th>89</th>
+    <th>90</th>
+    <th>91</th>
+    <th>92</th>
+    <th>93</th>
+    <th>94</th>
+    <th>95</th>
+    <th>96</th>
+    <th>97</th>
+    <th>98</th>
+    <th>99</th>
+    <th>100</th>
+    <th>101</th>
+    <th>102</th>
+    <th>103</th>
+    <th>104</th>
+    <th>105</th>
+    <th>106</th>
+    <th>107</th>
+    <th>108</th>
+    <th>109</th>
+    <th>110</th>
+    <th>111</th>
+    <th>112</th>
+    <th>113</th>
+    <th>114</th>
+    <th>115</th>
+    <th>116</th>
+    <th>117</th>
+    <th>118</th>
+    <th>119</th>
+    <th>120</th>
+    <th>121</th>
+    <th>122</th>
+    <th>123</th>
+    <th>124</th>
+    <th>125</th>
+    <th>126</th>
+    <th>127</th>
+    <th>128</th>
+    <th>129</th>
+    <th>130</th>
+    <th>131</th>
+    <th>132</th>
+    <th>133</th>
+    <th>134</th>
+    <th>135</th>
+    <th>136</th>
+    <th>137</th>
+    <th>138</th>
+    <th>139</th>
+    <th>140</th>
+    <th>141</th>
+    <th>142</th>
+    <th>143</th>
+    <th>144</th>
+    <th>145</th>
+    <th>146</th>
+    <th>147</th>
+    <th>148</th>
+    <th>149</th>
+    <th>150</th>
+    <th>151</th>
+    <th>152</th>
+    <th>153</th>
+    <th>154</th>
+    <th>155</th>
+    <th>156</th>
+    <th>157</th>
+    <th>158</th>
+    <th>159</th>
+    <th>160</th>
+    <th>161</th>
+    <th>162</th>
+    <th>163</th>
+    <th>164</th>
+    <th>165</th>
+    <th>166</th>
+    <th>167</th>
+    <th>168</th>
+    <th>169</th>
+    <th>170</th>
+    <th>171</th>
+    <th>172</th>
+    <th>173</th>
+    <th>174</th>
+    <th>175</th>
+    <th>176</th>
+    <th>177</th>
+    <th>178</th>
+    <th>179</th>
+    <th>180</th>
+    <th>181</th>
+    <th>182</th>
+    <th>183</th>
+    <th>184</th>
+    <th>185</th>
+    <th>186</th>
+    <th>187</th>
+    <th>188</th>
+    <th>189</th>
+    <th>190</th>
+    <th>191</th>
+    <th>192</th>
+    <th>193</th>
+    <th>194</th>
+    <th>195</th>
+    <th>196</th>
+    <th>197</th>
+    <th>198</th>
+    <th>199</th>
+    <th>200</th>
+    <th>201</th>
+    <th>202</th>
+    <th>203</th>
+    <th>204</th>
+    <th>205</th>
+    <th>206</th>
+    <th>207</th>
+    <th>208</th>
+    <th>209</th>
+    <th>210</th>
+    <th>211</th>
+    <th>212</th>
+    <th>213</th>
+    <th>214</th>
+    <th>215</th>
+    <th>216</th>
+    <th>217</th>
+    <th>218</th>
+    <th>219</th>
+    <th>220</th>
+    <th>221</th>
+    <th>222</th>
+    <th>223</th>
+    <th>224</th>
+    <th>225</th>
+    <th>226</th>
+    <th>227</th>
+    <th>228</th>
+    <th>229</th>
+    <th>230</th>
+    <th>231</th>
+    <th>232</th>
+    <th>233</th>
+    <th>234</th>
+    <th>235</th>
+    <th>236</th>
+    <th>237</th>
+    <th>238</th>
+    <th>239</th>
+    <th>240</th>
+    <th>241</th>
+    <th>242</th>
+    <th>243</th>
+    <th>244</th>
+    <th>245</th>
+    <th>246</th>
+    <th>247</th>
+    <th>248</th>
+    <th>249</th>
+    <th>250</th>
+    <th>251</th>
+    <th>252</th>
+    <th>253</th>
+    <th>254</th>
+    <th>255</th>
+    <th>256</th>
+    <th>257</th>
+    <th>258</th>
+    <th>259</th>
+    <th>260</th>
+    <th>261</th>
+    <th>262</th>
+    <th>263</th>
+    <th>264</th>
+    <th>265</th>
+    <th>266</th>
+    <th>267</th>
+    <th>268</th>
+    <th>269</th>
+    <th>270</th>
+    <th>271</th>
+    <th>272</th>
+    <th>273</th>
+    <th>274</th>
+    <th>275</th>
+    <th>276</th>
+    <th>277</th>
+    <th>278</th>
+    <th>279</th>
+    <th>280</th>
+    <th>281</th>
+    <th>282</th>
+    <th>283</th>
+    <th>284</th>
+    <th>285</th>
+    <th>286</th>
+    <th>287</th>
+    <th>288</th>
+    <th>289</th>
+    <th>290</th>
+    <th>291</th>
+    <th>292</th>
+    <th>293</th>
+    <th>294</th>
+    <th>295</th>
+    <th>296</th>
+    <th>297</th>
+    <th>298</th>
+    <th>299</th>
+    <th>300</th>
+    <th>301</th>
+    <th>302</th>
+    <th>303</th>
+    <th>304</th>
+    <th>305</th>
+    <th>306</th>
+    <th>307</th>
+    <th>308</th>
+    <th>309</th>
+    <th>310</th>
+    <th>311</th>
+    <th>312</th>
+    <th>313</th>
+    <th>314</th>
+    <th>315</th>
+    <th>316</th>
+    <th>317</th>
+    <th>318</th>
+    <th>319</th>
+    <th>320</th>
+    <th>321</th>
+    <th>322</th>
+    <th>323</th>
+    <th>324</th>
+    <th>325</th>
+    <th>326</th>
+    <th>327</th>
+    <th>328</th>
+    <th>329</th>
+    <th>330</th>
+    <th>331</th>
+    <th>332</th>
+    <th>333</th>
+    <th>334</th>
+    <th>335</th>
+    <th>336</th>
+    <th>337</th>
+    <th>338</th>
+    <th>339</th>
+    <th>340</th>
+    <th>341</th>
+    <th>342</th>
+    <th>343</th>
+    <th>344</th>
+    <th>345</th>
+    <th>346</th>
+    <th>347</th>
+    <th>348</th>
+    <th>349</th>
+    <th>350</th>
+    <th>351</th>
+    <th>352</th>
+    <th>353</th>
+    <th>354</th>
+    <th>355</th>
+    <th>356</th>
+    <th>357</th>
+    <th>358</th>
+    <th>359</th>
+    <th>360</th>
+    <th>361</th>
+    <th>362</th>
+    <th>363</th>
+    <th>364</th>
+    <th>365</th>
+    <th>366</th>
+    <th>367</th>
+    <th>368</th>
+    <th>369</th>
+    <th>370</th>
+    <th>371</th>
+    <th>372</th>
+    <th>373</th>
+    <th>374</th>
+    <th>375</th>
+    <th>376</th>
+    <th>377</th>
+    <th>378</th>
+    <th>379</th>
+    <th>380</th>
+    <th>381</th>
+    <th>382</th>
+    <th>383</th>
+    <th>384</th>
+    <th>385</th>
+    <th>386</th>
+    <th>387</th>
+    <th>388</th>
+    <th>389</th>
+    <th>390</th>
+    <th>391</th>
+    <th>392</th>
+    <th>393</th>
+    <th>394</th>
+    <th>395</th>
+    <th>396</th>
+    <th>397</th>
+    <th>398</th>
+    <th>399</th>
+    <th>400</th>
+    <th>401</th>
+    <th>402</th>
+    <th>403</th>
+    <th>404</th>
+    <th>405</th>
+    <th>406</th>
+    <th>407</th>
+    <th>408</th>
+    <th>409</th>
+    <th>410</th>
+    <th>411</th>
+    <th>412</th>
+    <th>413</th>
+    <th>414</th>
+    <th>415</th>
+    <th>416</th>
+    <th>417</th>
+    <th>418</th>
+    <th>419</th>
+    <th>420</th>
+    <th>421</th>
+    <th>422</th>
+    <th>423</th>
+    <th>424</th>
+    <th>425</th>
+    <th>426</th>
+    <th>427</th>
+    <th>428</th>
+    <th>429</th>
+    <th>430</th>
+    <th>431</th>
+    <th>432</th>
+    <th>433</th>
+    <th>434</th>
+    <th>435</th>
+    <th>436</th>
+    <th>437</th>
+    <th>438</th>
+    <th>439</th>
+    <th>440</th>
+    <th>441</th>
+    <th>442</th>
+    <th>443</th>
+    <th>444</th>
+    <th>445</th>
+    <th>446</th>
+    <th>447</th>
+    <th>448</th>
+    <th>449</th>
+    <th>450</th>
+    <th>451</th>
+    <th>452</th>
+    <th>453</th>
+    <th>454</th>
+    <th>455</th>
+    <th>456</th>
+    <th>457</th>
+    <th>458</th>
+    <th>459</th>
+    <th>460</th>
+    <th>461</th>
+    <th>462</th>
+    <th>463</th>
+    <th>464</th>
+    <th>465</th>
+    <th>466</th>
+    <th>467</th>
+    <th>468</th>
+    <th>469</th>
+    <th>470</th>
+    <th>471</th>
+    <th>472</th>
+    <th>473</th>
+    <th>474</th>
+    <th>475</th>
+    <th>476</th>
+    <th>477</th>
+    <th>478</th>
+    <th>479</th>
+    <th>480</th>
+    <th>481</th>
+    <th>482</th>
+    <th>483</th>
+    <th>484</th>
+    <th>485</th>
+    <th>486</th>
+    <th>487</th>
+    <th>488</th>
+    <th>489</th>
+    <th>490</th>
+    <th>491</th>
+    <th>492</th>
+    <th>493</th>
+    <th>494</th>
+    <th>495</th>
+    <th>496</th>
+    <th>497</th>
+    <th>498</th>
+    <th>499</th>
+    <th>500</th>
+    <th>501</th>
+    <th>502</th>
+    <th>503</th>
+    <th>504</th>
+    <th>505</th>
+    <th>506</th>
+    <th>507</th>
+    <th>508</th>
+    <th>509</th>
+    <th>510</th>
+    <th>511</th>
+    <th>512</th>
+    <th>513</th>
+    <th>514</th>
+    <th>515</th>
+    <th>516</th>
+    <th>517</th>
+    <th>518</th>
+    <th>519</th>
+    <th>520</th>
+    <th>521</th>
+    <th>522</th>
+    <th>523</th>
+    <th>524</th>
+    <th>525</th>
+    <th>526</th>
+    <th>527</th>
+    <th>528</th>
+    <th>529</th>
+    <th>530</th>
+    <th>531</th>
+    <th>532</th>
+    <th>533</th>
+    <th>534</th>
+    <th>535</th>
+    <th>536</th>
+    <th>537</th>
+    <th>538</th>
+    <th>539</th>
+    <th>540</th>
+    <th>541</th>
+    <th>542</th>
+    <th>543</th>
+    <th>544</th>
+    <th>545</th>
+    <th>546</th>
+    <th>547</th>
+    <th>548</th>
+    <th>549</th>
+    <th>550</th>
+    <th>551</th>
+    <th>552</th>
+    <th>553</th>
+    <th>554</th>
+    <th>555</th>
+    <th>556</th>
+    <th>557</th>
+    <th>558</th>
+    <th>559</th>
+    <th>560</th>
+    <th>561</th>
+    <th>562</th>
+    <th>563</th>
+    <th>564</th>
+    <th>565</th>
+    <th>566</th>
+    <th>567</th>
+    <th>568</th>
+    <th>569</th>
+    <th>570</th>
+    <th>571</th>
+    <th>572</th>
+    <th>573</th>
+    <th>574</th>
+    <th>575</th>
+    <th>576</th>
+    <th>577</th>
+    <th>578</th>
+    <th>579</th>
+    <th>580</th>
+    <th>581</th>
+    <th>582</th>
+    <th>583</th>
+    <th>584</th>
+    <th>585</th>
+    <th>586</th>
+    <th>587</th>
+    <th>588</th>
+    <th>589</th>
+    <th>590</th>
+    <th>591</th>
+    <th>592</th>
+    <th>593</th>
+    <th>594</th>
+    <th>595</th>
+    <th>596</th>
+    <th>597</th>
+    <th>598</th>
+    <th>599</th>
+    <th>600</th>
+    <th>601</th>
+    <th>602</th>
+    <th>603</th>
+    <th>604</th>
+    <th>605</th>
+    <th>606</th>
+    <th>607</th>
+    <th>608</th>
+    <th>609</th>
+    <th>610</th>
+    <th>611</th>
+    <th>612</th>
+    <th>613</th>
+    <th>614</th>
+    <th>615</th>
+    <th>616</th>
+    <th>617</th>
+    <th>618</th>
+    <th>619</th>
+    <th>620</th>
+    <th>621</th>
+    <th>622</th>
+    <th>623</th>
+    <th>624</th>
+    <th>625</th>
+    <th>626</th>
+    <th>627</th>
+    <th>628</th>
+    <th>629</th>
+    <th>630</th>
+    <th>631</th>
+    <th>632</th>
+    <th>633</th>
+    <th>634</th>
+    <th>635</th>
+    <th>636</th>
+    <th>637</th>
+    <th>638</th>
+    <th>639</th>
+    <th>640</th>
+    <th>641</th>
+    <th>642</th>
+    <th>643</th>
+    <th>644</th>
+    <th>645</th>
+    <th>646</th>
+    <th>647</th>
+    <th>648</th>
+    <th>649</th>
+    <th>650</th>
+    <th>651</th>
+    <th>652</th>
+    <th>653</th>
+    <th>654</th>
+    <th>655</th>
+    <th>656</th>
+    <th>657</th>
+    <th>658</th>
+    <th>659</th>
+    <th>660</th>
+    <th>661</th>
+    <th>662</th>
+    <th>663</th>
+    <th>664</th>
+    <th>665</th>
+    <th>666</th>
+    <th>667</th>
+    <th>668</th>
+    <th>669</th>
+    <th>670</th>
+    <th>671</th>
+    <th>672</th>
+    <th>673</th>
+    <th>674</th>
+    <th>675</th>
+    <th>676</th>
+    <th>677</th>
+    <th>678</th>
+    <th>679</th>
+    <th>680</th>
+    <th>681</th>
+    <th>682</th>
+    <th>683</th>
+    <th>684</th>
+    <th>685</th>
+    <th>686</th>
+    <th>687</th>
+    <th>688</th>
+    <th>689</th>
+    <th>690</th>
+    <th>691</th>
+    <th>692</th>
+    <th>693</th>
+    <th>694</th>
+    <th>695</th>
+    <th>696</th>
+    <th>697</th>
+    <th>698</th>
+    <th>699</th>
+    <th>700</th>
+    <th>701</th>
+    <th>702</th>
+    <th>703</th>
+    <th>704</th>
+    <th>705</th>
+    <th>706</th>
+    <th>707</th>
+    <th>708</th>
+    <th>709</th>
+    <th>710</th>
+    <th>711</th>
+    <th>712</th>
+    <th>713</th>
+    <th>714</th>
+    <th>715</th>
+    <th>716</th>
+    <th>717</th>
+    <th>718</th>
+    <th>719</th>
+    <th>720</th>
+    <th>721</th>
+    <th>722</th>
+    <th>723</th>
+    <th>724</th>
+    <th>725</th>
+    <th>726</th>
+    <th>727</th>
+    <th>728</th>
+    <th>729</th>
+    <th>730</th>
+    <th>731</th>
+    <th>732</th>
+    <th>733</th>
+    <th>734</th>
+    <th>735</th>
+    <th>736</th>
+    <th>737</th>
+    <th>738</th>
+    <th>739</th>
+    <th>740</th>
+    <th>741</th>
+    <th>742</th>
+    <th>743</th>
+    <th>744</th>
+    <th>745</th>
+    <th>746</th>
+    <th>747</th>
+    <th>748</th>
+    <th>749</th>
+    <th>750</th>
+    <th>751</th>
+    <th>752</th>
+    <th>753</th>
+    <th>754</th>
+    <th>755</th>
+    <th>756</th>
+    <th>757</th>
+    <th>758</th>
+    <th>759</th>
+    <th>760</th>
+    <th>761</th>
+    <th>762</th>
+    <th>763</th>
+    <th>764</th>
+    <th>765</th>
+    <th>766</th>
+    <th>767</th>
+    <th>768</th>
+    <th>769</th>
+    <th>770</th>
+    <th>771</th>
+    <th>772</th>
+    <th>773</th>
+    <th>774</th>
+    <th>775</th>
+    <th>776</th>
+    <th>777</th>
+    <th>778</th>
+    <th>779</th>
+    <th>780</th>
+    <th>781</th>
+    <th>782</th>
+    <th>783</th>
+    <th>784</th>
+    <th>785</th>
+    <th>786</th>
+    <th>787</th>
+    <th>788</th>
+    <th>789</th>
+    <th>790</th>
+    <th>791</th>
+    <th>792</th>
+    <th>793</th>
+    <th>794</th>
+    <th>795</th>
+    <th>796</th>
+    <th>797</th>
+    <th>798</th>
+    <th>799</th>
+    <th>800</th>
+    <th>801</th>
+    <th>802</th>
+    <th>803</th>
+    <th>804</th>
+    <th>805</th>
+    <th>806</th>
+    <th>807</th>
+    <th>808</th>
+    <th>809</th>
+    <th>810</th>
+    <th>811</th>
+    <th>812</th>
+    <th>813</th>
+    <th>814</th>
+    <th>815</th>
+    <th>816</th>
+    <th>817</th>
+    <th>818</th>
+    <th>819</th>
+    <th>820</th>
+    <th>821</th>
+    <th>822</th>
+    <th>823</th>
+    <th>824</th>
+    <th>825</th>
+    <th>826</th>
+    <th>827</th>
+    <th>828</th>
+    <th>829</th>
+
+---
+
+## Page 5
+
+THEORETICAL DYNAMIC ANALYSIS OF THE MSRE WITH \( ^{233}\mathrm{U} \) FUEL
+
+R. C. Steffy, Jr. and P. J. Wood*
+
+Abstract
+
+A study undertaken to characterize the dynamics of the \( ^{233}\mathrm{U} \)-fueled MSRE prior to operation revealed that the system is inherently asymptotically stable at all power levels above zero. The motivation for these studies was the expected difference between the MSRE dynamic response with \( ^{233}\mathrm{U} \) fuel and with \( ^{235}\mathrm{U} \) fuel because of the smaller delayed-neutron fraction of \( ^{233}\mathrm{U} \). An existing system model, previously verified for \( ^{235}\mathrm{U} \) fuel, was modified for use in this work. The reactor system response to reactivity perturbations is rapid and nonoscillatory at high power, and it becomes sluggish and oscillatory at lower powers. These characteristics were determined by three methods: (1) transient-response analyses, including a check of the validity of the linear model, (2) a frequency-response and sensitivity study, (3) stability analyses, both by inspection of the system eigenvalues and by application of the recently developed, modified Mikhailov criterion.
+
+Keywords: MSRE, \( ^{233}\mathrm{U} \) fuel, stability, eigenvalues, modified Mikhailov criteria, frequency response, sensitivity, time response, Padé approximations.
+
+1. Introduction
+
+As a preliminary step in the development of a molten-salt-fueled breeder reactor, the Molten Salt Reactor Experiment (MSRE) was fueled with \( ^{233}\mathrm{U} \) to perform the necessary physics and chemistry experiments on this first \( ^{233}\mathrm{U} \)-fueled nuclear power reactor. Before nuclear operation, it was important to anticipate the dynamic behavior and the inherent stability of the system in order to insure safe, orderly operation and to plan safe, definitive experiments.
+
+The principal motivation for evaluating the operating characteristics of the \( ^{233}\mathrm{U} \)-fueled MSRE after more than 70,000 Mwhr of power operation with \( ^{235}\mathrm{U} \) fuel is that \( ^{233}\mathrm{U} \) has a much smaller delayed-neutron fraction
+
+*Currently Assistant Director of MIT School of Chemical Engineering Practice at Oak Ridge National Laboratory.
+
+---
+
+## Page 6
+
+(β) than that of \( ^{235}\mathrm{U} \). The \( ^{233}\mathrm{U} \) fuel was expected to have operating characteristics somewhat different from those of \( ^{235}\mathrm{U} \) and, in particular, a faster response to reactivity perturbations. Table 1 lists the predicted basic nuclear-kinetics properties of the MSRE with \( ^{233}\mathrm{U} \) fuel and compares them with those of the reactor with \( ^{235}\mathrm{U} \) fuel.
+
+Several different techniques were used in analyzing the dynamics of the \( ^{233}\mathrm{U} \)-fueled MSRE, primarily because each technique either gave information unavailable from the others or used different approximate treatments to describe the system. In performing the dynamics analyses a model developed by Ball and Kerlin\(^1\) was modified slightly and used to describe the MSRE with \( ^{233}\mathrm{U} \) fuel. (This model did not include the effect of the reactor control system.) The time response of the reactor system to a reactivity perturbation at several power levels was calculated first. The computer code MATEXP,\(^2\) which calculates the time response of a multivariable nonlinear system with pure time delays, was used in this study. Next the system frequency response was determined by using the computer code SFR-3 (Ref. 3). This code was also used to determine amplitude ratio (or gain) sensitivity to changes in the system variables (i.e., the ratio of the change in amplitude ratio to the corresponding change in a system variable was determined as a function of frequency). Finally, the absolute stability of the system was investigated by two techniques. The system eigenvalues were calculated at several powers to determine whether oscillations induced in the system would increase or decrease in amplitude, and the Mikhailov stability criterion, as modified by Wright and Kerlin,\(^4\) was used to obtain this same information with fewer approximations in the mathematical model.
+
+Linearized system equations were used in the frequency-response and sensitivity calculations and in both types of stability analysis. This was necessary because general calculational methods do not presently exist that would permit these types of analysis with a set of nonlinear system equations. The time-response calculations utilized the nonlinear equations. This was possible because they involved an iterative procedure that provided for updating the nonlinear terms after each iteration.
+
+---
+
+## Page 7
+
+Table 1. Comparison of Nuclear Parameters Used in Dynamics Analyses of MSRE with \(^{233}\)U Fuel and with \(^{235}\)U Fuel
+
+<table>
+  <tr>
+    <th rowspan="2">Group</th>
+    <th rowspan="2">\( \lambda_1 \), Decay Constant (sec<sup>-1</sup>)</th>
+    <th colspan="2">\(^{233}\)U Fuel</th>
+    <th colspan="2">\(^{235}\)U Fuel<sup>a</sup></th>
+  </tr>
+  <tr>
+    <th>\( \beta_1 \), Delayed-Neutron Fraction<br>Static</th>
+    <th>\( \beta_1 \), Delayed-Neutron Fraction<br>Circulating, Effective</th>
+    <th>\( \lambda_1 \), Decay Constant (sec<sup>-1</sup>)</th>
+    <th>\( \beta_1 \), Delayed-Neutron Fraction<br>Static</th>
+    <th>\( \beta_1 \), Delayed-Neutron Fraction<br>Circulating, Effective</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>\( \times 10^{-4} \)</td>
+    <td>\( \times 10^{-4} \)</td>
+    <td>\( \times 10^{-4} \)</td>
+    <td>\( \times 10^{-4} \)</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>0.0126</td>
+    <td>2.28</td>
+    <td>1.091</td>
+    <td>0.0124</td>
+    <td>2.23</td>
+    <td>0.52</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>0.0337</td>
+    <td>7.88</td>
+    <td>3.848</td>
+    <td>0.0305</td>
+    <td>14.57</td>
+    <td>3.73</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>0.139</td>
+    <td>6.64</td>
+    <td>4.036</td>
+    <td>0.111</td>
+    <td>13.07</td>
+    <td>4.99</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>0.325</td>
+    <td>7.36</td>
+    <td>5.962</td>
+    <td>0.301</td>
+    <td>26.28</td>
+    <td>16.98</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>1.13</td>
+    <td>1.36</td>
+    <td>1.330</td>
+    <td>1.14</td>
+    <td>7.66</td>
+    <td>7.18</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>2.50</td>
+    <td>0.88</td>
+    <td>0.876</td>
+    <td>3.01</td>
+    <td>2.80</td>
+    <td>2.77</td>
+  </tr>
+  <tr>
+    <td colspan="2">Total \( \beta \)</td>
+    <td>26.40</td>
+    <td>17.14</td>
+    <td colspan="2">Total \( \beta \)</td>
+    <td>66.61</td>
+    <td>36.17</td>
+  </tr>
+</table>
+
+Prompt neutron generation time, sec
+\( 4 \times 10^{-4} \) \( 2.4 \times 10^{-4} \)
+
+Temperature coefficients of reactivity, \( ^\circ \)F
+<table>
+  <tr>
+    <th>Fuel salt</th>
+    <th>Graphite</th>
+    <th>Fuel salt</th>
+    <th>Graphite</th>
+  </tr>
+  <tr>
+    <td>\( -6.13 \times 10^{-5} \)</td>
+    <td>\( -3.23 \times 10^{-5} \)</td>
+    <td>\( -4.84 \times 10^{-5} \)</td>
+    <td>\( -3.70 \times 10^{-5} \)</td>
+  </tr>
+</table>
+
+<sup>a</sup>Data from Ref. 1.
+
+---
+
+## Page 8
+
+2. Model Description and Verification
+
+A mathematical model was required to describe the dynamic behavior of the \(^{233}\)U-fueled MSRE. The model chosen for this study was essentially that called the "complete model" in Ref. 1, which was developed to analyze the dynamics of the \(^{235}\)U-fueled MSRE. The justification for using this model was its good agreement with experimental results when applied to the \(^{235}\)U-fueled system.5
+
+Some changes were made in the model of Ref. 1, however, before it was applied to the \(^{233}\)U-fueled system. The experimental results of the previous testing program did not verify the dip in the calculated frequency response curve at approximately 0.25 radian/sec, which corresponds to a fuel circulation time of approximately 25 sec. This was attributed to insufficient mixing of fuel salt in the external loop of the theoretical model. To provide the model with more mixing, an additional 2-sec first-order time lag (mixing pot) was incorporated at the core outlet. This is a reasonable approximation for the mixing in the upper and lower reactor-vessel plenums.
+
+The chief features of the 44th-order model, shown in Fig. 1, are the following:
+
+1. The reactor core was divided into nine regions, each of which was split into two fuel lumps and one graphite lump. Consideration was given to the nuclear importance of thermal disturbances in each of the lumps. (The term "lump" as used in mathematical modeling refers to a segment of a physical system that is considered to have constant properties throughout and which interacts with its surroundings through only those properties.)
+
+2. A five-lump representation of the fuel-to-coolant heat exchanger was used, with heat being exchanged to a single metal lump at the temperature of the fuel leaving the first of two fuel lumps and heat being exchanged from the metal lump to the coolant at the outlet temperature of the first of two coolant lumps.
+
+3. A three-lump coolant-to-air radiator was used in which the coolant transferred heat to a single metal lump at the temperature of the coolant leaving the first of two coolant lumps.
+
+---
+
+## Page 9
+
+Fig. 1. Schematic Drawing of MSRE Showing System Divisions Used in Mathematical Analysis.
+
+---
+
+## Page 10
+
+4. A linear model of the reactor kinetics equations was used in all studies, except the time-response calculations, in which nonlinear kinetics effects were taken into account.
+
+5. The neutron kinetics equations were represented by a mathematical expression that accounted for the dynamic effect of circulating precursors (except for the eigenvalue calculation, which required the use of effective delayed-neutron fractions).
+
+6. Xenon poisoning was assumed to be at steady state and not influenced by small perturbations.
+
+3. Transient-Response Analysis
+
+Time responses were obtained at several power levels to provide a physical picture of the reactor response to reactivity perturbations such as control rod motions. The computer code MATEXP\(^2\) applied in this analysis makes use of the matrix exponentiation technique of solving a system of nonlinear ordinary differential equations (with pure time delays) of the form
+
+\[
+\frac{d\overline{x}}{dt} = A\overline{x} + \Delta A(\overline{x})\ \overline{x} + f(t),
+\]
+
+where
+
+\[
+\overline{x} = \text{the solution vector (system state variables)},
+\]
+\[
+A = \text{system matrix (constant square matrix with real coefficients)},
+\]
+\[
+\Delta A(\overline{x}) = \text{a matrix whose elements are deviations from the values in A, [thus } \Delta A(\overline{x})\ \overline{x} \text{ includes all nonlinear effects and time delay terms]},
+\]
+\[
+f(t) = \text{forcing function}.
+\]
+
+The predicted response of the reactor power to a step reactivity increase of 0.02\% \(\delta k/k\) is shown in Fig. 2 for various initial powers. These response curves point out several important characteristics of the MSRE. At 8 Mw the maximum power level is reached during the first second after the step reactivity input. The rapid increase in reactor power is accompanied by a rapid increase in fuel temperature in the core, which, coupled with the negative temperature coefficient of reactivity, more than
+
+---
+
+## Page 11
+
+Fig. 2. Calculated Power Response of the \(^{233}\)U-Fueled MSRE to a 0.02% \( \delta k / k \) Step Reactivity Insertion at Various Power Levels.
+
+---
+
+## Page 12
+
+counterbalances the step reactivity input, so the power level begins to decrease. The temperature of the salt entering the core is constant during this interval, and when the power has decreased enough for the reactivity associated with the increased nuclear average temperature to just cancel the step reactivity input, the power levels for a brief time (from ~6 to ~17 sec after the reactivity input). About 17 sec after the reactivity increase, the hot fluid generated in the initial power increase has completed its circuit of the loop external to the core, and the negative temperature coefficient of the salt again reduces the reactivity so that the power level starts down again. At large times the reactor power has returned to its initial level, and the step reactivity input has been counterbalanced by an increase in the nuclear average temperature in the core. The short plateau observed in the time-response curve at 8 Mw was also noted in the 5-Mw case. At lower powers, however, the slower system response prevents the reactor from reaching the peak of its first oscillation before the fuel has completed one circuit of the external fuel loop. The plateau therefore does not appear in the lower power cases.
+
+An important characteristic of the MSRE dynamic response is that as the power is decreased the reactor becomes both sluggish (slower responding) and oscillatory; that is, at low powers the time required for oscillations to die out is much larger than at higher powers, and the fractional amplitude of the oscillations (\( \Delta \) power/power) is larger.
+
+As part of the time-response analysis, the validity of the linear approximation for reactivity perturbations roughly equivalent to 1/2 in. of control rod movement (0.04% \( \delta k/k \)) was checked. The results of this analysis are shown in Figs. 3 and 4 for 8- and 0.1-Mw operation. At 8 Mw the linear approximation is fairly good, but at 0.1 Mw it is poor. This result can be understood by considering the general form of the neutron-kinetics equations:
+
+\[
+\frac{d\delta n}{dt} = \frac{\rho_0 - \beta_T}{l} \delta n + \frac{n_0}{l} \frac{\delta \rho}{\rho} + \sum_{i=1}^6 \lambda_i \delta C_i + \frac{\delta \rho \delta n}{l},
+\]
+
+(2)
+
+---
+
+## Page 13
+
+Fig. 3. Power Response of the \(^{233}\)U-Fueled MSRE Initially Operating at 8 Mw to a 0.04% Step Reactivity Insertion as Calculated with Nonlinear and Linearized Kinetics Equations.
+
+Fig. 4. Power Response of the \(^{233}\)U-Fueled MSRE Initially Operating at 0.1 Mw to a Step Reactivity Insertion of 0.04% as Calculated with Nonlinear and Linearized Kinetics Equations.
+
+---
+
+## Page 14
+
+where
+
+\[
+\delta n = \text{deviation of power from its initial value (} n_0 \text{)},
+\]
+\[
+\rho_0 = \text{reactivity necessary to overcome effect of fuel circulation},
+\]
+\[
+\beta_T = \text{total delayed-neutron fraction},
+\]
+\[
+l = \text{neutron generation time in system},
+\]
+\[
+\delta \rho = \text{deviation of reactivity from its initial value},
+\]
+\[
+\lambda_i = \text{decay constant for ith delayed-neutron precursor},
+\]
+\[
+\delta C_i = \text{concentration of ith delayed-neutron precursor}.
+\]
+
+The last term in Eq. (2), \( \delta \rho \delta n / l \), is the nonlinear term. In the 8-Mw case the maximum deviation of the power from the initial power is only about 30% of the initial power, whereas in the 0.1-Mw case the maximum deviation is 560% of the initial power and is still increasing after 50 sec. When the \( \delta n \) term is this large with respect to the \( n_0 \) term, the nonlinear terms in the kinetics equation play a much larger role than the linear terms. Thus, neglecting the nonlinear terms may lead to significant error if the power deviates from its initial level by more than a few percent. For the time-response analysis, it was necessary to include the nonlinear terms to obtain realistic results; however, use of the linearized equations in the frequency-domain analysis (Section 4 of this report) is acceptable because the analysis is based on small reactivity and power perturbations that oscillate around their initial values.
+
+4. Frequency-Response Analysis
+
+Because a closed-loop frequency-response analysis provides information about relative system behavior, the linear MSRE model was studied at different power levels from this point of view. The linear system equations were first Laplace transformed and then solved for the ratio of an output variable (such as power or temperature) to an input variable (such as reactivity). This ratio, called a transfer function, is
+
+\[
+G(s) = \frac{O(s)}{I(s)},
+\]
+
+---
+
+## Page 15
+
+where
+
+\[
+G(S) = \text{transfer function},
+\]
+\[
+O(S) = \text{the output variable},
+\]
+\[
+I(S) = \text{input variable},
+\]
+\[
+S = \text{Laplace transform variable}.
+\]
+
+For a stable system, S may be replaced by \( j\omega \), where \( j = \sqrt{-1} \) and \( \omega \) is the frequency of an input sine wave. With this substitution, \( G(j\omega) \) is a complex number; the magnitude of \( G(j\omega) \) is called the gain or the magnitude ratio and is the ratio of the amplitude of an input sinusoid to that of an output sinusoid. The phase of \( G(j\omega) \) is the phase difference between the input and the output sinusoids. A plot of \( G(j\omega) \) and the phase of \( G(j\omega) \) versus \( \omega \) is referred to as a Bode diagram or a frequency-response plot. A Bode plot provides qualitative stability information in the peaks of the magnitude ratio curves. High, narrow peaks indicate lower stability than flatter, broader peaks.
+
+There are two basic reasons for calculating the frequency response of a system. First, the frequency-response curves are good indicators of system performance, and second, the frequency response of a system may be experimentally determined. The latter consideration is important because it provides a means for checking the validity of a model. When the experimentally determined frequency response of the system is in agreement with that of the theoretical model, confidence is gained in the conclusions drawn from the stability analysis applied to the model.
+
+4.1 Calculated Frequency Response of Power to Reactivity
+
+4.1.1 For Noncirculating Fuel. The calculated frequency response of the MSRE for the noncirculating, zero-power, \( ^{233}\mathrm{U} \)-fueled condition is shown in Fig. 5. These curves are very similar to those of the classic zero-power reactor, and reference curves may be found in most textbooks on reactor dynamics.\(^{6,7}\) At zero power, temperature feedback effects are not important, so the calculated response is that of the neutron-kinetics equations.
+
+4.1.2 For Circulating Fuel. A set of frequency-response curves for circulating \( ^{233}\mathrm{U} \) fuel is shown in Fig. 6. These curves show the effect
+
+---
+
+## Page 16
+
+Fig. 5. Theoretical Frequency-Response Plots of \( \delta n / n_0 \cdot \delta k \) for the \( ^{233}U \)-Fueled MSRE at Zero-Power and with No Fuel Circulation.
+
+---
+
+## Page 17
+
+Fig. 6. Theoretical Frequency-Response Plots of \( \delta n / n_0 \cdot \delta k \) for the \( ^{233}U \)-Fueled MSRE at Various Power Levels with Fuel Circulation.
+
+---
+
+## Page 18
+
+of power over the range from zero to 8 Mw. The primary reason for the change in curve shape as the power level is changed is the change in magnitude of the temperature-feedback effect. At higher power levels a smaller percentage change in power level causes a larger absolute temperature change which, in turn, affects reactivity through the negative temperature coefficient.
+
+At higher power levels, the maximum peaks of the magnitude-ratio plots decrease, and these maximums are reached at higher frequencies. This implies that after a reactivity perturbation, the relative power response \( \delta n / n_0 \) will be of smaller magnitude and will tend to return to zero faster at high power levels than it will at lower power levels. (This observation was also made in the time-response calculations of the preceding section.)
+
+The dip in the higher power curves at approximately 0.25 radian/sec (corresponding to the fuel loop transit time of ~25 sec) results from temperature feedback from the external loop. During a periodic reactivity perturbation at a frequency of about 0.25 radian/sec, the fuel in the core during one cycle would return to the core one period later and produce a reactivity feedback effect that would partially cancel the external perturbation. With the \( ^{235}U \) fuel the amplitude ratio of the frequency-response curves was relatively low at this frequency, and the dip was not as pronounced. However, the amplitude ratio of the frequency-response curves for the \( ^{233}U \) fuel loading are relatively high out to greater than 1 radian/sec, so the loop feedback is emphasized. The more negative temperature coefficient of reactivity for the \( ^{233}U \) fuel also tends to emphasize the effect of loop feedback.
+
+4.2 Effect of Mixing in the Fuel Loop
+
+The curves in Fig. 6 were calculated with the model discussed in Section 2 of this report. The choice of a 2-sec mixing pot at the core outlet was based on the estimated mixing that occurs in the reactor vessel plenums but was somewhat arbitrary, and it was therefore desirable to explore the effect of different mixing approximations on the frequency-response curves. Figure 7 shows the effect on the 8-Mw frequency-response
+
+---
+
+## Page 19
+
+Fig. 7. Theoretical Frequency-Response Plot of \( \delta n / n_0 \cdot \delta k \) for the \( ^{233}U \)-Fueled MSRE Operating at 8 Mw for Various Amounts of Mixing in the Circulating Loop.
+
+---
+
+## Page 20
+
+curve of varying the lag time of the mixing pot from 0 to 5 sec. (Note that mixing was still assumed to occur in each "lump" of the reactor and heat exchanger and that in this analysis the effect of additional mixing was considered.) The use of pure time delays (i.e., no mixing) to describe flow in lines external to the core gives a plot with sharp curves. As the time in the mixing pot increases, the curve becomes smoother. At low frequencies (<0.06 radian/sec) and at high frequencies (>1.0 radian/sec) the effect of mixing is negligible. At low frequencies the fuel temperature changes slowly enough for the effects of additional mixing in the lines to become insignificant, and at high frequencies the neutron-kinetics effects dominate and temperature feedback from the external loop is unimportant.
+
+The amount of mixing in a circulating fuel, such as in the MSRE, is not easily determined analytically. The quantity of interest is not really the amount of salt "mixed" with other salt but, rather, the extent to which the temperature of a slug of salt is affected by its surroundings during its journey around the loop. Physical mixing of the salt, conductive heat transfer with adjoining slugs of salt, convective heat transfer to the pipe wall, and heat transfer in the heat exchanger all result in "mixing" the salt temperature. The experimental results of the \(^{233}\)U testing program may permit a determination of the size of the mixing pot that best describes the actual physical situation in the MSRE.
+
+4.3 Sensitivity of \( \delta n / n_0 \cdot \delta k \) to Parameter Changes
+
+The equations used to model the MSRE contain many independent parameters. Most of these are well known, but conditions may be postulated under which their values might change. The effects on the magnitude ratio of changes in each individual parameter were determined by performing a sensitivity analysis.3 The results of this analysis for selected variables are shown in Fig. 8.
+
+The frequency range in which each variable is most important is apparent from the curves. In principle the theoretical frequency response could be compared with the response determined experimentally and the parameter that might be changing could be selected, or it could be determined
+
+---
+
+## Page 21
+
+Fig. 8. Curves Showing the Sensitivity of the Amplitude Ratio to Change in Various System Parameters.
+
+---
+
+## Page 22
+
+that the value of a certain parameter was estimated incorrectly in the theoretical model. In practice, it is more likely that an actual change in system performance would affect more than one parameter. For example, a change in fuel-salt flow rate would affect the temperature feedback, effective delayed-neutron concentration, prompt temperature effects in the core, and heat transfer in the heat exchanger. The frequency response would be expected to change in the region where each of these variables was important. Certainly any appreciable change in fuel-salt flow rate could be detected by an experimental frequency-response determination, but to pinpoint the exact cause might be difficult. There are changes other than fuel-salt flow rate that might have an effect on only one or two parameters. For these changes, it might be possible to determine the exact cause of the anomalous behavior. Under any conditions, the sensitivity analysis gives valuable information as to the frequency range in which each parameter affects the system response and the relative importance of each parameter.
+
+4.4 Frequency Response of Outlet Temperature to Power
+
+Analyses of experimental data taken at the end of operation with \( ^{235}\mathrm{U} \) fuel showed that temperature perturbations were being introduced into the core as a result of heat transfer fluctuations at the radiator. These were significant enough in some cases to appreciably affect the experimental frequency-response determination. This, together with the mixing problem, led to a calculation of the frequency response of the reactor outlet temperature with respect to power (\( \delta T / \delta n \)) to provide a means of determining the effect of extraneous temperature disturbances.
+
+From a theoretical standpoint, many temperature-to-power frequency responses may be calculated. However, only those that may be experimentally verified are of use in comparing a theoretical model with a physical system or in determining the effect of outside influences (such as wind velocity affecting the radiator heat transfer) during an actual test. The model discussed previously was modified to include a term that represented the fuel-salt temperature, as recorded by a thermocouple, 2.5 sec downstream of the outlet of the 2-sec mixing pot. This position was chosen because it corresponds to the location of a particular thermocouple
+
+---
+
+## Page 23
+
+with a convenient output. The response of a thermocouple located on the outside of a fuel-salt pipe to a change in fuel-salt temperature was found\(^8\) to be adequately approximated by a 1-sec pure time delay plus a 5-sec first-order lag. A schematic diagram of the model that incorporates these changes is shown in Fig. 9.
+
+Figure 10 gives the frequency response of the salt temperature to power changes and the thermocouple response to power changes. At low frequencies these are the same, but at high frequencies there is an increasing difference between the frequency response of salt temperature to power changes and that of the indicated temperature to power changes because of the finite time required to transfer heat through the pipe wall.
+
+The effect of fuel mixing on the \( \delta T / \delta n \) frequency response may also be seen in Fig. 10. In addition to the 2-sec mixing pot at the reactor outlet, a 5-sec mixing pot was included between the heat exchanger and the core. This caused the frequency-response plot to be smoothed between 0.1 and 0.3 radians/sec but had no noticeable effect at other frequencies.
+
+The differences in magnitude of the \( \delta T / \delta n \) curves at low frequencies for different power levels is caused by heat transfer changes at the radiator. The tube-to-air heat transfer coefficient was assumed to vary with the air flow rate to the 0.6 power. The air flow rate was assumed to vary linearly with the power level.
+
+5. Stability Analysis
+
+5.1 Pole Configuration - Eigenvalues
+
+5.1.1 Theoretical Discussions. In general, if a reactor system can be represented by the block diagram shown in Fig. 11, its closed-loop power-to-reactivity transfer function can be written as
+
+\[
+\frac{\delta n}{\delta k} = \frac{G}{1 + GH}
+\]
+
+In this application, G is the transfer function of the reactor kinetics and H is the transfer function for the system feedback, which includes the effect of prompt temperature changes in the core, as well as delayed temperature effects caused by the salt circulation. The denominator of this
+
+---
+
+## Page 24
+
+Fig. 9. Schematic Diagram of MSRE Model Including the Model Representation of a Thermocouple's Response to a Change in Salt Temperature.
+
+---
+
+## Page 25
+
+Fig. 10. Frequency-Response Plots of Salt Temperature (in the Outlet Pipe) to Power Changes and Thermocouple (on the Outlet Pipe) Response to Power Changes for Various Amounts of Salt Mixing at Power Levels of 1 Mw and 8 Mw.
+
+---
+
+## Page 26
+
+Fig. 11. General Block Diagram of a Nuclear Reactor.
+
+---
+
+## Page 27
+
+transfer function, 1 + GH, is a polynomial (called the characteristic polynomial) in the Laplace transform variable S. The roots of this polynomial are the poles of the system transfer function. These roots are equal to the eigenvalues of the system coefficient matrix, A. A necessary and sufficient condition for linear asymptotic stability is that the system poles (and therefore the eigenvalues of A) have negative real parts. This criterion gives a definite answer to the question of linear stability. If the physical system has an N × N coefficient matrix (N linear equations in N system state variables), it will have N eigenvalues. The dominant eigenvalues of a stable system are the complex eigenvalues nearest to the imaginary axis. These eigenvalues dominate the time response of a system if the other eigenvalues are relatively far removed from the imaginary axis. Two things can be learned about the behavior of a system from the location in the complex plane of the dominant eigenvalues. First, after a stable system has been perturbed, the amplitude of the oscillations in a system variable decreases exponentially with a time constant equal to the inverse of the distance of the dominant eigenvalue from the imaginary axis. Second, the transient overshoot of the system is determined by the effective damping ratio, \( \xi \) (Ref. 9). This damping ratio is determined by the angle \( \beta \) a vector from the origin of the complex plane to the dominant eigenvalue makes with the imaginary axis:
+
+\[
+\xi = \frac{\tan \beta}{\sqrt{1 + \tan^2 \beta}}.
+\]
+
+As \( \tan \beta \) increases from 0 to \( \infty \), \( \xi \) increases from 0 to 1. The value of \( \xi \) determines how large the overshoot of the system is during a transient. Small values of \( \xi \) indicate larger overshoot than large values.
+
+One characteristic of a zero-power reactor is a pole of the system transfer function at the intersection of the real and imaginary axes. Since the system eigenvalues correspond to the system poles, this also implies an eigenvalue at the origin. The output (for a reactor, the power) of a system of this type will increase as long as there is a positive input (reactivity) but will level out when there is no input.
+
+---
+
+## Page 28
+
+The computer code of Imad and Van Ness\(^{10}\) was used to determine the eigenvalues of the system matrix, but before the eigenvalues of the system could be determined, an approximate treatment of the pure time delays in the system model was necessary. An eighth-order Padé approximation (see Appendix) was used for all time delays except the one representing the circulation of the delayed-neutron precursors around the external loop. To account for the fact that the fuel was circulating, a set of effective delayed-neutron fractions (\(\beta_{\text{eff}}\)) was used in the eigenvalue calculation.
+
+5.1.2 Eigenvalue Calculation Results. Figure 12 shows several of the dominant eigenvalues plotted for various power levels. The real part of each calculated eigenvalue is negative, with the general trend being toward smaller absolute values with decreasing power level. The negative real parts insure linear asymptotic stability, and the trend toward smaller absolute values with decreasing power level again points to a higher degree of stability at higher power levels. The eigenvalues that lie relatively far removed from the real axis (those with positive imaginary components between 0.20 and 0.30) are a result of the coupled energy-balance equations and are relatively independent of nuclear power. They do, however, exhibit some power dependence, primarily because of the variation in heat transfer coefficient at the radiator with power level. The physical implication of these eigenvalues is that any temperature disturbance in the system would tend to cause slight temperature oscillations around the system, even if the nuclear power were zero. The eigenvalues for the nuclear kinetics equations were all on the real axis for the zero-power condition.
+
+The calculation for zero power resulted in a dominant eigenvalue with a real part equal to \(-0.36 \times 10^{-7}\) sec\(^{-1}\) and an imaginary part equal to 0.0. By proper manipulation of one coefficient in the system equations in the fifth significant digit (the coefficients are generally not known to better than four places) the value of the real part of the dominant eigenvalue could be changed from a small negative value to a small positive value. While from a mathematical standpoint the positive sign would imply instability, it must be realized that within the accuracy of the calculation, both these values are zero. A calculated value of identically zero
+
+---
+
+## Page 29
+
+Fig. 12. Plots of Several of the More Dominant Eigenvalues of the 233U-Fueled MSRE for Various Power Levels.
+
+---
+
+## Page 30
+
+(the expected value at zero power) would have resulted only if absolute precision had been maintained throughout the calculation.
+
+As a point of general interest, a set of system equations with an eigenvalue with real part equal to \(-1 \times 10^{-6}\) sec\(^{-1}\) implies that a perturbed system, after the input perturbations has vanished, spontaneously returns to its original state with a time constant of \(10^6\) sec (11.5 days); similarly, an eigenvalue with real part equal to \(+1 \times 10^{-6}\) sec\(^{-1}\) would spontaneously deviate away from its original state with an 11.5-day time constant. While the difference in stability between these two cases is obvious, neither would represent a difficult problem to the control system designer, and either case would represent acceptable system behavior; or, conversely, for a particular application, if one of these was unacceptable, both would probably be unacceptable.
+
+The eigenvalues that form the curve which goes to the origin at zero power (see Fig. 12) were used to calculate the damping ratio, \(\xi\). Results of this calculation are listed below:
+
+<table>
+  <tr>
+    <th>Power (Mw)</th>
+    <th>\(\xi\), Damping Ratio</th>
+  </tr>
+  <tr>
+    <td>0.1</td>
+    <td>0.16</td>
+  </tr>
+  <tr>
+    <td>1.0</td>
+    <td>0.37</td>
+  </tr>
+  <tr>
+    <td>5.0</td>
+    <td>0.96</td>
+  </tr>
+  <tr>
+    <td>8.0</td>
+    <td>0.99</td>
+  </tr>
+</table>
+
+Since there are eigenvalues on the real axis that have real parts of about the same magnitude as those used in the calculation, the system damping ratio cannot alone be used to determine the system oscillatory behavior; however, it is useful as a relative indicator. The damping ratio again emphasizes the MSRE characteristic of being less oscillatory at high power levels than at low power.
+
+5.2 Modified Mikhailov Method
+
+5.2.1 Theoretical Discussion. An alternate technique for determining absolute stability of a linear system was recently developed by Wright and Kerlin\(^4\) along the lines of the method of Mikhailov. The chief advantage of this method over the eigenvalue technique is that no approximations
+
+---
+
+## Page 31
+
+are necessary to treat pure time delays. The technique of Wright and Kerlin is based on a linear constant-parameter system of order N, which can be written as a set of coupled, first-order differential equations with constant coefficients:
+
+\[
+\frac{d\overline{x}(t)}{dt} = A\ \overline{x}(t) + R(t, \tau) + \overline{B}\ f(t) ,
+\]
+
+where
+
+\[
+\overline{x}(t) = \text{column vector of system state variables},
+\]
+\[
+A = \text{constant } N \times N \text{ coefficient matrix},
+\]
+\[
+f(t) = \text{forcing function},
+\]
+\[
+\overline{B} = \text{column vector of coefficients of } f(t),
+\]
+\[
+R(t, \tau) = \text{matrix of time delay terms, each of the form}
+\]
+\[
+r_{ij} x_j(t - \tau_{ij}) .
+\]
+
+A Laplace transform of Eq. (5) yields
+
+\[
+S\ \overline{x}(S) = A\ \overline{x}(S) + R(S, \tau) + \overline{B}\ f(S) ,
+\]
+
+where S is the Laplace transform variable. The transform of one of the time-lagged elements,
+
+\[
+r_{ij} x_j(t - \tau_{ij}) ,
+\]
+
+is
+
+\[
+r_{ij} x_j(S)\ e^{-S\tau_{ij}} ,
+\]
+
+so \( R(S, \tau) \) may be written
+
+\[
+R(S, \tau) = L(S)\ \overline{x}(S) ,
+\]
+
+where \( L(S) \) is a matrix composed of the \( r_{ij}\ e^{-S\tau_{ij}} \) terms. Substitution into Eq. (5) and manipulation yields
+
+\[
+\frac{\overline{x}(S)}{f(S)} = -[A - S I + L]^{-1}\ \overline{B} ,
+\]
+
+where I is the identity matrix, and super -1 indicates the inverse matrix.
+
+---
+
+## Page 32
+
+The absolute stability of the system is determined by the location of the roots of the equation
+
+\[
+\det (A - SI + L) = 0.
+\]
+
+The values of S for which the above equation is satisfied are the system eigenvalues or characteristic roots.
+
+In their development of the modified Mikhailov stability criterion, Wright and Kerlin defined a quantity M(S) as
+
+\[
+M(S) = \frac{D(S)}{P(S)},
+\]
+
+where
+
+\[
+D(S) = \det (A - SI + L),
+\]
+\[
+P(S) = \det (T - SI),
+\]
+
+and T is an N \times N diagonal matrix, each element of which is the negative of the absolute value of the corresponding elements of the A matrix. The quantity P(S) can be considered to be a factor that normalizes D(S) in both magnitude and phase. The stability criterion associated with M(S) is that "the number of zeros of the system determinant \det (A - SI + L) in the right half plane equals the negative of the number of counterclockwise encirclements of the origin by the vector M(jw) as \omega goes from -\infty to +\infty."4 While not explicitly stated in this quotation the important parameter is the net number of encirclements of the origin, with clockwise encirclements counting negative and counterclockwise encirclements counting positive. Because of symmetry about the real axis it is necessary only to plot M(jw) for \omega running from 0 to +\infty. It can also be shown that M(jw) approaches 1.0 as \omega becomes large, so a finite number of \omega values can completely describe the motion of M(jw).
+
+5.2.2 Results of Applying the Mikhailov Stability Criterion. By using a computer program developed by Wright and Kerlin, plots were generated of M(jw) for \omega running from 0 to +\infty. Figures 13 through 17 show these plots for several power levels. As shown, at significant power levels there are no encirclements of the origin as \omega goes from -\infty to \infty. As
+
+---
+
+## Page 33
+
+Fig. 13. Modified Mikhailov Plot for MSRE Operating with \(^{233}\)U Fuel at Zero Power. (a) Complete plot. (b) Near origin.
+
+---
+
+## Page 34
+
+Fig. 14. Modified Mikhailov Plot for MSRE Operating with \(^{233}\)U Fuel at 1 kw. (a) Complete plot. (b) Near origin.
+
+---
+
+## Page 35
+
+Fig. 15. Modified Mikhailov Plot for MSRE Operating with \(^{233}\)U Fuel at 100 kw. (a) Complete plot. (b) Near origin.
+
+---
+
+## Page 36
+
+Fig. 16. Modified Mikhailov Plot for MSRE Operating with \(^{233}\)U Fuel at 1 Mw. (a) Complete plot. (b) Near origin.
+
+---
+
+## Page 37
+
+Fig. 17. Modified Mikhailov Plot for MSRE Operating with \(^{233}\)U Fuel at 8 Mw.
+
+---
+
+## Page 38
+
+in the eigenvalue calculation, the results of zero-power calculations were highly sensitive to small changes in coefficients in the system matrix. While the zero-power plots actually show an encirclement of the origin when the total plot from \(-\infty\) to \(+\infty\) is considered, the intercept at \(-6.5 \times 10^{-8}\) should, of course, be interpreted as passing through the origin. This is typical for a zero-power reactor.
+
+Application of the modified Mikhailov stability criterion to the set of system equations that describe the MSRE verifies that the MSRE is inherently stable at all power levels.
+
+6. Concluding Discussion
+
+The overall result of this study is a determination that the MSRE fueled with \(^{233}\)U is an inherently stable system at all power levels of interest. The response of the uncontrolled system at powers above zero power, as seen in the transient analysis and corroborated by the eigenvalues, is rapid and nonoscillatory at high powers and becomes sluggish and oscillatory at low powers. It is recommended that the \(^{233}\)U-fueled MSRE be subjected to a testing program at powers from zero to full power to experimentally verify the predicted response. These experiments should be performed in such a way that both the \(\delta n / \delta k\) and \(\delta T / \delta n\) transfer functions can be determined, since both can now be compared with theoretical predictions.
+
+Acknowledgments
+
+The authors are grateful to T. W. Kerlin of the University of Tennessee and S. J. Ball for their assistance and advice. The help of J. L. Lucius in assisting with programming difficulties is also acknowledged.
+
+---
+
+## Page 39
+
+References
+
+1. S. J. Ball and T. W. Kerlin, Stability Analysis of the Molten-Salt Reactor Experiment, USAEC Report ORNL-TM-1070, Oak Ridge National Laboratory, December 1965.
+
+2. S. J. Ball and R. K. Adams, MATEXP, A General Purpose Digital Computer Program for Solving Ordinary Differential Equations by the Matrix Exponential Method, USAEC Report ORNL-TM-1933, Oak Ridge National Laboratory, Aug. 30, 1967.
+
+3. T. W. Kerlin and J. L. Lucius, The SFR-3 Code - A Fortran Program for Calculating the Frequency Response of a Multivariable System and Its Sensitivity to Parameter Changes, USAEC Report ORNL-TM-1575, Oak Ridge National Laboratory, June 1966.
+
+4. W. C. Wright and T. W. Kerlin, An Efficient, Computer-Oriented Method for Stability Analysis of Large Multivariable Systems, Report NEUT 2806-3, Nuclear Engineering Department, University of Tennessee, July 1968.
+
+5. T. W. Kerlin and S. J. Ball, Experimental Dynamic Analysis of the Molten-Salt Reactor Experiment, USAEC Report ORNL-TM-1647, Oak Ridge National Laboratory, October 1966.
+
+6. M. A. Schultz, Control of Nuclear Reactors and Power Plants, p. 116, McGraw-Hill, New York, 1961.
+
+7. G. Robert Keepin, Physics of Nuclear Kinetics, pp. 328-329, Addison-Wesley, Reading, Mass., 1965.
+
+8. S. J. Ball, Oak Ridge National Laboratory, personal communication to R. D. Steffy, Jr., July 24, 1968.
+
+9. D. R. Coughanowr and L. B. Koppel, Process Systems Analysis and Control, pp. 86, 187, McGraw-Hill, New York, 1965.
+
+10. F. P. Imad and J. E. Van Ness, Eigenvalues by the QR Transform, Share-1578, Share Distribution Agency, IBM Program Distribution, White Plains, N. Y., October 1963.
+
+11. G. S. Stubbs and C. H. Single, Transport Delay Simulation Circuits, USAEC Report WAPD-T-38 and Supplement, Westinghouse Atomic Power Division, 1954.
+
+---
+
+## Page 40
+
+C
+C
+
+---
+
+## Page 41
+
+Appendix
+
+PADE APPROXIMATIONS
+
+In the analysis of physical systems it frequently becomes necessary to mathematically approximate pure time delays. Such a treatment, for instance, would be necessary to relate the outlet temperature to the inlet temperature of a fluid flowing in plug flow through an adiabatic pipe if the axial heat conduction were negligible. If the inlet temperature is x(t) and the delay time is T, the outlet temperature will be x(t - T). The Laplace transform of a delayed variable x(t - T) is x(S) e^{-TS}, and if a system containing time delays is to be analyzed simply, a linear approximation must be substituted for e^{-TS}. One technique for approximating e^{-TS} is as an infinite series:
+
+\[
+e^{-TS} = 1 - TS + \frac{T^2 S^2}{2!} - \frac{T^3 S^3}{3!} + \frac{T^4 S^4}{4!} - \ldots .
+\] (1)
+
+An approximation to this expansion is
+
+\[
+e^{-TS} \cong \frac{S - \frac{2}{T}}{S + \frac{2}{T}} = 1 - TS + \frac{T^2 S^2}{2} - \frac{T^3 S^3}{4} + \ldots .
+\] (2)
+
+Unfortunately this approximation does not converge rapidly for large values of TS. A better approximate treatment is the Padé approximation:9
+
+\[
+e^{-TS} \cong \prod_{r=1}^n \frac{1 - 2 \Gamma_r S + \tau_r^2 S^2}{1 + 2 \Gamma_r S + \tau_r^2 S^2} ,
+\] (3)
+
+where
+
+\[
+T = \text{Delay time} = \sum_{r=1}^n 4 \Gamma_r \tau_r .
+\] (4)
+
+The order of this approximation is 2n. Stubbs and Single11 have suggested that the criterion for selection of \( \Gamma_r \) and \( \tau_r \) be such that the actual phase shift,
+
+---
+
+## Page 42
+
+\[
+\phi = 2 \tan^{-1} \left( \frac{2 \Gamma \tau \omega}{1 - \tau^2 \omega^2} \right),
+\]
+
+is as close as possible to the ideal phase shift for a pure time delay,
+
+\[
+\phi_0 = 4 \Gamma \tau \omega.
+\]
+
+To meet this criterion, they have suggested (for an eighth-order Padé approximation) that the following values be used:
+
+\[
+\begin{align*}
+\Gamma_1 &= \sqrt{3/2} \\
+\Gamma_2 &= 0.40 \\
+\Gamma_3 &= 1.0 \\
+\Gamma_4 &= 0.5 \\
+\tau_1/\tau_2 &= 1.68 \\
+\tau_3/\tau_4 &= 1.14
+\end{align*}
+\]
+
+For this choice of constants the phase error \((\phi - \phi_0)\) in the Padé approximation is less than one degree at \(\omega T = 13.5\) radians. At higher frequencies this error increases, and at lower frequencies it decreases.
+
+The following linear equations have been developed for the eighth-order Padé approximation, where \(x_1\) is the variable input to the time delay, \(x_0\) is the delayed variable output of the time delay, \(T\) is the delay time, and \(y_1\) through \(y_8\) are Padé variables:
+
+\[
+\frac{dy_1}{dt} = -3.91715 x_1 + 3.91715 x_0 \tag{5}
+\]
+
+\[
+\frac{dy_2}{dt} = -19.5858 x_1 - \frac{10}{T} y_1 - 19.5858 x_0 \tag{6}
+\]
+
+\[
+\frac{dy_3}{dt} = -45.8441 x_1 - \frac{10}{T} y_2 + 45.8441 x_0 \tag{7}
+\]
+
+\[
+\frac{dy_4}{dt} = -65.8083 x_1 - \frac{10}{T} y_3 - 65.8083 x_0 \tag{8}
+\]
+
+---
+
+## Page 43
+
+\[
+\frac{dy_5}{dt} = -64.1135x_i - \frac{10}{T} y_4 + 64.1135x_0 \tag{9}
+\]
+\[
+\frac{dy_6}{dt} = -43.8169x_i - \frac{10}{T} y_5 - 43.8169x_0 \tag{10}
+\]
+\[
+\frac{dy_7}{dt} = -20.6831x_i - \frac{10}{T} y_6 + 20.6831x_0 \tag{11}
+\]
+\[
+\frac{dy_8}{dt} = -6.3308x_i - \frac{10}{T} y_7 - 6.3308x_0 \tag{12}
+\]
+\[
+x_0 = x_i + \frac{10}{T} y_8 \tag{13}
+\]
+
+For a further discussion of this method see Stubbs and Single.11
+
+---
+
+## Page 44
+
+<table>
+  <tr>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+    <th>6</th>
+    <th>7</th>
+    <th>8</th>
+    <th>9</th>
+    <th>10</th>
+    <th>11</th>
+    <th>12</th>
+    <th>13</th>
+    <th>14</th>
+    <th>15</th>
+    <th>16</th>
+    <th>17</th>
+    <th>18</th>
+    <th>19</th>
+    <th>20</th>
+    <th>21</th>
+    <th>22</th>
+    <th>23</th>
+    <th>24</th>
+    <th>25</th>
+    <th>26</th>
+    <th>27</th>
+    <th>28</th>
+    <th>29</th>
+    <th>30</th>
+    <th>31</th>
+    <th>32</th>
+    <th>33</th>
+    <th>34</th>
+    <th>35</th>
+    <th>36</th>
+    <th>37</th>
+    <th>38</th>
+    <th>39</th>
+    <th>40</th>
+    <th>41</th>
+    <th>42</th>
+    <th>43</th>
+    <th>44</th>
+    <th>45</th>
+    <th>46</th>
+    <th>47</th>
+    <th>48</th>
+    <th>49</th>
+    <th>50</th>
+    <th>51</th>
+    <th>52</th>
+    <th>53</th>
+    <th>54</th>
+    <th>55</th>
+    <th>56</th>
+    <th>57</th>
+    <th>58</th>
+    <th>59</th>
+    <th>60</th>
+    <th>61</th>
+    <th>62</th>
+    <th>63</th>
+    <th>64</th>
+    <th>65</th>
+    <th>66</th>
+    <th>67</th>
+    <th>68</th>
+    <th>69</th>
+    <th>70</th>
+    <th>71</th>
+    <th>72</th>
+    <th>73</th>
+    <th>74</th>
+    <th>75</th>
+    <th>76</th>
+    <th>77</th>
+    <th>78</th>
+    <th>79</th>
+    <th>80</th>
+    <th>81</th>
+    <th>82</th>
+    <th>83</th>
+    <th>84</th>
+    <th>85</th>
+    <th>86</th>
+    <th>87</th>
+    <th>88</th>
+    <th>89</th>
+    <th>90</th>
+    <th>91</th>
+    <th>92</th>
+    <th>93</th>
+    <th>94</th>
+    <th>95</th>
+    <th>96</th>
+    <th>97</th>
+    <th>98</th>
+    <th>99</th>
+    <th>100</th>
+    <th>101</th>
+    <th>102</th>
+    <th>103</th>
+    <th>104</th>
+    <th>105</th>
+    <th>106</th>
+    <th>107</th>
+    <th>108</th>
+    <th>109</th>
+    <th>110</th>
+    <th>111</th>
+    <th>112</th>
+    <th>113</th>
+    <th>114</th>
+    <th>115</th>
+    <th>116</th>
+    <th>117</th>
+    <th>118</th>
+    <th>119</th>
+    <th>120</th>
+    <th>121</th>
+    <th>122</th>
+    <th>123</th>
+    <th>124</th>
+    <th>125</th>
+    <th>126</th>
+    <th>127</th>
+    <th>128</th>
+    <th>129</th>
+    <th>130</th>
+    <th>131</th>
+    <th>132</th>
+    <th>133</th>
+    <th>134</th>
+    <th>135</th>
+    <th>136</th>
+    <th>137</th>
+    <th>138</th>
+    <th>139</th>
+    <th>140</th>
+    <th>141</th>
+    <th>142</th>
+    <th>143</th>
+    <th>144</th>
+    <th>145</th>
+    <th>146</th>
+    <th>147</th>
+    <th>148</th>
+    <th>149</th>
+    <th>150</th>
+    <th>151</th>
+    <th>152</th>
+    <th>153</th>
+    <th>154</th>
+    <th>155</th>
+    <th>156</th>
+    <th>157</th>
+    <th>158</th>
+    <th>159</th>
+    <th>160</th>
+    <th>161</th>
+    <th>162</th>
+    <th>163</th>
+    <th>164</th>
+    <th>165</th>
+    <th>166</th>
+    <th>167</th>
+    <th>168</th>
+    <th>169</th>
+    <th>170</th>
+    <th>171</th>
+    <th>172</th>
+    <th>173</th>
+    <th>174</th>
+    <th>175</th>
+    <th>176</th>
+    <th>177</th>
+    <th>178</th>
+    <th>179</th>
+    <th>180</th>
+    <th>181</th>
+    <th>182</th>
+    <th>183</th>
+    <th>184</th>
+    <th>185</th>
+    <th>186</th>
+    <th>187</th>
+    <th>188</th>
+    <th>189</th>
+    <th>190</th>
+    <th>191</th>
+    <th>192</th>
+    <th>193</th>
+    <th>194</th>
+    <th>195</th>
+    <th>196</th>
+    <th>197</th>
+    <th>198</th>
+    <th>199</th>
+    <th>200</th>
+    <th>201</th>
+    <th>202</th>
+    <th>203</th>
+    <th>204</th>
+    <th>205</th>
+    <th>206</th>
+    <th>207</th>
+    <th>208</th>
+    <th>209</th>
+    <th>210</th>
+    <th>211</th>
+    <th>212</th>
+    <th>213</th>
+    <th>214</th>
+    <th>215</th>
+    <th>216</th>
+    <th>217</th>
+    <th>218</th>
+    <th>219</th>
+    <th>220</th>
+    <th>221</th>
+    <th>222</th>
+    <th>223</th>
+    <th>224</th>
+    <th>225</th>
+    <th>226</th>
+    <th>227</th>
+    <th>228</th>
+    <th>229</th>
+    <th>230</th>
+    <th>231</th>
+    <th>232</th>
+    <th>233</th>
+    <th>234</th>
+    <th>235</th>
+    <th>236</th>
+    <th>237</th>
+    <th>238</th>
+    <th>239</th>
+    <th>240</th>
+    <th>241</th>
+    <th>242</th>
+    <th>243</th>
+    <th>244</th>
+    <th>245</th>
+    <th>246</th>
+    <th>247</th>
+    <th>248</th>
+    <th>249</th>
+    <th>250</th>
+    <th>251</th>
+    <th>252</th>
+    <th>253</th>
+    <th>254</th>
+    <th>255</th>
+    <th>256</th>
+    <th>257</th>
+    <th>258</th>
+    <th>259</th>
+    <th>260</th>
+    <th>261</th>
+    <th>262</th>
+    <th>263</th>
+    <th>264</th>
+    <th>265</th>
+    <th>266</th>
+    <th>267</th>
+    <th>268</th>
+    <th>269</th>
+    <th>270</th>
+    <th>271</th>
+    <th>272</th>
+    <th>273</th>
+    <th>274</th>
+    <th>275</th>
+    <th>276</th>
+    <th>277</th>
+    <th>278</th>
+    <th>279</th>
+    <th>280</th>
+    <th>281</th>
+    <th>282</th>
+    <th>283</th>
+    <th>284</th>
+    <th>285</th>
+    <th>286</th>
+    <th>287</th>
+    <th>288</th>
+    <th>289</th>
+    <th>290</th>
+    <th>291</th>
+    <th>292</th>
+    <th>293</th>
+    <th>294</th>
+    <th>295</th>
+    <th>296</th>
+    <th>297</th>
+    <th>298</th>
+    <th>299</th>
+    <th>300</th>
+    <th>301</th>
+    <th>302</th>
+    <th>303</th>
+    <th>304</th>
+    <th>305</th>
+    <th>306</th>
+    <th>307</th>
+    <th>308</th>
+    <th>309</th>
+    <th>310</th>
+    <th>311</th>
+    <th>312</th>
+    <th>313</th>
+    <th>314</th>
+    <th>315</th>
+    <th>316</th>
+    <th>317</th>
+    <th>318</th>
+    <th>319</th>
+    <th>320</th>
+    <th>321</th>
+    <th>322</th>
+    <th>323</th>
+    <th>324</th>
+    <th>325</th>
+    <th>326</th>
+    <th>327</th>
+    <th>328</th>
+    <th>329</th>
+    <th>330</th>
+    <th>331</th>
+    <th>332</th>
+    <th>333</th>
+    <th>334</th>
+    <th>335</th>
+    <th>336</th>
+    <th>337</th>
+    <th>338</th>
+    <th>339</th>
+    <th>340</th>
+    <th>341</th>
+    <th>342</th>
+    <th>343</th>
+    <th>344</th>
+    <th>345</th>
+    <th>346</th>
+    <th>347</th>
+    <th>348</th>
+    <th>349</th>
+    <th>350</th>
+    <th>351</th>
+    <th>352</th>
+    <th>353</th>
+    <th>354</th>
+    <th>355</th>
+    <th>356</th>
+    <th>357</th>
+    <th>358</th>
+    <th>359</th>
+    <th>360</th>
+    <th>361</th>
+    <th>362</th>
+    <th>363</th>
+    <th>364</th>
+    <th>365</th>
+    <th>366</th>
+    <th>367</th>
+    <th>368</th>
+    <th>369</th>
+    <th>370</th>
+    <th>371</th>
+    <th>372</th>
+    <th>373</th>
+    <th>374</th>
+    <th>375</th>
+    <th>376</th>
+    <th>377</th>
+    <th>378</th>
+    <th>379</th>
+    <th>380</th>
+    <th>381</th>
+    <th>382</th>
+    <th>383</th>
+    <th>384</th>
+    <th>385</th>
+    <th>386</th>
+    <th>387</th>
+    <th>388</th>
+    <th>389</th>
+    <th>390</th>
+    <th>391</th>
+    <th>392</th>
+    <th>393</th>
+    <th>394</th>
+    <th>395</th>
+    <th>396</th>
+    <th>397</th>
+    <th>398</th>
+    <th>399</th>
+    <th>400</th>
+    <th>401</th>
+    <th>402</th>
+    <th>403</th>
+    <th>404</th>
+    <th>405</th>
+    <th>406</th>
+    <th>407</th>
+    <th>408</th>
+    <th>409</th>
+    <th>410</th>
+    <th>411</th>
+    <th>412</th>
+    <th>413</th>
+    <th>414</th>
+    <th>415</th>
+    <th>416</th>
+    <th>417</th>
+    <th>418</th>
+    <th>419</th>
+    <th>420</th>
+    <th>421</th>
+    <th>422</th>
+    <th>423</th>
+    <th>424</th>
+    <th>425</th>
+    <th>426</th>
+    <th>427</th>
+    <th>428</th>
+    <th>429</th>
+    <th>430</th>
+    <th>431</th>
+    <th>432</th>
+    <th>433</th>
+    <th>434</th>
+    <th>435</th>
+    <th>436</th>
+    <th>437</th>
+    <th>438</th>
+    <th>439</th>
+    <th>440</th>
+    <th>441</th>
+    <th>442</th>
+    <th>443</th>
+    <th>444</th>
+    <th>445</th>
+    <th>446</th>
+    <th>447</th>
+    <th>448</th>
+    <th>449</th>
+    <th>450</th>
+    <th>451</th>
+    <th>452</th>
+    <th>453</th>
+    <th>454</th>
+    <th>455</th>
+    <th>456</th>
+    <th>457</th>
+    <th>458</th>
+    <th>459</th>
+    <th>460</th>
+    <th>461</th>
+    <th>462</th>
+    <th>463</th>
+    <th>464</th>
+    <th>465</th>
+    <th>466</th>
+    <th>467</th>
+    <th>468</th>
+    <th>469</th>
+    <th>470</th>
+    <th>471</th>
+    <th>472</th>
+    <th>473</th>
+    <th>474</th>
+    <th>475</th>
+    <th>476</th>
+    <th>477</th>
+    <th>478</th>
+    <th>479</th>
+    <th>480</th>
+    <th>481</th>
+    <th>482</th>
+    <th>483</th>
+    <th>484</th>
+    <th>485</th>
+    <th>486</th>
+    <th>487</th>
+    <th>488</th>
+    <th>489</th>
+    <th>490</th>
+    <th>491</th>
+    <th>492</th>
+    <th>493</th>
+    <th>494</th>
+    <th>495</th>
+    <th>496</th>
+    <th>497</th>
+    <th>498</th>
+    <th>499</th>
+    <th>500</th>
+    <th>501</th>
+    <th>502</th>
+    <th>503</th>
+    <th>504</th>
+    <th>505</th>
+    <th>506</th>
+    <th>507</th>
+    <th>508</th>
+    <th>509</th>
+    <th>510</th>
+    <th>511</th>
+    <th>512</th>
+    <th>513</th>
+    <th>514</th>
+    <th>515</th>
+    <th>516</th>
+    <th>517</th>
+    <th>518</th>
+    <th>519</th>
+    <th>520</th>
+    <th>521</th>
+    <th>522</th>
+    <th>523</th>
+    <th>524</th>
+    <th>525</th>
+    <th>526</th>
+    <th>527</th>
+    <th>528</th>
+    <th>529</th>
+    <th>530</th>
+    <th>531</th>
+    <th>532</th>
+    <th>533</th>
+    <th>534</th>
+    <th>535</th>
+    <th>536</th>
+    <th>537</th>
+    <th>538</th>
+    <th>539</th>
+    <th>540</th>
+    <th>541</th>
+    <th>542</th>
+    <th>543</th>
+    <th>544</th>
+    <th>545</th>
+    <th>546</th>
+    <th>547</th>
+    <th>548</th>
+    <th>549</th>
+    <th>550</th>
+    <th>551</th>
+    <th>552</th>
+    <th>553</th>
+    <th>554</th>
+    <th>555</th>
+    <th>556</th>
+    <th>557</th>
+    <th>558</th>
+    <th>559</th>
+    <th>560</th>
+    <th>561</th>
+    <th>562</th>
+    <th>563</th>
+    <th>564</th>
+    <th>565</th>
+    <th>566</th>
+    <th>567</th>
+    <th>568</th>
+    <th>569</th>
+    <th>570</th>
+    <th>571</th>
+    <th>572</th>
+    <th>573</th>
+    <th>574</th>
+    <th>575</th>
+    <th>576</th>
+    <th>577</th>
+    <th>578</th>
+    <th>579</th>
+    <th>580</th>
+    <th>581</th>
+    <th>582</th>
+    <th>583</th>
+    <th>584</th>
+    <th>585</th>
+    <th>586</th>
+    <th>587</th>
+    <th>588</th>
+    <th>589</th>
+    <th>590</th>
+    <th>591</th>
+    <th>592</th>
+    <th>593</th>
+    <th>594</th>
+    <th>595</th>
+    <th>596</th>
+    <th>597</th>
+    <th>598</th>
+    <th>599</th>
+    <th>600</th>
+    <th>601</th>
+    <th>602</th>
+    <th>603</th>
+    <th>604</th>
+    <th>605</th>
+    <th>606</th>
+    <th>607</th>
+    <th>608</th>
+    <th>609</th>
+    <th>610</th>
+    <th>611</th>
+    <th>612</th>
+    <th>613</th>
+    <th>614</th>
+    <th>615</th>
+    <th>616</th>
+    <th>617</th>
+    <th>618</th>
+    <th>619</th>
+    <th>620</th>
+    <th>621</th>
+    <th>622</th>
+    <th>623</th>
+    <th>624</th>
+    <th>625</th>
+    <th>626</th>
+    <th>627</th>
+    <th>628</th>
+    <th>629</th>
+    <th>630</th>
+    <th>631</th>
+    <th>632</th>
+    <th>633</th>
+    <th>634</th>
+    <th>635</th>
+    <th>636</th>
+    <th>637</th>
+    <th>638</th>
+    <th>639</th>
+    <th>640</th>
+    <th>641</th>
+    <th>642</th>
+    <th>643</th>
+    <th>644</th>
+    <th>645</th>
+    <th>646</th>
+    <th>647</th>
+    <th>648</th>
+    <th>649</th>
+    <th>650</th>
+    <th>651</th>
+    <th>652</th>
+    <th>653</th>
+    <th>654</th>
+    <th>655</th>
+    <th>656</th>
+    <th>657</th>
+    <th>658</th>
+    <th>659</th>
+    <th>660</th>
+    <th>661</th>
+    <th>662</th>
+    <th>663</th>
+    <th>664</th>
+    <th>665</th>
+    <th>666</th>
+    <th>667</th>
+    <th>668</th>
+    <th>669</th>
+    <th>670</th>
+    <th>671</th>
+    <th>672</th>
+    <th>673</th>
+    <th>674</th>
+    <th>675</th>
+    <th>676</th>
+    <th>677</th>
+    <th>678</th>
+    <th>679</th>
+    <th>680</th>
+    <th>681</th>
+    <th>682</th>
+    <th>683</th>
+    <th>684</th>
+    <th>685</th>
+    <th>686</th>
+    <th>687</th>
+    <th>688</th>
+    <th>689</th>
+    <th>690</th>
+    <th>691</th>
+    <th>692</th>
+    <th>693</th>
+    <th>694</th>
+    <th>695</th>
+    <th>696</th>
+    <th>697</th>
+    <th>698</th>
+    <th>699</th>
+    <th>700</th>
+    <th>701</th>
+    <th>702</th>
+    <th>703</th>
+    <th>704</th>
+    <th>705</th>
+    <th>706</th>
+    <th>707</th>
+    <th>708</th>
+    <th>709</th>
+    <th>710</th>
+    <th>711</th>
+    <th>712</th>
+    <th>713</th>
+    <th>714</th>
+    <th>715</th>
+    <th>716</th>
+    <th>717</th>
+    <th>718</th>
+    <th>719</th>
+    <th>720</th>
+    <th>721</th>
+    <th>722</th>
+    <th>723</th>
+    <th>724</th>
+    <th>725</th>
+    <th>726</th>
+    <th>727</th>
+    <th>728</th>
+    <th>729</th>
+    <th>730</th>
+    <th>731</th>
+    <th>732</th>
+    <th>733</th>
+    <th>734</th>
+    <th>735</th>
+    <th>736</th>
+    <th>737</th>
+    <th>738</th>
+    <th>739</th>
+    <th>740</th>
+    <th>741</th>
+    <th>742</th>
+    <th>743</th>
+    <th>744</th>
+    <th>745</th>
+    <th>746</th>
+    <th>747</th>
+    <th>748</th>
+    <th>749</th>
+    <th>750</th>
+    <th>751</th>
+    <th>752</th>
+    <th>753</th>
+    <th>754</th>
+    <th>755</th>
+    <th>756</th>
+    <th>757</th>
+    <th>758</th>
+    <th>759</th>
+    <th>760</th>
+    <th>761</th>
+    <th>762</th>
+    <th>763</th>
+    <th>764</th>
+    <th>765</th>
+    <th>766</th>
+    <th>767</th>
+    <th>768</th>
+    <th>769</th>
+    <th>770</th>
+    <th>771</th>
+    <th>772</th>
+    <th>773</th>
+    <th>774</th>
+    <th>775</th>
+    <th>776</th>
+    <th>777</th>
+    <th>778</th>
+    <th>779</th>
+    <th>780</th>
+    <th>781</th>
+    <th>782</th>
+    <th>783</th>
+    <th>784</th>
+    <th>785</th>
+    <th>786</th>
+    <th>787</th>
+    <th>788</th>
+    <th>789</th>
+    <th>790</th>
+    <th>791</th>
+    <th>792</th>
+    <th>793</th>
+    <th>794</th>
+    <th>795</th>
+    <th>796</th>
+    <th>797</th>
+    <th>798</th>
+    <th>799</th>
+    <th>800</th>
+    <th>801</th>
+    <th>802</th>
+    <th>803</th>
+    <th>804</th>
+    <th>805</th>
+    <th>806</th>
+    <th>807</th>
+    <th>808</th>
+    <th>809</th>
+    <th>810</th>
+    <th>811</th>
+    <th>812</th>
+    <th>813</th>
+    <th>814</th>
+    <th>815</th>
+    <th>816</th>
+    <th>817</th>
+    <th>818</th>
+    <th>819</th>
+    <th>820</th>
+    <th>821</th>
+    <th>822</th>
+    <th>823</th>
+    <th>824</th>
+    <th>825</th>
+    <th>826</th>
+    <th>827</th>
+    <th>828</th>
+    <th>829</th>
+
+---
+
+## Page 45
+
+Internal Distribution
+
+1. J. L. Anderson
+2. R. K. Adams
+3. C. F. Baes
+4. S. J. Ball
+5. H. F. Bauman
+6. S. E. Beall
+7. E. S. Bettis
+8. R. Blumberg
+9. E. G. Bohlmann
+10. C. J. Borkowski
+11. R. B. Briggs
+12. W. R. Cobb
+13. E. L. Compere
+14. W. B. Cottrell
+15. J. L. Crowley
+16. F. L. Culler
+17. S. J. Ditto
+18. W. P. Eetherly
+19. J. R. Engel
+20. E. P. Epler
+21. D. E. Ferguson
+22. L. M. Ferris
+23. A. P. Fraas
+24. J. K. Franzreb
+25. D. N. Fry
+26. C. H. Gabbard
+27. R. B. Gallaher
+28. W. R. Grimes
+29. A. G. Grindell
+30. R. H. Guymon
+31. P. H. Harley
+32. P. N. Haubenreich
+33. A. Houtzeel
+34. T. L. Hudson
+35. P. R. Kasten
+36. R. J. Kedl
+37. T. W. Kerlin
+38. H. T. Kerr
+39. A. I. Krakoviak
+40. T. S. Kress
+41. R. C. Kryter
+42. M. I. Lundin
+43. R. N. Lyon
+44. R. E. MacPherson
+45. H. McClain
+46. H. E. McCoy
+47. H. C. McCurdy
+48. A. J. Miller
+49. R. L. Moore
+50. E. L. Nicholson
+51. L. C. Oakes
+52. A. M. Perry
+53. H. B. Piper
+54. B. E. Prince
+55. G. L. Ragan
+56. J. L. Redford
+57. M. Richardson
+58. J. C. Robinson
+59-60. M. W. Rosenthal
+61. A. W. Savolainen
+62. Dunlap Scott
+63. M. J. Skinner
+64. A. N. Smith
+65. I. Spiewak
+66-75. R. C. Steffy
+76. D. A. Sundberg
+77. J. R. Tallackson
+78. R. E. Thoma
+79. D. B. Trauger
+80. J. R. Weir
+81. M. E. Whatley
+82. J. C. White
+83. G. D. Whitman
+84-93. P. J. Wood
+94. Gale Young
+95-96. Central Research Library
+97-98. Y-12 Document Reference Section
+99-101. Laboratory Records Department
+102. Laboratory Records (LRD-RC)
+
+---
+
+## Page 46
+
+External Distribution
+
+103.  C. B. Deering, AEC-OSR
+104-105.  T. W. McIntosh, AEC, Washington, D.C.
+106-120.  Division of Technical Information Extension (DTIE)
+121.  Laboratory and University Division, ORO
